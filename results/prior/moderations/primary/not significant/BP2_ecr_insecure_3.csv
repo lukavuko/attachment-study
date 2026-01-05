@@ -1,0 +1,99 @@
+x,y,mod,n,message,p,fvalue,params,pvalues,aic,bic,cov_type,summary,model,padj
+pat_antipathy,onset,ecr_insecure,57,,0.001585506514832365,5.846073815565164,"Intercept                                    38.321694
+C(ecr_insecure)[T.np.True_]                 -20.672137
+pat_antipathy                               -43.207248
+pat_antipathy:C(ecr_insecure)[T.np.True_]    44.592084
+dtype: float64","Intercept                                    8.705156e-11
+C(ecr_insecure)[T.np.True_]                  1.413800e-04
+pat_antipathy                                8.886742e-04
+pat_antipathy:C(ecr_insecure)[T.np.True_]    1.122746e-03
+dtype: float64",390.008986563584,398.18119163492224,nonrobust,"                              Results: Ordinary least squares
+============================================================================================
+Model:                       OLS                       Adj. R-squared:              0.206   
+Dependent Variable:          onset                     AIC:                         390.0090
+Date:                        2025-08-27 12:44          BIC:                         398.1812
+No. Observations:            57                        Log-Likelihood:              -191.00 
+Df Model:                    3                         F-statistic:                 5.846   
+Df Residuals:                53                        Prob (F-statistic):          0.00159 
+R-squared:                   0.249                     Scale:                       51.254  
+--------------------------------------------------------------------------------------------
+                                           Coef.   Std.Err.    t    P>|t|   [0.025   0.975] 
+--------------------------------------------------------------------------------------------
+Intercept                                  38.3217   4.7496  8.0683 0.0000  28.7951  47.8483
+C(ecr_insecure)[T.np.True_]               -20.6721   5.0386 -4.1027 0.0001 -30.7783 -10.5659
+pat_antipathy                             -43.2072  12.2658 -3.5226 0.0009 -67.8094 -18.6051
+pat_antipathy:C(ecr_insecure)[T.np.True_]  44.5921  12.9421  3.4455 0.0011  18.6336  70.5506
+--------------------------------------------------------------------------------------------
+Omnibus:                       6.533                 Durbin-Watson:                    2.039
+Prob(Omnibus):                 0.038                 Jarque-Bera (JB):                 5.968
+Skew:                          0.785                 Prob(JB):                         0.051
+Kurtosis:                      3.219                 Condition No.:                    28   
+============================================================================================
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.",<statsmodels.regression.linear_model.RegressionResultsWrapper object at 0x000002E7A6D43E90>,0.07610431271195353
+rolerev,onset,ecr_insecure,52,,0.021638241422840366,3.5294003798709572,"Intercept                              43.202564
+C(ecr_insecure)[T.np.True_]           -23.384860
+rolerev                               -39.349620
+rolerev:C(ecr_insecure)[T.np.True_]    34.625785
+dtype: float64","Intercept                              0.000011
+C(ecr_insecure)[T.np.True_]            0.013096
+rolerev                                0.029421
+rolerev:C(ecr_insecure)[T.np.True_]    0.063613
+dtype: float64",361.8312491968375,369.6362240711632,nonrobust,"                           Results: Ordinary least squares
+=====================================================================================
+Model:                      OLS                    Adj. R-squared:           0.130   
+Dependent Variable:         onset                  AIC:                      361.8312
+Date:                       2025-08-27 12:44       BIC:                      369.6362
+No. Observations:           52                     Log-Likelihood:           -176.92 
+Df Model:                   3                      F-statistic:              3.529   
+Df Residuals:               48                     Prob (F-statistic):       0.0216  
+R-squared:                  0.181                  Scale:                    57.203  
+-------------------------------------------------------------------------------------
+                                     Coef.   Std.Err.    t    P>|t|   [0.025   0.975]
+-------------------------------------------------------------------------------------
+Intercept                            43.2026   8.7780  4.9217 0.0000  25.5533 60.8519
+C(ecr_insecure)[T.np.True_]         -23.3849   9.0746 -2.5770 0.0131 -41.6305 -5.1392
+rolerev                             -39.3496  17.5287 -2.2449 0.0294 -74.5935 -4.1057
+rolerev:C(ecr_insecure)[T.np.True_]  34.6258  18.2358  1.8988 0.0636  -2.0397 71.2912
+-------------------------------------------------------------------------------------
+Omnibus:                    10.647              Durbin-Watson:                 2.121 
+Prob(Omnibus):              0.005               Jarque-Bera (JB):              10.357
+Skew:                       0.960               Prob(JB):                      0.006 
+Kurtosis:                   4.045               Condition No.:                 38    
+=====================================================================================
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly
+specified.",<statsmodels.regression.linear_model.RegressionResultsWrapper object at 0x000002E7A1836DD0>,0.4466323934172657
+pat_neglect,onset,ecr_insecure,57,,0.027914524588579105,3.2787487113112785,"Intercept                                  33.560680
+C(ecr_insecure)[T.np.True_]               -16.853686
+pat_neglect                               -33.009709
+pat_neglect:C(ecr_insecure)[T.np.True_]    37.483434
+dtype: float64","Intercept                                  3.031040e-08
+C(ecr_insecure)[T.np.True_]                3.231253e-03
+pat_neglect                                4.174615e-02
+pat_neglect:C(ecr_insecure)[T.np.True_]    2.658915e-02
+dtype: float64",396.59947683692224,404.77168190826046,nonrobust,"                             Results: Ordinary least squares
+=========================================================================================
+Model:                      OLS                      Adj. R-squared:             0.109   
+Dependent Variable:         onset                    AIC:                        396.5995
+Date:                       2025-08-27 12:44         BIC:                        404.7717
+No. Observations:           57                       Log-Likelihood:             -194.30 
+Df Model:                   3                        F-statistic:                3.279   
+Df Residuals:               53                       Prob (F-statistic):         0.0279  
+R-squared:                  0.157                    Scale:                      57.536  
+-----------------------------------------------------------------------------------------
+                                         Coef.   Std.Err.    t    P>|t|   [0.025   0.975]
+-----------------------------------------------------------------------------------------
+Intercept                                33.5607   5.1748  6.4855 0.0000  23.1814 43.9399
+C(ecr_insecure)[T.np.True_]             -16.8537   5.4631 -3.0850 0.0032 -27.8112 -5.8962
+pat_neglect                             -33.0097  15.8195 -2.0867 0.0417 -64.7395 -1.2799
+pat_neglect:C(ecr_insecure)[T.np.True_]  37.4834  16.4322  2.2811 0.0266   4.5245 70.4423
+-----------------------------------------------------------------------------------------
+Omnibus:                      10.777               Durbin-Watson:                  2.137 
+Prob(Omnibus):                0.005                Jarque-Bera (JB):               10.590
+Skew:                         0.963                Prob(JB):                       0.005 
+Kurtosis:                     3.864                Condition No.:                  33    
+=========================================================================================
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly
+specified.",<statsmodels.regression.linear_model.RegressionResultsWrapper object at 0x000002E7A0422C10>,0.4466323934172657

@@ -1,0 +1,2313 @@
+x,y,mod,n,message,p,fvalue,params,pvalues,aic,bic,cov_type,summary,model,padj
+pat_psychab,n_attempts,ecr_anxious,54,,2.8401352819258023e-05,104.20770202020212,"Intercept                               7.478210e-01
+C(ecr_anxious)[T.-0.759]                5.779866e-01
+C(ecr_anxious)[T.-0.667]                2.314162e+00
+C(ecr_anxious)[T.-0.593]               -7.478210e-01
+C(ecr_anxious)[T.-0.574]                5.011810e-01
+C(ecr_anxious)[T.-0.533]               -3.529222e-01
+C(ecr_anxious)[T.-0.481]               -7.478210e-01
+C(ecr_anxious)[T.-0.444]               -7.478210e-01
+C(ecr_anxious)[T.-0.407]                1.071935e+00
+C(ecr_anxious)[T.-0.389]                2.521790e-01
+C(ecr_anxious)[T.-0.278]                5.011810e-01
+C(ecr_anxious)[T.-0.259]                5.011810e-01
+C(ecr_anxious)[T.-0.185]                3.565449e-01
+C(ecr_anxious)[T.-0.167]               -7.478210e-01
+C(ecr_anxious)[T.-0.148]               -7.478210e-01
+C(ecr_anxious)[T.-0.111]                9.282353e-01
+C(ecr_anxious)[T.-0.093]               -7.478210e-01
+C(ecr_anxious)[T.-0.056]               -6.832453e-01
+C(ecr_anxious)[T.-0.019]                6.242396e+00
+C(ecr_anxious)[T.0.019]                 4.496071e+00
+C(ecr_anxious)[T.0.037]                 1.708339e+00
+C(ecr_anxious)[T.0.056]                -7.478210e-01
+C(ecr_anxious)[T.0.13]                 -7.478210e-01
+C(ecr_anxious)[T.0.148]                -6.177142e-01
+C(ecr_anxious)[T.0.157]                 1.252179e+00
+C(ecr_anxious)[T.0.167]                -8.526597e-01
+C(ecr_anxious)[T.0.204]                 7.521790e-01
+C(ecr_anxious)[T.0.315]                -3.529222e-01
+C(ecr_anxious)[T.0.426]                 4.863451e-01
+C(ecr_anxious)[T.0.5]                  -7.478210e-01
+C(ecr_anxious)[T.0.556]                -6.177142e-01
+C(ecr_anxious)[T.0.611]                -6.177142e-01
+C(ecr_anxious)[T.0.63]                 -6.832453e-01
+C(ecr_anxious)[T.0.667]                 1.252179e+00
+C(ecr_anxious)[T.0.685]                -7.478210e-01
+C(ecr_anxious)[T.0.722]                -2.877320e-01
+C(ecr_anxious)[T.0.741]                -7.478210e-01
+C(ecr_anxious)[T.0.759]                -4.851671e-01
+C(ecr_anxious)[T.0.778]                -6.094728e-01
+C(ecr_anxious)[T.0.815]                 3.565449e-01
+C(ecr_anxious)[T.0.926]                -7.478210e-01
+pat_psychab                            -2.175479e+00
+pat_psychab:C(ecr_anxious)[T.-0.759]    9.031041e-02
+pat_psychab:C(ecr_anxious)[T.-0.667]    6.806358e-02
+pat_psychab:C(ecr_anxious)[T.-0.593]    2.175479e+00
+pat_psychab:C(ecr_anxious)[T.-0.574]    5.896247e-02
+pat_psychab:C(ecr_anxious)[T.-0.533]   -6.228039e-02
+pat_psychab:C(ecr_anxious)[T.-0.481]   -5.221058e-17
+pat_psychab:C(ecr_anxious)[T.-0.444]   -4.058646e-18
+pat_psychab:C(ecr_anxious)[T.-0.407]    5.359675e-01
+pat_psychab:C(ecr_anxious)[T.-0.389]   -3.220157e-17
+pat_psychab:C(ecr_anxious)[T.-0.278]    5.896247e-02
+pat_psychab:C(ecr_anxious)[T.-0.259]    5.896247e-02
+pat_psychab:C(ecr_anxious)[T.-0.185]    1.992457e-01
+pat_psychab:C(ecr_anxious)[T.-0.167]    0.000000e+00
+pat_psychab:C(ecr_anxious)[T.-0.148]    0.000000e+00
+pat_psychab:C(ecr_anxious)[T.-0.111]   -3.785113e-01
+pat_psychab:C(ecr_anxious)[T.-0.093]    0.000000e+00
+pat_psychab:C(ecr_anxious)[T.-0.056]   -2.009545e-02
+pat_psychab:C(ecr_anxious)[T.-0.019]    2.203198e+00
+pat_psychab:C(ecr_anxious)[T.0.019]     7.934243e-01
+pat_psychab:C(ecr_anxious)[T.0.037]     4.522074e-01
+pat_psychab:C(ecr_anxious)[T.0.056]     1.917548e+01
+pat_psychab:C(ecr_anxious)[T.0.13]      0.000000e+00
+pat_psychab:C(ecr_anxious)[T.0.148]    -3.633613e-02
+pat_psychab:C(ecr_anxious)[T.0.157]     0.000000e+00
+pat_psychab:C(ecr_anxious)[T.0.167]     7.933544e+00
+pat_psychab:C(ecr_anxious)[T.0.204]    -1.482452e+01
+pat_psychab:C(ecr_anxious)[T.0.315]    -6.228039e-02
+pat_psychab:C(ecr_anxious)[T.0.426]     3.242301e-01
+pat_psychab:C(ecr_anxious)[T.0.5]       5.413575e+00
+pat_psychab:C(ecr_anxious)[T.0.556]    -3.633613e-02
+pat_psychab:C(ecr_anxious)[T.0.611]    -3.633613e-02
+pat_psychab:C(ecr_anxious)[T.0.63]     -2.009545e-02
+pat_psychab:C(ecr_anxious)[T.0.667]    -2.582452e+01
+pat_psychab:C(ecr_anxious)[T.0.685]     0.000000e+00
+pat_psychab:C(ecr_anxious)[T.0.722]    -5.923893e-02
+pat_psychab:C(ecr_anxious)[T.0.741]     2.175479e+00
+pat_psychab:C(ecr_anxious)[T.0.759]    -5.707849e-02
+pat_psychab:C(ecr_anxious)[T.0.778]    -3.809205e-02
+pat_psychab:C(ecr_anxious)[T.0.815]     1.992457e-01
+pat_psychab:C(ecr_anxious)[T.0.926]     0.000000e+00
+dtype: float64","Intercept                               1.378551e-02
+C(ecr_anxious)[T.-0.759]                3.122429e-02
+C(ecr_anxious)[T.-0.667]                1.698584e-04
+C(ecr_anxious)[T.-0.593]                1.420361e-02
+C(ecr_anxious)[T.-0.574]                5.800079e-02
+C(ecr_anxious)[T.-0.533]                1.224805e-01
+C(ecr_anxious)[T.-0.481]                2.663771e-02
+C(ecr_anxious)[T.-0.444]                2.663771e-02
+C(ecr_anxious)[T.-0.407]                1.574023e-03
+C(ecr_anxious)[T.-0.389]                3.427254e-01
+C(ecr_anxious)[T.-0.278]                5.800079e-02
+C(ecr_anxious)[T.-0.259]                5.800079e-02
+C(ecr_anxious)[T.-0.185]                1.002522e-01
+C(ecr_anxious)[T.-0.167]                2.663771e-02
+C(ecr_anxious)[T.-0.148]                2.663771e-02
+C(ecr_anxious)[T.-0.111]                2.779492e-02
+C(ecr_anxious)[T.-0.093]                2.663771e-02
+C(ecr_anxious)[T.-0.056]                3.165065e-02
+C(ecr_anxious)[T.-0.019]                2.671852e-07
+C(ecr_anxious)[T.0.019]                 2.514662e-06
+C(ecr_anxious)[T.0.037]                 1.907201e-04
+C(ecr_anxious)[T.0.056]                 1.420361e-02
+C(ecr_anxious)[T.0.13]                  1.987755e-02
+C(ecr_anxious)[T.0.148]                 3.868816e-02
+C(ecr_anxious)[T.0.157]                 3.459366e-03
+C(ecr_anxious)[T.0.167]                 9.614045e-03
+C(ecr_anxious)[T.0.204]                 2.038929e-02
+C(ecr_anxious)[T.0.315]                 1.224805e-01
+C(ecr_anxious)[T.0.426]                 4.802922e-02
+C(ecr_anxious)[T.0.5]                   2.535476e-02
+C(ecr_anxious)[T.0.556]                 3.868816e-02
+C(ecr_anxious)[T.0.611]                 3.868816e-02
+C(ecr_anxious)[T.0.63]                  3.165065e-02
+C(ecr_anxious)[T.0.667]                 1.900036e-03
+C(ecr_anxious)[T.0.685]                 2.663771e-02
+C(ecr_anxious)[T.0.722]                 1.787071e-01
+C(ecr_anxious)[T.0.741]                 1.910492e-02
+C(ecr_anxious)[T.0.759]                 6.388587e-02
+C(ecr_anxious)[T.0.778]                 3.975822e-02
+C(ecr_anxious)[T.0.815]                 1.002522e-01
+C(ecr_anxious)[T.0.926]                 2.663771e-02
+pat_psychab                             8.836909e-03
+pat_psychab:C(ecr_anxious)[T.-0.759]    3.122429e-02
+pat_psychab:C(ecr_anxious)[T.-0.667]    1.698584e-04
+pat_psychab:C(ecr_anxious)[T.-0.593]    4.975004e-01
+pat_psychab:C(ecr_anxious)[T.-0.574]    5.800079e-02
+pat_psychab:C(ecr_anxious)[T.-0.533]    1.224805e-01
+pat_psychab:C(ecr_anxious)[T.-0.481]    2.081618e-02
+pat_psychab:C(ecr_anxious)[T.-0.444]    6.361304e-01
+pat_psychab:C(ecr_anxious)[T.-0.407]    1.574023e-03
+pat_psychab:C(ecr_anxious)[T.-0.389]    2.037806e-02
+pat_psychab:C(ecr_anxious)[T.-0.278]    5.800079e-02
+pat_psychab:C(ecr_anxious)[T.-0.259]    5.800079e-02
+pat_psychab:C(ecr_anxious)[T.-0.185]    1.002522e-01
+pat_psychab:C(ecr_anxious)[T.-0.167]             NaN
+pat_psychab:C(ecr_anxious)[T.-0.148]             NaN
+pat_psychab:C(ecr_anxious)[T.-0.111]    6.015316e-01
+pat_psychab:C(ecr_anxious)[T.-0.093]             NaN
+pat_psychab:C(ecr_anxious)[T.-0.056]    3.165065e-02
+pat_psychab:C(ecr_anxious)[T.-0.019]    2.671852e-07
+pat_psychab:C(ecr_anxious)[T.0.019]     2.514662e-06
+pat_psychab:C(ecr_anxious)[T.0.037]     1.907201e-04
+pat_psychab:C(ecr_anxious)[T.0.056]     1.337676e-03
+pat_psychab:C(ecr_anxious)[T.0.13]               NaN
+pat_psychab:C(ecr_anxious)[T.0.148]     3.868816e-02
+pat_psychab:C(ecr_anxious)[T.0.157]              NaN
+pat_psychab:C(ecr_anxious)[T.0.167]     4.709063e-04
+pat_psychab:C(ecr_anxious)[T.0.204]     4.150665e-03
+pat_psychab:C(ecr_anxious)[T.0.315]     1.224805e-01
+pat_psychab:C(ecr_anxious)[T.0.426]     4.802922e-02
+pat_psychab:C(ecr_anxious)[T.0.5]       2.613227e-04
+pat_psychab:C(ecr_anxious)[T.0.556]     3.868816e-02
+pat_psychab:C(ecr_anxious)[T.0.611]     3.868816e-02
+pat_psychab:C(ecr_anxious)[T.0.63]      3.165065e-02
+pat_psychab:C(ecr_anxious)[T.0.667]     1.374339e-04
+pat_psychab:C(ecr_anxious)[T.0.685]              NaN
+pat_psychab:C(ecr_anxious)[T.0.722]     1.787071e-01
+pat_psychab:C(ecr_anxious)[T.0.741]     1.620930e-02
+pat_psychab:C(ecr_anxious)[T.0.759]     6.388587e-02
+pat_psychab:C(ecr_anxious)[T.0.778]     3.975822e-02
+pat_psychab:C(ecr_anxious)[T.0.815]     1.002522e-01
+pat_psychab:C(ecr_anxious)[T.0.926]              NaN
+dtype: float64",-94.96863673992618,2.4915815417232636,nonrobust,"                            Results: Ordinary least squares
+========================================================================================
+Model:                       OLS                     Adj. R-squared:            0.989   
+Dependent Variable:          n_attempts              AIC:                       -94.9686
+Date:                        2025-08-27 12:44        BIC:                       2.4916  
+No. Observations:            54                      Log-Likelihood:            96.484  
+Df Model:                    48                      F-statistic:               104.2   
+Df Residuals:                5                       Prob (F-statistic):        2.84e-05
+R-squared:                   0.999                   Scale:                     0.017742
+----------------------------------------------------------------------------------------
+                                      Coef.   Std.Err.    t     P>|t|   [0.025   0.975] 
+----------------------------------------------------------------------------------------
+Intercept                              0.7478   0.2013   3.7148 0.0138   0.2303   1.2653
+C(ecr_anxious)[T.-0.759]               0.5780   0.1947   2.9681 0.0312   0.0774   1.0786
+C(ecr_anxious)[T.-0.667]               2.3142   0.2311  10.0133 0.0002   1.7201   2.9082
+C(ecr_anxious)[T.-0.593]              -0.7478   0.2029  -3.6861 0.0142  -1.2693  -0.2263
+C(ecr_anxious)[T.-0.574]               0.5012   0.2046   2.4491 0.0580  -0.0249   1.0272
+C(ecr_anxious)[T.-0.533]              -0.3529   0.1901  -1.8568 0.1225  -0.8415   0.1357
+C(ecr_anxious)[T.-0.481]              -0.7478   0.2407  -3.1071 0.0266  -1.3665  -0.1291
+C(ecr_anxious)[T.-0.444]              -0.7478   0.2407  -3.1071 0.0266  -1.3665  -0.1291
+C(ecr_anxious)[T.-0.407]               1.0719   0.1724   6.2169 0.0016   0.6287   1.5152
+C(ecr_anxious)[T.-0.389]               0.2522   0.2407   1.0478 0.3427  -0.3665   0.8709
+C(ecr_anxious)[T.-0.278]               0.5012   0.2046   2.4491 0.0580  -0.0249   1.0272
+C(ecr_anxious)[T.-0.259]               0.5012   0.2046   2.4491 0.0580  -0.0249   1.0272
+C(ecr_anxious)[T.-0.185]               0.3565   0.1771   2.0131 0.1003  -0.0987   0.8118
+C(ecr_anxious)[T.-0.167]              -0.7478   0.2407  -3.1071 0.0266  -1.3665  -0.1291
+C(ecr_anxious)[T.-0.148]              -0.7478   0.2407  -3.1071 0.0266  -1.3665  -0.1291
+C(ecr_anxious)[T.-0.111]               0.9282   0.3024   3.0696 0.0278   0.1509   1.7056
+C(ecr_anxious)[T.-0.093]              -0.7478   0.2407  -3.1071 0.0266  -1.3665  -0.1291
+C(ecr_anxious)[T.-0.056]              -0.6832   0.2311  -2.9564 0.0317  -1.2773  -0.0892
+C(ecr_anxious)[T.-0.019]               6.2424   0.1682  37.1214 0.0000   5.8101   6.6747
+C(ecr_anxious)[T.0.019]                4.4961   0.1901  23.6542 0.0000   4.0075   4.9847
+C(ecr_anxious)[T.0.037]                1.7083   0.1748   9.7741 0.0002   1.2590   2.1576
+C(ecr_anxious)[T.0.056]               -0.7478   0.2029  -3.6861 0.0142  -1.2693  -0.2263
+C(ecr_anxious)[T.0.13]                -0.7478   0.2219  -3.3706 0.0199  -1.3182  -0.1775
+C(ecr_anxious)[T.0.148]               -0.6177   0.2218  -2.7847 0.0387  -1.1879  -0.0475
+C(ecr_anxious)[T.0.157]                1.2522   0.2407   5.2027 0.0035   0.6335   1.8709
+C(ecr_anxious)[T.0.167]               -0.8527   0.2094  -4.0721 0.0096  -1.3909  -0.3144
+C(ecr_anxious)[T.0.204]                0.7522   0.2247   3.3473 0.0204   0.1745   1.3298
+C(ecr_anxious)[T.0.315]               -0.3529   0.1901  -1.8568 0.1225  -0.8415   0.1357
+C(ecr_anxious)[T.0.426]                0.4863   0.1868   2.6038 0.0480   0.0062   0.9665
+C(ecr_anxious)[T.0.5]                 -0.7478   0.2373  -3.1508 0.0254  -1.3579  -0.1377
+C(ecr_anxious)[T.0.556]               -0.6177   0.2218  -2.7847 0.0387  -1.1879  -0.0475
+C(ecr_anxious)[T.0.611]               -0.6177   0.2218  -2.7847 0.0387  -1.1879  -0.0475
+C(ecr_anxious)[T.0.63]                -0.6832   0.2311  -2.9564 0.0317  -1.2773  -0.0892
+C(ecr_anxious)[T.0.667]                1.2522   0.2100   5.9615 0.0019   0.7122   1.7921
+C(ecr_anxious)[T.0.685]               -0.7478   0.2407  -3.1071 0.0266  -1.3665  -0.1291
+C(ecr_anxious)[T.0.722]               -0.2877   0.1840  -1.5635 0.1787  -0.7608   0.1853
+C(ecr_anxious)[T.0.741]               -0.7478   0.2195  -3.4070 0.0191  -1.3120  -0.1836
+C(ecr_anxious)[T.0.759]               -0.4852   0.2046  -2.3708 0.0639  -1.0112   0.0409
+C(ecr_anxious)[T.0.778]               -0.6095   0.2207  -2.7616 0.0398  -1.1768  -0.0422
+C(ecr_anxious)[T.0.815]                0.3565   0.1771   2.0131 0.1003  -0.0987   0.8118
+C(ecr_anxious)[T.0.926]               -0.7478   0.2407  -3.1071 0.0266  -1.3665  -0.1291
+pat_psychab                           -2.1755   0.5231  -4.1585 0.0088  -3.5203  -0.8307
+pat_psychab:C(ecr_anxious)[T.-0.759]   0.0903   0.0304   2.9681 0.0312   0.0121   0.1685
+pat_psychab:C(ecr_anxious)[T.-0.667]   0.0681   0.0068  10.0133 0.0002   0.0506   0.0855
+pat_psychab:C(ecr_anxious)[T.-0.593]   2.1755   2.9754   0.7311 0.4975  -5.4731   9.8241
+pat_psychab:C(ecr_anxious)[T.-0.574]   0.0590   0.0241   2.4491 0.0580  -0.0029   0.1208
+pat_psychab:C(ecr_anxious)[T.-0.533]  -0.0623   0.0335  -1.8568 0.1225  -0.1485   0.0239
+pat_psychab:C(ecr_anxious)[T.-0.481]  -0.0000   0.0000  -3.3284 0.0208  -0.0000  -0.0000
+pat_psychab:C(ecr_anxious)[T.-0.444]  -0.0000   0.0000  -0.5033 0.6361  -0.0000   0.0000
+pat_psychab:C(ecr_anxious)[T.-0.407]   0.5360   0.0862   6.2169 0.0016   0.3144   0.7576
+pat_psychab:C(ecr_anxious)[T.-0.389]  -0.0000   0.0000  -3.3478 0.0204  -0.0000  -0.0000
+pat_psychab:C(ecr_anxious)[T.-0.278]   0.0590   0.0241   2.4491 0.0580  -0.0029   0.1208
+pat_psychab:C(ecr_anxious)[T.-0.259]   0.0590   0.0241   2.4491 0.0580  -0.0029   0.1208
+pat_psychab:C(ecr_anxious)[T.-0.185]   0.1992   0.0990   2.0131 0.1003  -0.0552   0.4537
+pat_psychab:C(ecr_anxious)[T.-0.167]   0.0000   0.0000      nan    nan   0.0000   0.0000
+pat_psychab:C(ecr_anxious)[T.-0.148]   0.0000   0.0000      nan    nan   0.0000   0.0000
+pat_psychab:C(ecr_anxious)[T.-0.111]  -0.3785   0.6795  -0.5570 0.6015  -2.1253   1.3683
+pat_psychab:C(ecr_anxious)[T.-0.093]   0.0000   0.0000      nan    nan   0.0000   0.0000
+pat_psychab:C(ecr_anxious)[T.-0.056]  -0.0201   0.0068  -2.9564 0.0317  -0.0376  -0.0026
+pat_psychab:C(ecr_anxious)[T.-0.019]   2.2032   0.0594  37.1214 0.0000   2.0506   2.3558
+pat_psychab:C(ecr_anxious)[T.0.019]    0.7934   0.0335  23.6542 0.0000   0.7072   0.8796
+pat_psychab:C(ecr_anxious)[T.0.037]    0.4522   0.0463   9.7741 0.0002   0.3333   0.5711
+pat_psychab:C(ecr_anxious)[T.0.056]   19.1755   2.9754   6.4446 0.0013  11.5269  26.8241
+pat_psychab:C(ecr_anxious)[T.0.13]     0.0000   0.0000      nan    nan   0.0000   0.0000
+pat_psychab:C(ecr_anxious)[T.0.148]   -0.0363   0.0130  -2.7847 0.0387  -0.0699  -0.0028
+pat_psychab:C(ecr_anxious)[T.0.157]    0.0000   0.0000      nan    nan   0.0000   0.0000
+pat_psychab:C(ecr_anxious)[T.0.167]    7.9335   0.9821   8.0782 0.0005   5.4090  10.4581
+pat_psychab:C(ecr_anxious)[T.0.204]  -14.8245   2.9726  -4.9870 0.0042 -22.4659  -7.1831
+pat_psychab:C(ecr_anxious)[T.0.315]   -0.0623   0.0335  -1.8568 0.1225  -0.1485   0.0239
+pat_psychab:C(ecr_anxious)[T.0.426]    0.3242   0.1245   2.6038 0.0480   0.0041   0.6443
+pat_psychab:C(ecr_anxious)[T.0.5]      5.4136   0.5917   9.1500 0.0003   3.8927   6.9345
+pat_psychab:C(ecr_anxious)[T.0.556]   -0.0363   0.0130  -2.7847 0.0387  -0.0699  -0.0028
+pat_psychab:C(ecr_anxious)[T.0.611]   -0.0363   0.0130  -2.7847 0.0387  -0.0699  -0.0028
+pat_psychab:C(ecr_anxious)[T.0.63]    -0.0201   0.0068  -2.9564 0.0317  -0.0376  -0.0026
+pat_psychab:C(ecr_anxious)[T.0.667]  -25.8245   2.4678 -10.4647 0.0001 -32.1681 -19.4809
+pat_psychab:C(ecr_anxious)[T.0.685]    0.0000   0.0000      nan    nan   0.0000   0.0000
+pat_psychab:C(ecr_anxious)[T.0.722]   -0.0592   0.0379  -1.5635 0.1787  -0.1566   0.0382
+pat_psychab:C(ecr_anxious)[T.0.741]    2.1755   0.6110   3.5603 0.0162   0.6048   3.7462
+pat_psychab:C(ecr_anxious)[T.0.759]   -0.0571   0.0241  -2.3708 0.0639  -0.1190   0.0048
+pat_psychab:C(ecr_anxious)[T.0.778]   -0.0381   0.0138  -2.7616 0.0398  -0.0735  -0.0026
+pat_psychab:C(ecr_anxious)[T.0.815]    0.1992   0.0990   2.0131 0.1003  -0.0552   0.4537
+pat_psychab:C(ecr_anxious)[T.0.926]    0.0000   0.0000      nan    nan   0.0000   0.0000
+----------------------------------------------------------------------------------------
+Omnibus:                 64.688           Durbin-Watson:              1.787             
+Prob(Omnibus):           0.000            Jarque-Bera (JB):           946.309           
+Skew:                    -2.797           Prob(JB):                   0.000             
+Kurtosis:                22.730           Condition No.:              230083824720346560
+========================================================================================
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly
+specified.
+[2] The input rank is higher than the number of observations.
+[3] The smallest eigenvalue is 1.07e-33. This might indicate that                there
+are strong multicollinearity problems or that the design                matrix is
+singular.",<statsmodels.regression.linear_model.RegressionResultsWrapper object at 0x000002E7AAEC7850>,0.0007536143033031734
+physab,n_attempts,ecr_anxious,60,,3.1400595970965555e-05,19.008000000000003,"Intercept                          6.204131e-15
+C(ecr_anxious)[T.-0.759]           1.000000e+00
+C(ecr_anxious)[T.-0.667]           1.866892e+00
+C(ecr_anxious)[T.-0.593]           8.442282e-16
+C(ecr_anxious)[T.-0.574]           6.642747e-01
+C(ecr_anxious)[T.-0.533]          -1.897963e-15
+C(ecr_anxious)[T.-0.481]           2.164477e-16
+C(ecr_anxious)[T.-0.444]          -1.520387e-01
+C(ecr_anxious)[T.-0.407]           1.000000e+00
+C(ecr_anxious)[T.-0.389]           1.000000e+00
+C(ecr_anxious)[T.-0.278]           6.642747e-01
+C(ecr_anxious)[T.-0.259]           1.000000e+00
+C(ecr_anxious)[T.-0.185]          -2.711661e-16
+C(ecr_anxious)[T.-0.167]           8.252771e-16
+C(ecr_anxious)[T.-0.148]          -3.290997e-15
+C(ecr_anxious)[T.-0.111]           1.000000e+00
+C(ecr_anxious)[T.-0.093]          -5.034181e-16
+C(ecr_anxious)[T.-0.056]           3.000000e+00
+C(ecr_anxious)[T.-0.019]           7.000000e+00
+C(ecr_anxious)[T.0.019]            3.741534e+00
+C(ecr_anxious)[T.0.037]            2.000000e+00
+C(ecr_anxious)[T.0.039]            1.000000e+00
+C(ecr_anxious)[T.0.056]            5.000000e-01
+C(ecr_anxious)[T.0.093]            3.294412e+00
+C(ecr_anxious)[T.0.13]             4.058413e-15
+C(ecr_anxious)[T.0.148]           -2.446198e-15
+C(ecr_anxious)[T.0.157]            2.000000e+00
+C(ecr_anxious)[T.0.167]           -2.972563e-16
+C(ecr_anxious)[T.0.2]              2.088649e-16
+C(ecr_anxious)[T.0.204]            5.000000e-01
+C(ecr_anxious)[T.0.315]           -8.744260e-16
+C(ecr_anxious)[T.0.426]            1.678926e-15
+C(ecr_anxious)[T.0.5]             -3.358109e-15
+C(ecr_anxious)[T.0.556]           -4.015216e-15
+C(ecr_anxious)[T.0.588]           -2.864153e-16
+C(ecr_anxious)[T.0.611]           -2.584657e-01
+C(ecr_anxious)[T.0.63]             1.459774e-15
+C(ecr_anxious)[T.0.667]           -2.452107e-15
+C(ecr_anxious)[T.0.685]           -2.904109e-01
+C(ecr_anxious)[T.0.722]           -9.678335e-16
+C(ecr_anxious)[T.0.741]            3.408499e-15
+C(ecr_anxious)[T.0.759]           -4.053413e-16
+C(ecr_anxious)[T.0.778]            7.804829e-16
+C(ecr_anxious)[T.0.815]            7.098084e-16
+C(ecr_anxious)[T.0.926]           -3.101589e-01
+physab                             6.461643e-01
+physab:C(ecr_anxious)[T.-0.759]   -1.347786e-16
+physab:C(ecr_anxious)[T.-0.667]    1.166808e+00
+physab:C(ecr_anxious)[T.-0.593]    3.224589e-16
+physab:C(ecr_anxious)[T.-0.574]    2.491030e-01
+physab:C(ecr_anxious)[T.-0.533]    3.137386e-16
+physab:C(ecr_anxious)[T.-0.481]    2.751665e-16
+physab:C(ecr_anxious)[T.-0.444]   -3.800967e-02
+physab:C(ecr_anxious)[T.-0.407]    2.024145e-16
+physab:C(ecr_anxious)[T.-0.389]    8.308214e-17
+physab:C(ecr_anxious)[T.-0.278]    2.491030e-01
+physab:C(ecr_anxious)[T.-0.259]    1.500768e-16
+physab:C(ecr_anxious)[T.-0.185]   -8.870820e-17
+physab:C(ecr_anxious)[T.-0.167]   -3.086103e-17
+physab:C(ecr_anxious)[T.-0.148]    0.000000e+00
+physab:C(ecr_anxious)[T.-0.111]   -1.646164e+00
+physab:C(ecr_anxious)[T.-0.093]    0.000000e+00
+physab:C(ecr_anxious)[T.-0.056]   -1.264616e+01
+physab:C(ecr_anxious)[T.-0.019]    0.000000e+00
+physab:C(ecr_anxious)[T.0.019]     1.870767e+00
+physab:C(ecr_anxious)[T.0.037]     0.000000e+00
+physab:C(ecr_anxious)[T.0.039]     0.000000e+00
+physab:C(ecr_anxious)[T.0.056]     0.000000e+00
+physab:C(ecr_anxious)[T.0.093]     1.235404e+00
+physab:C(ecr_anxious)[T.0.13]     -6.461643e-01
+physab:C(ecr_anxious)[T.0.148]     0.000000e+00
+physab:C(ecr_anxious)[T.0.157]     0.000000e+00
+physab:C(ecr_anxious)[T.0.167]     7.353836e+00
+physab:C(ecr_anxious)[T.0.2]       0.000000e+00
+physab:C(ecr_anxious)[T.0.204]     0.000000e+00
+physab:C(ecr_anxious)[T.0.315]     0.000000e+00
+physab:C(ecr_anxious)[T.0.426]     0.000000e+00
+physab:C(ecr_anxious)[T.0.5]       2.020502e+00
+physab:C(ecr_anxious)[T.0.556]     0.000000e+00
+physab:C(ecr_anxious)[T.0.588]     0.000000e+00
+physab:C(ecr_anxious)[T.0.611]    -1.292329e-01
+physab:C(ecr_anxious)[T.0.63]      0.000000e+00
+physab:C(ecr_anxious)[T.0.667]     2.020502e+00
+physab:C(ecr_anxious)[T.0.685]    -1.815068e-01
+physab:C(ecr_anxious)[T.0.722]     0.000000e+00
+physab:C(ecr_anxious)[T.0.741]     0.000000e+00
+physab:C(ecr_anxious)[T.0.759]     0.000000e+00
+physab:C(ecr_anxious)[T.0.778]     0.000000e+00
+physab:C(ecr_anxious)[T.0.815]     0.000000e+00
+physab:C(ecr_anxious)[T.0.926]    -2.326192e-01
+dtype: float64","Intercept                          1.000000e+00
+C(ecr_anxious)[T.-0.759]           6.290251e-02
+C(ecr_anxious)[T.-0.667]           5.059820e-04
+C(ecr_anxious)[T.-0.593]           1.000000e+00
+C(ecr_anxious)[T.-0.574]           1.372267e-01
+C(ecr_anxious)[T.-0.533]           1.000000e+00
+C(ecr_anxious)[T.-0.481]           1.000000e+00
+C(ecr_anxious)[T.-0.444]           7.337882e-01
+C(ecr_anxious)[T.-0.407]           3.678750e-02
+C(ecr_anxious)[T.-0.389]           6.290251e-02
+C(ecr_anxious)[T.-0.278]           1.372267e-01
+C(ecr_anxious)[T.-0.259]           6.290251e-02
+C(ecr_anxious)[T.-0.185]           1.000000e+00
+C(ecr_anxious)[T.-0.167]           1.000000e+00
+C(ecr_anxious)[T.-0.148]           1.000000e+00
+C(ecr_anxious)[T.-0.111]           6.290251e-02
+C(ecr_anxious)[T.-0.093]           1.000000e+00
+C(ecr_anxious)[T.-0.056]           1.307034e-04
+C(ecr_anxious)[T.-0.019]           1.231505e-07
+C(ecr_anxious)[T.0.019]            4.059820e-06
+C(ecr_anxious)[T.0.037]            2.165840e-03
+C(ecr_anxious)[T.0.039]            6.290251e-02
+C(ecr_anxious)[T.0.056]            2.517595e-01
+C(ecr_anxious)[T.0.093]            2.021707e-05
+C(ecr_anxious)[T.0.13]             1.000000e+00
+C(ecr_anxious)[T.0.148]            1.000000e+00
+C(ecr_anxious)[T.0.157]            2.165840e-03
+C(ecr_anxious)[T.0.167]            1.000000e+00
+C(ecr_anxious)[T.0.2]              1.000000e+00
+C(ecr_anxious)[T.0.204]            2.517595e-01
+C(ecr_anxious)[T.0.315]            1.000000e+00
+C(ecr_anxious)[T.0.426]            1.000000e+00
+C(ecr_anxious)[T.0.5]              1.000000e+00
+C(ecr_anxious)[T.0.556]            1.000000e+00
+C(ecr_anxious)[T.0.588]            1.000000e+00
+C(ecr_anxious)[T.0.611]            5.133787e-01
+C(ecr_anxious)[T.0.63]             1.000000e+00
+C(ecr_anxious)[T.0.667]            1.000000e+00
+C(ecr_anxious)[T.0.685]            4.325251e-01
+C(ecr_anxious)[T.0.722]            1.000000e+00
+C(ecr_anxious)[T.0.741]            1.000000e+00
+C(ecr_anxious)[T.0.759]            1.000000e+00
+C(ecr_anxious)[T.0.778]            1.000000e+00
+C(ecr_anxious)[T.0.815]            1.000000e+00
+C(ecr_anxious)[T.0.926]            3.704034e-01
+physab                             1.883371e-01
+physab:C(ecr_anxious)[T.-0.759]    2.962485e-01
+physab:C(ecr_anxious)[T.-0.667]    5.059820e-04
+physab:C(ecr_anxious)[T.-0.593]    1.420315e-03
+physab:C(ecr_anxious)[T.-0.574]    1.372267e-01
+physab:C(ecr_anxious)[T.-0.533]    1.643412e-03
+physab:C(ecr_anxious)[T.-0.481]    1.761193e-03
+physab:C(ecr_anxious)[T.-0.444]    7.337882e-01
+physab:C(ecr_anxious)[T.-0.407]    3.346440e-03
+physab:C(ecr_anxious)[T.-0.389]    2.008184e-01
+physab:C(ecr_anxious)[T.-0.278]    1.372267e-01
+physab:C(ecr_anxious)[T.-0.259]    4.942198e-03
+physab:C(ecr_anxious)[T.-0.185]    2.127254e-03
+physab:C(ecr_anxious)[T.-0.167]    8.901683e-02
+physab:C(ecr_anxious)[T.-0.148]             NaN
+physab:C(ecr_anxious)[T.-0.111]    2.523636e-02
+physab:C(ecr_anxious)[T.-0.093]             NaN
+physab:C(ecr_anxious)[T.-0.056]    4.262522e-05
+physab:C(ecr_anxious)[T.-0.019]             NaN
+physab:C(ecr_anxious)[T.0.019]     4.059820e-06
+physab:C(ecr_anxious)[T.0.037]              NaN
+physab:C(ecr_anxious)[T.0.039]              NaN
+physab:C(ecr_anxious)[T.0.056]              NaN
+physab:C(ecr_anxious)[T.0.093]     2.021707e-05
+physab:C(ecr_anxious)[T.0.13]      5.110537e-01
+physab:C(ecr_anxious)[T.0.148]              NaN
+physab:C(ecr_anxious)[T.0.157]              NaN
+physab:C(ecr_anxious)[T.0.167]     2.186042e-02
+physab:C(ecr_anxious)[T.0.2]                NaN
+physab:C(ecr_anxious)[T.0.204]              NaN
+physab:C(ecr_anxious)[T.0.315]              NaN
+physab:C(ecr_anxious)[T.0.426]              NaN
+physab:C(ecr_anxious)[T.0.5]       1.982049e-02
+physab:C(ecr_anxious)[T.0.556]              NaN
+physab:C(ecr_anxious)[T.0.588]              NaN
+physab:C(ecr_anxious)[T.0.611]     5.133787e-01
+physab:C(ecr_anxious)[T.0.63]               NaN
+physab:C(ecr_anxious)[T.0.667]     1.982049e-02
+physab:C(ecr_anxious)[T.0.685]     4.325251e-01
+physab:C(ecr_anxious)[T.0.722]              NaN
+physab:C(ecr_anxious)[T.0.741]              NaN
+physab:C(ecr_anxious)[T.0.759]              NaN
+physab:C(ecr_anxious)[T.0.778]              NaN
+physab:C(ecr_anxious)[T.0.815]              NaN
+physab:C(ecr_anxious)[T.0.926]     3.704034e-01
+dtype: float64",26.611950251234703,133.42352292456184,nonrobust,"                         Results: Ordinary least squares
+=================================================================================
+Model:                    OLS                   Adj. R-squared:          0.939   
+Dependent Variable:       n_attempts            AIC:                     26.6120 
+Date:                     2025-08-27 12:44      BIC:                     133.4235
+No. Observations:         60                    Log-Likelihood:          37.694  
+Df Model:                 50                    F-statistic:             19.01   
+Df Residuals:             9                     Prob (F-statistic):      3.14e-05
+R-squared:                0.991                 Scale:                   0.11111 
+---------------------------------------------------------------------------------
+                                 Coef.   Std.Err.    t    P>|t|   [0.025   0.975]
+---------------------------------------------------------------------------------
+Intercept                         0.0000   0.3333  0.0000 1.0000  -0.7541  0.7541
+C(ecr_anxious)[T.-0.759]          1.0000   0.4714  2.1213 0.0629  -0.0664  2.0664
+C(ecr_anxious)[T.-0.667]          1.8669   0.3535  5.2817 0.0005   1.0673  2.6665
+C(ecr_anxious)[T.-0.593]          0.0000   0.4082  0.0000 1.0000  -0.9235  0.9235
+C(ecr_anxious)[T.-0.574]          0.6643   0.4072  1.6315 0.1372  -0.2568  1.5853
+C(ecr_anxious)[T.-0.533]         -0.0000   0.4714 -0.0000 1.0000  -1.0664  1.0664
+C(ecr_anxious)[T.-0.481]          0.0000   0.4714  0.0000 1.0000  -1.0664  1.0664
+C(ecr_anxious)[T.-0.444]         -0.1520   0.4334 -0.3508 0.7338  -1.1324  0.8283
+C(ecr_anxious)[T.-0.407]          1.0000   0.4082  2.4495 0.0368   0.0765  1.9235
+C(ecr_anxious)[T.-0.389]          1.0000   0.4714  2.1213 0.0629  -0.0664  2.0664
+C(ecr_anxious)[T.-0.278]          0.6643   0.4072  1.6315 0.1372  -0.2568  1.5853
+C(ecr_anxious)[T.-0.259]          1.0000   0.4714  2.1213 0.0629  -0.0664  2.0664
+C(ecr_anxious)[T.-0.185]         -0.0000   0.4714 -0.0000 1.0000  -1.0664  1.0664
+C(ecr_anxious)[T.-0.167]          0.0000   0.4714  0.0000 1.0000  -1.0664  1.0664
+C(ecr_anxious)[T.-0.148]         -0.0000   0.4714 -0.0000 1.0000  -1.0664  1.0664
+C(ecr_anxious)[T.-0.111]          1.0000   0.4714  2.1213 0.0629  -0.0664  2.0664
+C(ecr_anxious)[T.-0.093]         -0.0000   0.4714 -0.0000 1.0000  -1.0664  1.0664
+C(ecr_anxious)[T.-0.056]          3.0000   0.4714  6.3640 0.0001   1.9336  4.0664
+C(ecr_anxious)[T.-0.019]          7.0000   0.4714 14.8492 0.0000   5.9336  8.0664
+C(ecr_anxious)[T.0.019]           3.7415   0.3799  9.8493 0.0000   2.8822  4.6009
+C(ecr_anxious)[T.0.037]           2.0000   0.4714  4.2426 0.0022   0.9336  3.0664
+C(ecr_anxious)[T.0.039]           1.0000   0.4714  2.1213 0.0629  -0.0664  2.0664
+C(ecr_anxious)[T.0.056]           0.5000   0.4082  1.2247 0.2518  -0.4235  1.4235
+C(ecr_anxious)[T.0.093]           3.2944   0.4072  8.0911 0.0000   2.3733  4.2155
+C(ecr_anxious)[T.0.13]            0.0000   0.4714  0.0000 1.0000  -1.0664  1.0664
+C(ecr_anxious)[T.0.148]          -0.0000   0.4714 -0.0000 1.0000  -1.0664  1.0664
+C(ecr_anxious)[T.0.157]           2.0000   0.4714  4.2426 0.0022   0.9336  3.0664
+C(ecr_anxious)[T.0.167]          -0.0000   0.3727 -0.0000 1.0000  -0.8431  0.8431
+C(ecr_anxious)[T.0.2]             0.0000   0.4714  0.0000 1.0000  -1.0664  1.0664
+C(ecr_anxious)[T.0.204]           0.5000   0.4082  1.2247 0.2518  -0.4235  1.4235
+C(ecr_anxious)[T.0.315]          -0.0000   0.4714 -0.0000 1.0000  -1.0664  1.0664
+C(ecr_anxious)[T.0.426]           0.0000   0.4714  0.0000 1.0000  -1.0664  1.0664
+C(ecr_anxious)[T.0.5]            -0.0000   0.4714 -0.0000 1.0000  -1.0664  1.0664
+C(ecr_anxious)[T.0.556]          -0.0000   0.4714 -0.0000 1.0000  -1.0664  1.0664
+C(ecr_anxious)[T.0.588]          -0.0000   0.4714 -0.0000 1.0000  -1.0664  1.0664
+C(ecr_anxious)[T.0.611]          -0.2585   0.3799 -0.6804 0.5134  -1.1178  0.6009
+C(ecr_anxious)[T.0.63]            0.0000   0.4714  0.0000 1.0000  -1.0664  1.0664
+C(ecr_anxious)[T.0.667]          -0.0000   0.4714 -0.0000 1.0000  -1.0664  1.0664
+C(ecr_anxious)[T.0.685]          -0.2904   0.3535 -0.8216 0.4325  -1.0900  0.5092
+C(ecr_anxious)[T.0.722]          -0.0000   0.4714 -0.0000 1.0000  -1.0664  1.0664
+C(ecr_anxious)[T.0.741]           0.0000   0.3849  0.0000 1.0000  -0.8707  0.8707
+C(ecr_anxious)[T.0.759]          -0.0000   0.4714 -0.0000 1.0000  -1.0664  1.0664
+C(ecr_anxious)[T.0.778]           0.0000   0.4714  0.0000 1.0000  -1.0664  1.0664
+C(ecr_anxious)[T.0.815]           0.0000   0.4714  0.0000 1.0000  -1.0664  1.0664
+C(ecr_anxious)[T.0.926]          -0.3102   0.3290 -0.9428 0.3704  -1.0544  0.4340
+physab                            0.6462   0.4539  1.4234 0.1883  -0.3807  1.6731
+physab:C(ecr_anxious)[T.-0.759]  -0.0000   0.0000 -1.1088 0.2962  -0.0000  0.0000
+physab:C(ecr_anxious)[T.-0.667]   1.1668   0.2209  5.2817 0.0005   0.6671  1.6666
+physab:C(ecr_anxious)[T.-0.593]   0.0000   0.0000  4.5329 0.0014   0.0000  0.0000
+physab:C(ecr_anxious)[T.-0.574]   0.2491   0.1527  1.6315 0.1372  -0.0963  0.5945
+physab:C(ecr_anxious)[T.-0.533]   0.0000   0.0000  4.4316 0.0016   0.0000  0.0000
+physab:C(ecr_anxious)[T.-0.481]   0.0000   0.0000  4.3839 0.0018   0.0000  0.0000
+physab:C(ecr_anxious)[T.-0.444]  -0.0380   0.1083 -0.3508 0.7338  -0.2831  0.2071
+physab:C(ecr_anxious)[T.-0.407]   0.0000   0.0000  3.9516 0.0033   0.0000  0.0000
+physab:C(ecr_anxious)[T.-0.389]   0.0000   0.0000  1.3803 0.2008  -0.0000  0.0000
+physab:C(ecr_anxious)[T.-0.278]   0.2491   0.1527  1.6315 0.1372  -0.0963  0.5945
+physab:C(ecr_anxious)[T.-0.259]   0.0000   0.0000  3.6972 0.0049   0.0000  0.0000
+physab:C(ecr_anxious)[T.-0.185]  -0.0000   0.0000 -4.2548 0.0021  -0.0000 -0.0000
+physab:C(ecr_anxious)[T.-0.167]  -0.0000   0.0000 -1.9061 0.0890  -0.0000  0.0000
+physab:C(ecr_anxious)[T.-0.148]   0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.-0.111]  -1.6462   0.6144 -2.6793 0.0252  -3.0361 -0.2563
+physab:C(ecr_anxious)[T.-0.093]   0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.-0.056] -12.6462   1.7173 -7.3642 0.0000 -16.5309 -8.7615
+physab:C(ecr_anxious)[T.-0.019]   0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.019]    1.8708   0.1899  9.8493 0.0000   1.4411  2.3004
+physab:C(ecr_anxious)[T.0.037]    0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.039]    0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.056]    0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.093]    1.2354   0.1527  8.0911 0.0000   0.8900  1.5808
+physab:C(ecr_anxious)[T.0.13]    -0.6462   0.9443 -0.6842 0.5111  -2.7824  1.4901
+physab:C(ecr_anxious)[T.0.148]    0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.157]    0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.167]    7.3538   2.6577  2.7670 0.0219   1.3417 13.3660
+physab:C(ecr_anxious)[T.0.2]      0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.204]    0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.315]    0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.426]    0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.5]      2.0205   0.7147  2.8270 0.0198   0.4037  3.6373
+physab:C(ecr_anxious)[T.0.556]    0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.588]    0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.611]   -0.1292   0.1899 -0.6804 0.5134  -0.5589  0.3004
+physab:C(ecr_anxious)[T.0.63]     0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.667]    2.0205   0.7147  2.8270 0.0198   0.4037  3.6373
+physab:C(ecr_anxious)[T.0.685]   -0.1815   0.2209 -0.8216 0.4325  -0.6813  0.3182
+physab:C(ecr_anxious)[T.0.722]    0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.741]    0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.759]    0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.778]    0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.815]    0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.926]   -0.2326   0.2467 -0.9428 0.3704  -0.7908  0.3255
+---------------------------------------------------------------------------------
+Omnibus:                25.611        Durbin-Watson:           2.500             
+Prob(Omnibus):          0.000         Jarque-Bera (JB):        360.000           
+Skew:                   -0.000        Prob(JB):                0.000             
+Kurtosis:               15.000        Condition No.:           429324530426989184
+=================================================================================
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly
+specified.
+[2] The input rank is higher than the number of observations.
+[3] The smallest eigenvalue is 3.41e-34. This might indicate that
+there are strong multicollinearity problems or that the design
+matrix is singular.",<statsmodels.regression.linear_model.RegressionResultsWrapper object at 0x000002E7ABE45550>,0.0007536143033031734
+n_adversity,n_attempts,ecr_anxious,60,,0.004963533706093851,12.469696969696972,"Intercept                               4.257364e-01
+C(ecr_anxious)[T.-0.759]                5.742636e-01
+C(ecr_anxious)[T.-0.667]                1.848184e-01
+C(ecr_anxious)[T.-0.593]               -4.257364e-01
+C(ecr_anxious)[T.-0.574]                3.853342e-02
+C(ecr_anxious)[T.-0.533]               -4.257364e-01
+C(ecr_anxious)[T.-0.481]               -4.257364e-01
+C(ecr_anxious)[T.-0.444]               -2.838243e-02
+C(ecr_anxious)[T.-0.407]                5.742636e-01
+C(ecr_anxious)[T.-0.389]                1.716176e-01
+C(ecr_anxious)[T.-0.278]                3.580879e-01
+C(ecr_anxious)[T.-0.259]                1.000000e-01
+C(ecr_anxious)[T.-0.185]               -2.838243e-02
+C(ecr_anxious)[T.-0.167]               -4.257364e-01
+C(ecr_anxious)[T.-0.148]               -1.419121e-01
+C(ecr_anxious)[T.-0.111]                2.074264e+00
+C(ecr_anxious)[T.-0.093]               -4.257364e-01
+C(ecr_anxious)[T.-0.056]                2.574264e+00
+C(ecr_anxious)[T.-0.019]                1.371618e+00
+C(ecr_anxious)[T.0.019]                 2.032240e-01
+C(ecr_anxious)[T.0.037]                 1.574264e+00
+C(ecr_anxious)[T.0.039]                 1.000000e-01
+C(ecr_anxious)[T.0.056]                -4.257364e-01
+C(ecr_anxious)[T.0.093]                 1.647625e-01
+C(ecr_anxious)[T.0.13]                 -4.257364e-01
+C(ecr_anxious)[T.0.148]                -1.419121e-01
+C(ecr_anxious)[T.0.157]                 3.716176e-01
+C(ecr_anxious)[T.0.167]                -5.685935e-01
+C(ecr_anxious)[T.0.2]                  -4.257364e-01
+C(ecr_anxious)[T.0.204]                 7.426362e-02
+C(ecr_anxious)[T.0.315]                -1.419121e-01
+C(ecr_anxious)[T.0.426]                -1.419121e-01
+C(ecr_anxious)[T.0.5]                  -9.257364e-01
+C(ecr_anxious)[T.0.556]                -2.838243e-02
+C(ecr_anxious)[T.0.588]                -1.419121e-01
+C(ecr_anxious)[T.0.611]                -1.419121e-01
+C(ecr_anxious)[T.0.63]                 -1.419121e-01
+C(ecr_anxious)[T.0.667]                -4.257364e-01
+C(ecr_anxious)[T.0.685]                 8.347772e-03
+C(ecr_anxious)[T.0.722]                -4.257364e-01
+C(ecr_anxious)[T.0.741]                -4.257364e-01
+C(ecr_anxious)[T.0.759]                 8.347772e-03
+C(ecr_anxious)[T.0.778]                -3.906709e-16
+C(ecr_anxious)[T.0.815]                 1.091632e-02
+C(ecr_anxious)[T.0.926]                 1.091632e-02
+n_adversity                            -1.419121e-01
+n_adversity:C(ecr_anxious)[T.-0.759]    5.587085e-16
+n_adversity:C(ecr_anxious)[T.-0.667]    7.392734e-01
+n_adversity:C(ecr_anxious)[T.-0.593]    1.419121e-01
+n_adversity:C(ecr_anxious)[T.-0.574]    2.312005e-01
+n_adversity:C(ecr_anxious)[T.-0.533]   -7.527563e-17
+n_adversity:C(ecr_anxious)[T.-0.481]   -7.007064e-17
+n_adversity:C(ecr_anxious)[T.-0.444]   -5.676485e-02
+n_adversity:C(ecr_anxious)[T.-0.407]    1.419121e-01
+n_adversity:C(ecr_anxious)[T.-0.389]    3.432351e-01
+n_adversity:C(ecr_anxious)[T.-0.278]    3.580879e-01
+n_adversity:C(ecr_anxious)[T.-0.259]    3.000000e-01
+n_adversity:C(ecr_anxious)[T.-0.185]   -5.676485e-02
+n_adversity:C(ecr_anxious)[T.-0.167]    0.000000e+00
+n_adversity:C(ecr_anxious)[T.-0.148]   -1.419121e-01
+n_adversity:C(ecr_anxious)[T.-0.111]   -3.580879e-01
+n_adversity:C(ecr_anxious)[T.-0.093]    0.000000e+00
+n_adversity:C(ecr_anxious)[T.-0.056]   -1.358088e+00
+n_adversity:C(ecr_anxious)[T.-0.019]    2.743235e+00
+n_adversity:C(ecr_anxious)[T.0.019]     1.016120e+00
+n_adversity:C(ecr_anxious)[T.0.037]     0.000000e+00
+n_adversity:C(ecr_anxious)[T.0.039]     3.000000e-01
+n_adversity:C(ecr_anxious)[T.0.056]     1.141912e+00
+n_adversity:C(ecr_anxious)[T.0.093]     8.238124e-01
+n_adversity:C(ecr_anxious)[T.0.13]      1.419121e-01
+n_adversity:C(ecr_anxious)[T.0.148]    -1.419121e-01
+n_adversity:C(ecr_anxious)[T.0.157]     7.432351e-01
+n_adversity:C(ecr_anxious)[T.0.167]     5.704836e-01
+n_adversity:C(ecr_anxious)[T.0.2]       0.000000e+00
+n_adversity:C(ecr_anxious)[T.0.204]     0.000000e+00
+n_adversity:C(ecr_anxious)[T.0.315]    -1.419121e-01
+n_adversity:C(ecr_anxious)[T.0.426]    -1.419121e-01
+n_adversity:C(ecr_anxious)[T.0.5]       6.419121e-01
+n_adversity:C(ecr_anxious)[T.0.556]    -5.676485e-02
+n_adversity:C(ecr_anxious)[T.0.588]    -1.419121e-01
+n_adversity:C(ecr_anxious)[T.0.611]    -1.419121e-01
+n_adversity:C(ecr_anxious)[T.0.63]     -1.419121e-01
+n_adversity:C(ecr_anxious)[T.0.667]     6.419121e-01
+n_adversity:C(ecr_anxious)[T.0.685]     3.339109e-02
+n_adversity:C(ecr_anxious)[T.0.722]     0.000000e+00
+n_adversity:C(ecr_anxious)[T.0.741]     1.419121e-01
+n_adversity:C(ecr_anxious)[T.0.759]     3.339109e-02
+n_adversity:C(ecr_anxious)[T.0.778]    -8.223827e-16
+n_adversity:C(ecr_anxious)[T.0.815]     5.458159e-02
+n_adversity:C(ecr_anxious)[T.0.926]     5.458159e-02
+dtype: float64","Intercept                               0.016179
+C(ecr_anxious)[T.-0.759]                0.208041
+C(ecr_anxious)[T.-0.667]                0.005062
+C(ecr_anxious)[T.-0.593]                0.326644
+C(ecr_anxious)[T.-0.574]                0.169519
+C(ecr_anxious)[T.-0.533]                0.332972
+C(ecr_anxious)[T.-0.481]                0.332972
+C(ecr_anxious)[T.-0.444]                0.778910
+C(ecr_anxious)[T.-0.407]                0.387787
+C(ecr_anxious)[T.-0.389]                0.133183
+C(ecr_anxious)[T.-0.278]                0.151339
+C(ecr_anxious)[T.-0.259]                0.134541
+C(ecr_anxious)[T.-0.185]                0.778910
+C(ecr_anxious)[T.-0.167]                0.332972
+C(ecr_anxious)[T.-0.148]                0.532121
+C(ecr_anxious)[T.-0.111]                0.119906
+C(ecr_anxious)[T.-0.093]                0.332972
+C(ecr_anxious)[T.-0.056]                0.001265
+C(ecr_anxious)[T.-0.019]                0.000030
+C(ecr_anxious)[T.0.019]                 0.001010
+C(ecr_anxious)[T.0.037]                 0.010725
+C(ecr_anxious)[T.0.039]                 0.134541
+C(ecr_anxious)[T.0.056]                 0.326644
+C(ecr_anxious)[T.0.093]                 0.002594
+C(ecr_anxious)[T.0.13]                  0.767445
+C(ecr_anxious)[T.0.148]                 0.532121
+C(ecr_anxious)[T.0.157]                 0.011647
+C(ecr_anxious)[T.0.167]                 0.091775
+C(ecr_anxious)[T.0.2]                   0.332972
+C(ecr_anxious)[T.0.204]                 0.810272
+C(ecr_anxious)[T.0.315]                 0.532121
+C(ecr_anxious)[T.0.426]                 0.532121
+C(ecr_anxious)[T.0.5]                   0.120953
+C(ecr_anxious)[T.0.556]                 0.778910
+C(ecr_anxious)[T.0.588]                 0.532121
+C(ecr_anxious)[T.0.611]                 0.532121
+C(ecr_anxious)[T.0.63]                  0.532121
+C(ecr_anxious)[T.0.667]                 0.331406
+C(ecr_anxious)[T.0.685]                 0.838281
+C(ecr_anxious)[T.0.722]                 0.332972
+C(ecr_anxious)[T.0.741]                 0.295441
+C(ecr_anxious)[T.0.759]                 0.838281
+C(ecr_anxious)[T.0.778]                 1.000000
+C(ecr_anxious)[T.0.815]                 0.727801
+C(ecr_anxious)[T.0.926]                 0.727801
+n_adversity                             0.344479
+n_adversity:C(ecr_anxious)[T.-0.759]    0.033990
+n_adversity:C(ecr_anxious)[T.-0.667]    0.005062
+n_adversity:C(ecr_anxious)[T.-0.593]    0.813391
+n_adversity:C(ecr_anxious)[T.-0.574]    0.169519
+n_adversity:C(ecr_anxious)[T.-0.533]    0.432827
+n_adversity:C(ecr_anxious)[T.-0.481]    0.123982
+n_adversity:C(ecr_anxious)[T.-0.444]    0.778910
+n_adversity:C(ecr_anxious)[T.-0.407]    0.659231
+n_adversity:C(ecr_anxious)[T.-0.389]    0.133183
+n_adversity:C(ecr_anxious)[T.-0.278]    0.151339
+n_adversity:C(ecr_anxious)[T.-0.259]    0.134541
+n_adversity:C(ecr_anxious)[T.-0.185]    0.778910
+n_adversity:C(ecr_anxious)[T.-0.167]         NaN
+n_adversity:C(ecr_anxious)[T.-0.148]    0.532121
+n_adversity:C(ecr_anxious)[T.-0.111]    0.279675
+n_adversity:C(ecr_anxious)[T.-0.093]         NaN
+n_adversity:C(ecr_anxious)[T.-0.056]    0.006839
+n_adversity:C(ecr_anxious)[T.-0.019]    0.000030
+n_adversity:C(ecr_anxious)[T.0.019]     0.001010
+n_adversity:C(ecr_anxious)[T.0.037]          NaN
+n_adversity:C(ecr_anxious)[T.0.039]     0.134541
+n_adversity:C(ecr_anxious)[T.0.056]     0.101650
+n_adversity:C(ecr_anxious)[T.0.093]     0.002594
+n_adversity:C(ecr_anxious)[T.0.13]      0.808133
+n_adversity:C(ecr_anxious)[T.0.148]     0.532121
+n_adversity:C(ecr_anxious)[T.0.157]     0.011647
+n_adversity:C(ecr_anxious)[T.0.167]     0.088118
+n_adversity:C(ecr_anxious)[T.0.2]            NaN
+n_adversity:C(ecr_anxious)[T.0.204]          NaN
+n_adversity:C(ecr_anxious)[T.0.315]     0.532121
+n_adversity:C(ecr_anxious)[T.0.426]     0.532121
+n_adversity:C(ecr_anxious)[T.0.5]       0.019864
+n_adversity:C(ecr_anxious)[T.0.556]     0.778910
+n_adversity:C(ecr_anxious)[T.0.588]     0.532121
+n_adversity:C(ecr_anxious)[T.0.611]     0.532121
+n_adversity:C(ecr_anxious)[T.0.63]      0.532121
+n_adversity:C(ecr_anxious)[T.0.667]     0.020434
+n_adversity:C(ecr_anxious)[T.0.685]     0.838281
+n_adversity:C(ecr_anxious)[T.0.722]          NaN
+n_adversity:C(ecr_anxious)[T.0.741]     0.492802
+n_adversity:C(ecr_anxious)[T.0.759]     0.838281
+n_adversity:C(ecr_anxious)[T.0.778]     1.000000
+n_adversity:C(ecr_anxious)[T.0.815]     0.727801
+n_adversity:C(ecr_anxious)[T.0.926]     0.727801
+dtype: float64",20.14222684222142,135.33117776443694,nonrobust,"                          Results: Ordinary least squares
+====================================================================================
+Model:                     OLS                    Adj. R-squared:           0.913   
+Dependent Variable:        n_attempts             AIC:                      20.1422 
+Date:                      2025-08-27 12:44       BIC:                      135.3312
+No. Observations:          60                     Log-Likelihood:           44.929  
+Df Model:                  54                     F-statistic:              12.47   
+Df Residuals:              5                      Prob (F-statistic):       0.00496 
+R-squared:                 0.993                  Scale:                    0.15714 
+------------------------------------------------------------------------------------
+                                      Coef.  Std.Err.    t    P>|t|   [0.025  0.975]
+------------------------------------------------------------------------------------
+Intercept                             0.4257   0.1195  3.5621 0.0162  0.1185  0.7330
+C(ecr_anxious)[T.-0.759]              0.5743   0.3974  1.4451 0.2080 -0.4472  1.5958
+C(ecr_anxious)[T.-0.667]              0.1848   0.0388  4.7595 0.0051  0.0850  0.2846
+C(ecr_anxious)[T.-0.593]             -0.4257   0.3917 -1.0870 0.3266 -1.4325  0.5811
+C(ecr_anxious)[T.-0.574]              0.0385   0.0240  1.6045 0.1695 -0.0232  0.1003
+C(ecr_anxious)[T.-0.533]             -0.4257   0.3974 -1.0714 0.3330 -1.4472  0.5958
+C(ecr_anxious)[T.-0.481]             -0.4257   0.3974 -1.0714 0.3330 -1.4472  0.5958
+C(ecr_anxious)[T.-0.444]             -0.0284   0.0958 -0.2963 0.7789 -0.2746  0.2178
+C(ecr_anxious)[T.-0.407]              0.5743   0.6073  0.9456 0.3878 -0.9869  2.1354
+C(ecr_anxious)[T.-0.389]              0.1716   0.0958  1.7916 0.1332 -0.0746  0.4178
+C(ecr_anxious)[T.-0.278]              0.3581   0.2116  1.6925 0.1513 -0.1858  0.9020
+C(ecr_anxious)[T.-0.259]              0.1000   0.0561  1.7838 0.1345 -0.0441  0.2441
+C(ecr_anxious)[T.-0.185]             -0.0284   0.0958 -0.2963 0.7789 -0.2746  0.2178
+C(ecr_anxious)[T.-0.167]             -0.4257   0.3974 -1.0714 0.3330 -1.4472  0.5958
+C(ecr_anxious)[T.-0.148]             -0.1419   0.2116 -0.6707 0.5321 -0.6858  0.4020
+C(ecr_anxious)[T.-0.111]              2.0743   1.1073  1.8733 0.1199 -0.7721  4.9206
+C(ecr_anxious)[T.-0.093]             -0.4257   0.3974 -1.0714 0.3330 -1.4472  0.5958
+C(ecr_anxious)[T.-0.056]              2.5743   0.3945  6.5248 0.0013  1.5601  3.5884
+C(ecr_anxious)[T.-0.019]              1.3716   0.0958 14.3193 0.0000  1.1254  1.6178
+C(ecr_anxious)[T.0.019]               0.2032   0.0296  6.8545 0.0010  0.1270  0.2794
+C(ecr_anxious)[T.0.037]               1.5743   0.3974  3.9616 0.0107  0.5528  2.5958
+C(ecr_anxious)[T.0.039]               0.1000   0.0561  1.7838 0.1345 -0.0441  0.2441
+C(ecr_anxious)[T.0.056]              -0.4257   0.3917 -1.0870 0.3266 -1.4325  0.5811
+C(ecr_anxious)[T.0.093]               0.1648   0.0296  5.5573 0.0026  0.0885  0.2410
+C(ecr_anxious)[T.0.13]               -0.4257   1.3634 -0.3123 0.7674 -3.9305  3.0790
+C(ecr_anxious)[T.0.148]              -0.1419   0.2116 -0.6707 0.5321 -0.6858  0.4020
+C(ecr_anxious)[T.0.157]               0.3716   0.0958  3.8796 0.0116  0.1254  0.6178
+C(ecr_anxious)[T.0.167]              -0.5686   0.2730 -2.0825 0.0918 -1.2705  0.1333
+C(ecr_anxious)[T.0.2]                -0.4257   0.3974 -1.0714 0.3330 -1.4472  0.5958
+C(ecr_anxious)[T.0.204]               0.0743   0.2934  0.2531 0.8103 -0.6800  0.8285
+C(ecr_anxious)[T.0.315]              -0.1419   0.2116 -0.6707 0.5321 -0.6858  0.4020
+C(ecr_anxious)[T.0.426]              -0.1419   0.2116 -0.6707 0.5321 -0.6858  0.4020
+C(ecr_anxious)[T.0.5]                -0.9257   0.4960 -1.8665 0.1210 -2.2007  0.3492
+C(ecr_anxious)[T.0.556]              -0.0284   0.0958 -0.2963 0.7789 -0.2746  0.2178
+C(ecr_anxious)[T.0.588]              -0.1419   0.2116 -0.6707 0.5321 -0.6858  0.4020
+C(ecr_anxious)[T.0.611]              -0.1419   0.2116 -0.6707 0.5321 -0.6858  0.4020
+C(ecr_anxious)[T.0.63]               -0.1419   0.2116 -0.6707 0.5321 -0.6858  0.4020
+C(ecr_anxious)[T.0.667]              -0.4257   0.3960 -1.0752 0.3314 -1.4436  0.5921
+C(ecr_anxious)[T.0.685]               0.0083   0.0388  0.2150 0.8383 -0.0915  0.1082
+C(ecr_anxious)[T.0.722]              -0.4257   0.3974 -1.0714 0.3330 -1.4472  0.5958
+C(ecr_anxious)[T.0.741]              -0.4257   0.3645 -1.1681 0.2954 -1.3627  0.5112
+C(ecr_anxious)[T.0.759]               0.0083   0.0388  0.2150 0.8383 -0.0915  0.1082
+C(ecr_anxious)[T.0.778]              -0.0000   0.0561 -0.0000 1.0000 -0.1441  0.1441
+C(ecr_anxious)[T.0.815]               0.0109   0.0296  0.3682 0.7278 -0.0653  0.0871
+C(ecr_anxious)[T.0.926]               0.0109   0.0296  0.3682 0.7278 -0.0653  0.0871
+n_adversity                          -0.1419   0.1360 -1.0436 0.3445 -0.4915  0.2076
+n_adversity:C(ecr_anxious)[T.-0.759]  0.0000   0.0000  2.8949 0.0340  0.0000  0.0000
+n_adversity:C(ecr_anxious)[T.-0.667]  0.7393   0.1553  4.7595 0.0051  0.3400  1.1386
+n_adversity:C(ecr_anxious)[T.-0.593]  0.1419   0.5703  0.2488 0.8134 -1.3241  1.6080
+n_adversity:C(ecr_anxious)[T.-0.574]  0.2312   0.1441  1.6045 0.1695 -0.1392  0.6016
+n_adversity:C(ecr_anxious)[T.-0.533] -0.0000   0.0000 -0.8526 0.4328 -0.0000  0.0000
+n_adversity:C(ecr_anxious)[T.-0.481] -0.0000   0.0000 -1.8473 0.1240 -0.0000  0.0000
+n_adversity:C(ecr_anxious)[T.-0.444] -0.0568   0.1916 -0.2963 0.7789 -0.5492  0.4357
+n_adversity:C(ecr_anxious)[T.-0.407]  0.1419   0.3030  0.4684 0.6592 -0.6370  0.9208
+n_adversity:C(ecr_anxious)[T.-0.389]  0.3432   0.1916  1.7916 0.1332 -0.1492  0.8357
+n_adversity:C(ecr_anxious)[T.-0.278]  0.3581   0.2116  1.6925 0.1513 -0.1858  0.9020
+n_adversity:C(ecr_anxious)[T.-0.259]  0.3000   0.1682  1.7838 0.1345 -0.1323  0.7323
+n_adversity:C(ecr_anxious)[T.-0.185] -0.0568   0.1916 -0.2963 0.7789 -0.5492  0.4357
+n_adversity:C(ecr_anxious)[T.-0.167]  0.0000   0.0000     nan    nan  0.0000  0.0000
+n_adversity:C(ecr_anxious)[T.-0.148] -0.1419   0.2116 -0.6707 0.5321 -0.6858  0.4020
+n_adversity:C(ecr_anxious)[T.-0.111] -0.3581   0.2955 -1.2119 0.2797 -1.1176  0.4014
+n_adversity:C(ecr_anxious)[T.-0.093]  0.0000   0.0000     nan    nan  0.0000  0.0000
+n_adversity:C(ecr_anxious)[T.-0.056] -1.3581   0.3067 -4.4282 0.0068 -2.1465 -0.5697
+n_adversity:C(ecr_anxious)[T.-0.019]  2.7432   0.1916 14.3193 0.0000  2.2508  3.2357
+n_adversity:C(ecr_anxious)[T.0.019]   1.0161   0.1482  6.8545 0.0010  0.6351  1.3972
+n_adversity:C(ecr_anxious)[T.0.037]   0.0000   0.0000     nan    nan  0.0000  0.0000
+n_adversity:C(ecr_anxious)[T.0.039]   0.3000   0.1682  1.7838 0.1345 -0.1323  0.7323
+n_adversity:C(ecr_anxious)[T.0.056]   1.1419   0.5703  2.0022 0.1017 -0.3241  2.6080
+n_adversity:C(ecr_anxious)[T.0.093]   0.8238   0.1482  5.5573 0.0026  0.4427  1.2049
+n_adversity:C(ecr_anxious)[T.0.13]    0.1419   0.5543  0.2560 0.8081 -1.2829  1.5668
+n_adversity:C(ecr_anxious)[T.0.148]  -0.1419   0.2116 -0.6707 0.5321 -0.6858  0.4020
+n_adversity:C(ecr_anxious)[T.0.157]   0.7432   0.1916  3.8796 0.0116  0.2508  1.2357
+n_adversity:C(ecr_anxious)[T.0.167]   0.5705   0.2698  2.1145 0.0881 -0.1231  1.2640
+n_adversity:C(ecr_anxious)[T.0.2]     0.0000   0.0000     nan    nan  0.0000  0.0000
+n_adversity:C(ecr_anxious)[T.0.204]   0.0000   0.0000     nan    nan  0.0000  0.0000
+n_adversity:C(ecr_anxious)[T.0.315]  -0.1419   0.2116 -0.6707 0.5321 -0.6858  0.4020
+n_adversity:C(ecr_anxious)[T.0.426]  -0.1419   0.2116 -0.6707 0.5321 -0.6858  0.4020
+n_adversity:C(ecr_anxious)[T.0.5]     0.6419   0.1904  3.3712 0.0199  0.1524  1.1314
+n_adversity:C(ecr_anxious)[T.0.556]  -0.0568   0.1916 -0.2963 0.7789 -0.5492  0.4357
+n_adversity:C(ecr_anxious)[T.0.588]  -0.1419   0.2116 -0.6707 0.5321 -0.6858  0.4020
+n_adversity:C(ecr_anxious)[T.0.611]  -0.1419   0.2116 -0.6707 0.5321 -0.6858  0.4020
+n_adversity:C(ecr_anxious)[T.0.63]   -0.1419   0.2116 -0.6707 0.5321 -0.6858  0.4020
+n_adversity:C(ecr_anxious)[T.0.667]   0.6419   0.1919  3.3453 0.0204  0.1487  1.1352
+n_adversity:C(ecr_anxious)[T.0.685]   0.0334   0.1553  0.2150 0.8383 -0.3659  0.4327
+n_adversity:C(ecr_anxious)[T.0.722]   0.0000   0.0000     nan    nan  0.0000  0.0000
+n_adversity:C(ecr_anxious)[T.0.741]   0.1419   0.1919  0.7396 0.4928 -0.3513  0.6352
+n_adversity:C(ecr_anxious)[T.0.759]   0.0334   0.1553  0.2150 0.8383 -0.3659  0.4327
+n_adversity:C(ecr_anxious)[T.0.778]  -0.0000   0.1682 -0.0000 1.0000 -0.4323  0.4323
+n_adversity:C(ecr_anxious)[T.0.815]   0.0546   0.1482  0.3682 0.7278 -0.3265  0.4356
+n_adversity:C(ecr_anxious)[T.0.926]   0.0546   0.1482  0.3682 0.7278 -0.3265  0.4356
+------------------------------------------------------------------------------------
+Omnibus:                25.068          Durbin-Watson:             1.870            
+Prob(Omnibus):          0.000           Jarque-Bera (JB):          312.452          
+Skew:                   -0.195          Prob(JB):                  0.000            
+Kurtosis:               14.173          Condition No.:             70521251880839912
+====================================================================================
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly
+specified.
+[2] The input rank is higher than the number of observations.
+[3] The smallest eigenvalue is 8.82e-32. This might indicate that
+there are strong multicollinearity problems or that the design                matrix
+is singular.",<statsmodels.regression.linear_model.RegressionResultsWrapper object at 0x000002E79628B5D0>,0.06987256484320316
+ceca_global,n_attempts,ecr_anxious,60,,0.005822713736933596,18.14258802507858,"Intercept                               -0.659193
+C(ecr_anxious)[T.-0.759]                 1.374176
+C(ecr_anxious)[T.-0.667]                 2.545294
+C(ecr_anxious)[T.-0.593]                 0.659193
+C(ecr_anxious)[T.-0.574]                 0.582743
+C(ecr_anxious)[T.-0.533]                 0.243195
+C(ecr_anxious)[T.-0.481]                 0.402126
+C(ecr_anxious)[T.-0.444]                 0.123971
+C(ecr_anxious)[T.-0.407]                 1.659193
+C(ecr_anxious)[T.-0.389]                 0.944654
+C(ecr_anxious)[T.-0.278]                 1.328177
+C(ecr_anxious)[T.-0.259]                 0.830308
+C(ecr_anxious)[T.-0.185]                -0.005957
+C(ecr_anxious)[T.-0.167]                 0.600827
+C(ecr_anxious)[T.-0.148]                 0.268333
+C(ecr_anxious)[T.-0.111]                 2.674361
+C(ecr_anxious)[T.-0.093]                 0.553173
+C(ecr_anxious)[T.-0.056]                 4.328359
+C(ecr_anxious)[T.-0.019]                 6.700091
+C(ecr_anxious)[T.0.019]                  3.897397
+C(ecr_anxious)[T.0.037]                  2.323284
+C(ecr_anxious)[T.0.039]                  0.935406
+C(ecr_anxious)[T.0.056]                 -5.013534
+C(ecr_anxious)[T.0.093]                  2.908270
+C(ecr_anxious)[T.0.13]                   0.659193
+C(ecr_anxious)[T.0.148]                  0.357574
+C(ecr_anxious)[T.0.157]                  1.968427
+C(ecr_anxious)[T.0.167]                  0.324359
+C(ecr_anxious)[T.0.2]                    0.614842
+C(ecr_anxious)[T.0.204]                  3.010117
+C(ecr_anxious)[T.0.315]                  0.276063
+C(ecr_anxious)[T.0.426]                  0.043133
+C(ecr_anxious)[T.0.5]                    0.105853
+C(ecr_anxious)[T.0.556]                  0.057870
+C(ecr_anxious)[T.0.588]                  0.291601
+C(ecr_anxious)[T.0.611]                  0.279098
+C(ecr_anxious)[T.0.63]                   0.168780
+C(ecr_anxious)[T.0.667]                 -4.503261
+C(ecr_anxious)[T.0.685]                 -0.072494
+C(ecr_anxious)[T.0.722]                  0.370909
+C(ecr_anxious)[T.0.741]                  0.659193
+C(ecr_anxious)[T.0.759]                 -0.056240
+C(ecr_anxious)[T.0.778]                  0.020902
+C(ecr_anxious)[T.0.815]                 -0.339558
+C(ecr_anxious)[T.0.926]                 -0.209895
+ceca_global                              2.031351
+ceca_global:C(ecr_anxious)[T.-0.759]     0.177329
+ceca_global:C(ecr_anxious)[T.-0.667]     0.950742
+ceca_global:C(ecr_anxious)[T.-0.593]    -2.031351
+ceca_global:C(ecr_anxious)[T.-0.574]     0.272304
+ceca_global:C(ecr_anxious)[T.-0.533]     0.048639
+ceca_global:C(ecr_anxious)[T.-0.481]     0.049674
+ceca_global:C(ecr_anxious)[T.-0.444]     0.032155
+ceca_global:C(ecr_anxious)[T.-0.407]    -2.031351
+ceca_global:C(ecr_anxious)[T.-0.389]     0.290689
+ceca_global:C(ecr_anxious)[T.-0.278]     0.197273
+ceca_global:C(ecr_anxious)[T.-0.259]     0.295746
+ceca_global:C(ecr_anxious)[T.-0.185]    -0.001952
+ceca_global:C(ecr_anxious)[T.-0.167]     0.017119
+ceca_global:C(ecr_anxious)[T.-0.148]     0.050381
+ceca_global:C(ecr_anxious)[T.-0.111]    -4.978263
+ceca_global:C(ecr_anxious)[T.-0.093]     0.028472
+ceca_global:C(ecr_anxious)[T.-0.056]   -17.326571
+ceca_global:C(ecr_anxious)[T.-0.019]     1.715198
+ceca_global:C(ecr_anxious)[T.0.019]      1.794665
+ceca_global:C(ecr_anxious)[T.0.037]      0.330433
+ceca_global:C(ecr_anxious)[T.0.039]      0.291471
+ceca_global:C(ecr_anxious)[T.0.056]     30.938346
+ceca_global:C(ecr_anxious)[T.0.093]      1.458947
+ceca_global:C(ecr_anxious)[T.0.13]      -2.031351
+ceca_global:C(ecr_anxious)[T.0.148]      0.051774
+ceca_global:C(ecr_anxious)[T.0.157]      0.530714
+ceca_global:C(ecr_anxious)[T.0.167]      1.131148
+ceca_global:C(ecr_anxious)[T.0.2]        0.013337
+ceca_global:C(ecr_anxious)[T.0.204]    -23.561694
+ceca_global:C(ecr_anxious)[T.0.315]      0.050798
+ceca_global:C(ecr_anxious)[T.0.426]      0.012998
+ceca_global:C(ecr_anxious)[T.0.5]        2.719049
+ceca_global:C(ecr_anxious)[T.0.556]      0.016989
+ceca_global:C(ecr_anxious)[T.0.588]      0.051464
+ceca_global:C(ecr_anxious)[T.0.611]      0.050946
+ceca_global:C(ecr_anxious)[T.0.63]       0.039961
+ceca_global:C(ecr_anxious)[T.0.667]     24.218649
+ceca_global:C(ecr_anxious)[T.0.685]     -0.026457
+ceca_global:C(ecr_anxious)[T.0.722]      0.051341
+ceca_global:C(ecr_anxious)[T.0.741]     -2.031351
+ceca_global:C(ecr_anxious)[T.0.759]     -0.020004
+ceca_global:C(ecr_anxious)[T.0.778]      0.006547
+ceca_global:C(ecr_anxious)[T.0.815]     -0.183532
+ceca_global:C(ecr_anxious)[T.0.926]     -0.094166
+dtype: float64","Intercept                               0.388089
+C(ecr_anxious)[T.-0.759]                0.073207
+C(ecr_anxious)[T.-0.667]                0.003657
+C(ecr_anxious)[T.-0.593]                0.435993
+C(ecr_anxious)[T.-0.574]                0.265261
+C(ecr_anxious)[T.-0.533]                0.644729
+C(ecr_anxious)[T.-0.481]                0.523753
+C(ecr_anxious)[T.-0.444]                0.792921
+C(ecr_anxious)[T.-0.407]                0.217573
+C(ecr_anxious)[T.-0.389]                0.088186
+C(ecr_anxious)[T.-0.278]                0.071379
+C(ecr_anxious)[T.-0.259]                0.116469
+C(ecr_anxious)[T.-0.185]                0.989284
+C(ecr_anxious)[T.-0.167]                0.445861
+C(ecr_anxious)[T.-0.148]                0.620446
+C(ecr_anxious)[T.-0.111]                0.051977
+C(ecr_anxious)[T.-0.093]                0.459838
+C(ecr_anxious)[T.-0.056]                0.004876
+C(ecr_anxious)[T.-0.019]                0.000112
+C(ecr_anxious)[T.0.019]                 0.000952
+C(ecr_anxious)[T.0.037]                 0.013644
+C(ecr_anxious)[T.0.039]                 0.089842
+C(ecr_anxious)[T.0.056]                 0.120393
+C(ecr_anxious)[T.0.093]                 0.003439
+C(ecr_anxious)[T.0.13]                  0.853460
+C(ecr_anxious)[T.0.148]                 0.550631
+C(ecr_anxious)[T.0.157]                 0.010703
+C(ecr_anxious)[T.0.167]                 0.682522
+C(ecr_anxious)[T.0.2]                   0.442162
+C(ecr_anxious)[T.0.204]                 0.030381
+C(ecr_anxious)[T.0.315]                 0.613421
+C(ecr_anxious)[T.0.426]                 0.923639
+C(ecr_anxious)[T.0.5]                   0.899936
+C(ecr_anxious)[T.0.556]                 0.898350
+C(ecr_anxious)[T.0.588]                 0.599902
+C(ecr_anxious)[T.0.611]                 0.610718
+C(ecr_anxious)[T.0.63]                  0.730597
+C(ecr_anxious)[T.0.667]                 0.036113
+C(ecr_anxious)[T.0.685]                 0.870225
+C(ecr_anxious)[T.0.722]                 0.542100
+C(ecr_anxious)[T.0.741]                 0.429955
+C(ecr_anxious)[T.0.759]                 0.898914
+C(ecr_anxious)[T.0.778]                 0.962652
+C(ecr_anxious)[T.0.815]                 0.528106
+C(ecr_anxious)[T.0.926]                 0.659100
+ceca_global                             0.349628
+ceca_global:C(ecr_anxious)[T.-0.759]    0.073207
+ceca_global:C(ecr_anxious)[T.-0.667]    0.003657
+ceca_global:C(ecr_anxious)[T.-0.593]    0.563340
+ceca_global:C(ecr_anxious)[T.-0.574]    0.265261
+ceca_global:C(ecr_anxious)[T.-0.533]    0.644729
+ceca_global:C(ecr_anxious)[T.-0.481]    0.523753
+ceca_global:C(ecr_anxious)[T.-0.444]    0.792921
+ceca_global:C(ecr_anxious)[T.-0.407]    0.586563
+ceca_global:C(ecr_anxious)[T.-0.389]    0.088186
+ceca_global:C(ecr_anxious)[T.-0.278]    0.071379
+ceca_global:C(ecr_anxious)[T.-0.259]    0.116469
+ceca_global:C(ecr_anxious)[T.-0.185]    0.989284
+ceca_global:C(ecr_anxious)[T.-0.167]    0.445861
+ceca_global:C(ecr_anxious)[T.-0.148]    0.620446
+ceca_global:C(ecr_anxious)[T.-0.111]    0.094941
+ceca_global:C(ecr_anxious)[T.-0.093]    0.459838
+ceca_global:C(ecr_anxious)[T.-0.056]    0.003923
+ceca_global:C(ecr_anxious)[T.-0.019]    0.000112
+ceca_global:C(ecr_anxious)[T.0.019]     0.000952
+ceca_global:C(ecr_anxious)[T.0.037]     0.013644
+ceca_global:C(ecr_anxious)[T.0.039]     0.089842
+ceca_global:C(ecr_anxious)[T.0.056]     0.093834
+ceca_global:C(ecr_anxious)[T.0.093]     0.003439
+ceca_global:C(ecr_anxious)[T.0.13]      0.892954
+ceca_global:C(ecr_anxious)[T.0.148]     0.550631
+ceca_global:C(ecr_anxious)[T.0.157]     0.010703
+ceca_global:C(ecr_anxious)[T.0.167]     0.670672
+ceca_global:C(ecr_anxious)[T.0.2]       0.442162
+ceca_global:C(ecr_anxious)[T.0.204]     0.065731
+ceca_global:C(ecr_anxious)[T.0.315]     0.613421
+ceca_global:C(ecr_anxious)[T.0.426]     0.923639
+ceca_global:C(ecr_anxious)[T.0.5]       0.277842
+ceca_global:C(ecr_anxious)[T.0.556]     0.898350
+ceca_global:C(ecr_anxious)[T.0.588]     0.599902
+ceca_global:C(ecr_anxious)[T.0.611]     0.610718
+ceca_global:C(ecr_anxious)[T.0.63]      0.730597
+ceca_global:C(ecr_anxious)[T.0.667]     0.014707
+ceca_global:C(ecr_anxious)[T.0.685]     0.870225
+ceca_global:C(ecr_anxious)[T.0.722]     0.542100
+ceca_global:C(ecr_anxious)[T.0.741]     0.397535
+ceca_global:C(ecr_anxious)[T.0.759]     0.898914
+ceca_global:C(ecr_anxious)[T.0.778]     0.962652
+ceca_global:C(ecr_anxious)[T.0.815]     0.528106
+ceca_global:C(ecr_anxious)[T.0.926]     0.659100
+dtype: float64",-14.64113289759581,102.6421625868418,nonrobust,"                           Results: Ordinary least squares
+======================================================================================
+Model:                     OLS                     Adj. R-squared:            0.941   
+Dependent Variable:        n_attempts              AIC:                       -14.6411
+Date:                      2025-08-27 12:44        BIC:                       102.6422
+No. Observations:          60                      Log-Likelihood:            63.321  
+Df Model:                  55                      F-statistic:               18.14   
+Df Residuals:              4                       Prob (F-statistic):        0.00582 
+R-squared:                 0.996                   Scale:                     0.10640 
+--------------------------------------------------------------------------------------
+                                      Coef.   Std.Err.    t    P>|t|   [0.025   0.975]
+--------------------------------------------------------------------------------------
+Intercept                             -0.6592   0.6813 -0.9675 0.3881  -2.5509  1.2325
+C(ecr_anxious)[T.-0.759]               1.3742   0.5692  2.4144 0.0732  -0.2061  2.9544
+C(ecr_anxious)[T.-0.667]               2.5453   0.4174  6.0985 0.0037   1.3865  3.7041
+C(ecr_anxious)[T.-0.593]               0.6592   0.7624  0.8647 0.4360  -1.4575  2.7759
+C(ecr_anxious)[T.-0.574]               0.5827   0.4503  1.2942 0.2653  -0.6674  1.8329
+C(ecr_anxious)[T.-0.533]               0.2432   0.4885  0.4978 0.6447  -1.1131  1.5995
+C(ecr_anxious)[T.-0.481]               0.4021   0.5763  0.6978 0.5238  -1.1979  2.0022
+C(ecr_anxious)[T.-0.444]               0.1240   0.4418  0.2806 0.7929  -1.1026  1.3506
+C(ecr_anxious)[T.-0.407]               1.6592   1.1349  1.4619 0.2176  -1.4919  4.8103
+C(ecr_anxious)[T.-0.389]               0.9447   0.4209  2.2445 0.0882  -0.2239  2.1132
+C(ecr_anxious)[T.-0.278]               1.3282   0.5448  2.4378 0.0714  -0.1845  2.8409
+C(ecr_anxious)[T.-0.259]               0.8303   0.4157  1.9973 0.1165  -0.3239  1.9845
+C(ecr_anxious)[T.-0.185]              -0.0060   0.4169 -0.0143 0.9893  -1.1634  1.1515
+C(ecr_anxious)[T.-0.167]               0.6008   0.7113  0.8447 0.4459  -1.3741  2.5758
+C(ecr_anxious)[T.-0.148]               0.2683   0.5007  0.5359 0.6204  -1.1219  1.6586
+C(ecr_anxious)[T.-0.111]               2.6744   0.9765  2.7387 0.0520  -0.0369  5.3856
+C(ecr_anxious)[T.-0.093]               0.5532   0.6771  0.8169 0.4598  -1.3269  2.4332
+C(ecr_anxious)[T.-0.056]               4.3284   0.7679  5.6364 0.0049   2.1963  6.4605
+C(ecr_anxious)[T.-0.019]               6.7001   0.4438 15.0957 0.0001   5.4678  7.9324
+C(ecr_anxious)[T.0.019]                3.8974   0.4469  8.7216 0.0010   2.6567  5.1381
+C(ecr_anxious)[T.0.037]                2.3233   0.5525  4.2047 0.0136   0.7892  3.8574
+C(ecr_anxious)[T.0.039]                0.9354   0.4199  2.2277 0.0898  -0.2304  2.1012
+C(ecr_anxious)[T.0.056]               -5.0135   2.5470 -1.9684 0.1204 -12.0853  2.0582
+C(ecr_anxious)[T.0.093]                2.9083   0.4690  6.2015 0.0034   1.6062  4.2103
+C(ecr_anxious)[T.0.13]                 0.6592   3.3468  0.1970 0.8535  -8.6330  9.9514
+C(ecr_anxious)[T.0.148]                0.3576   0.5494  0.6509 0.5506  -1.1678  1.8829
+C(ecr_anxious)[T.0.157]                1.9684   0.4360  4.5145 0.0107   0.7578  3.1790
+C(ecr_anxious)[T.0.167]                0.3244   0.7368  0.4402 0.6825  -1.7214  2.3701
+C(ecr_anxious)[T.0.2]                  0.6148   0.7215  0.8521 0.4422  -1.3885  2.6182
+C(ecr_anxious)[T.0.204]                3.0101   0.9165  3.2842 0.0304   0.4654  5.5549
+C(ecr_anxious)[T.0.315]                0.2761   0.5046  0.5471 0.6134  -1.1250  1.6771
+C(ecr_anxious)[T.0.426]                0.0431   0.4227  0.1020 0.9236  -1.1305  1.2168
+C(ecr_anxious)[T.0.5]                  0.1059   0.7904  0.1339 0.8999  -2.0888  2.3005
+C(ecr_anxious)[T.0.556]                0.0579   0.4253  0.1361 0.8984  -1.1231  1.2388
+C(ecr_anxious)[T.0.588]                0.2916   0.5127  0.5688 0.5999  -1.1318  1.7150
+C(ecr_anxious)[T.0.611]                0.2791   0.5062  0.5514 0.6107  -1.1263  1.6845
+C(ecr_anxious)[T.0.63]                 0.1688   0.4570  0.3693 0.7306  -1.1000  1.4376
+C(ecr_anxious)[T.0.667]               -4.5033   1.4512 -3.1031 0.0361  -8.5325 -0.4740
+C(ecr_anxious)[T.0.685]               -0.0725   0.4163 -0.1741 0.8702  -1.2284  1.0834
+C(ecr_anxious)[T.0.722]                0.3709   0.5573  0.6656 0.5421  -1.1763  1.9182
+C(ecr_anxious)[T.0.741]                0.6592   0.7516  0.8771 0.4300  -1.4275  2.7459
+C(ecr_anxious)[T.0.759]               -0.0562   0.4157 -0.1353 0.8989  -1.2104  1.0979
+C(ecr_anxious)[T.0.778]                0.0209   0.4195  0.0498 0.9627  -1.1439  1.1857
+C(ecr_anxious)[T.0.815]               -0.3396   0.4921 -0.6901 0.5281  -1.7058  1.0266
+C(ecr_anxious)[T.0.926]               -0.2099   0.4412 -0.4757 0.6591  -1.4349  1.0152
+ceca_global                            2.0314   1.9196  1.0582 0.3496  -3.2983  7.3610
+ceca_global:C(ecr_anxious)[T.-0.759]   0.1773   0.0734  2.4144 0.0732  -0.0266  0.3813
+ceca_global:C(ecr_anxious)[T.-0.667]   0.9507   0.1559  6.0985 0.0037   0.5179  1.3836
+ceca_global:C(ecr_anxious)[T.-0.593]  -2.0314   3.2283 -0.6292 0.5633 -10.9944  6.9317
+ceca_global:C(ecr_anxious)[T.-0.574]   0.2723   0.2104  1.2942 0.2653  -0.3119  0.8565
+ceca_global:C(ecr_anxious)[T.-0.533]   0.0486   0.0977  0.4978 0.6447  -0.2226  0.3199
+ceca_global:C(ecr_anxious)[T.-0.481]   0.0497   0.0712  0.6978 0.5238  -0.1480  0.2473
+ceca_global:C(ecr_anxious)[T.-0.444]   0.0322   0.1146  0.2806 0.7929  -0.2860  0.3503
+ceca_global:C(ecr_anxious)[T.-0.407]  -2.0314   3.4397 -0.5906 0.5866 -11.5814  7.5187
+ceca_global:C(ecr_anxious)[T.-0.389]   0.2907   0.1295  2.2445 0.0882  -0.0689  0.6503
+ceca_global:C(ecr_anxious)[T.-0.278]   0.1973   0.0809  2.4378 0.0714  -0.0274  0.4220
+ceca_global:C(ecr_anxious)[T.-0.259]   0.2957   0.1481  1.9973 0.1165  -0.1154  0.7069
+ceca_global:C(ecr_anxious)[T.-0.185]  -0.0020   0.1366 -0.0143 0.9893  -0.3813  0.3774
+ceca_global:C(ecr_anxious)[T.-0.167]   0.0171   0.0203  0.8447 0.4459  -0.0392  0.0734
+ceca_global:C(ecr_anxious)[T.-0.148]   0.0504   0.0940  0.5359 0.6204  -0.2106  0.3114
+ceca_global:C(ecr_anxious)[T.-0.111]  -4.9783   2.2855 -2.1782 0.0949 -11.3240  1.3674
+ceca_global:C(ecr_anxious)[T.-0.093]   0.0285   0.0349  0.8169 0.4598  -0.0683  0.1252
+ceca_global:C(ecr_anxious)[T.-0.056] -17.3266   2.8960 -5.9829 0.0039 -25.3672 -9.2860
+ceca_global:C(ecr_anxious)[T.-0.019]   1.7152   0.1136 15.0957 0.0001   1.3997  2.0307
+ceca_global:C(ecr_anxious)[T.0.019]    1.7947   0.2058  8.7216 0.0010   1.2233  2.3660
+ceca_global:C(ecr_anxious)[T.0.037]    0.3304   0.0786  4.2047 0.0136   0.1122  0.5486
+ceca_global:C(ecr_anxious)[T.0.039]    0.2915   0.1308  2.2277 0.0898  -0.0718  0.6547
+ceca_global:C(ecr_anxious)[T.0.056]   30.9383  14.1358  2.1886 0.0938  -8.3090 70.1857
+ceca_global:C(ecr_anxious)[T.0.093]    1.4589   0.2353  6.2015 0.0034   0.8058  2.1121
+ceca_global:C(ecr_anxious)[T.0.13]    -2.0314  14.1717 -0.1433 0.8930 -41.3783 37.3156
+ceca_global:C(ecr_anxious)[T.0.148]    0.0518   0.0795  0.6509 0.5506  -0.1691  0.2726
+ceca_global:C(ecr_anxious)[T.0.157]    0.5307   0.1176  4.5145 0.0107   0.2043  0.8571
+ceca_global:C(ecr_anxious)[T.0.167]    1.1311   2.4693  0.4581 0.6707  -5.7247  7.9870
+ceca_global:C(ecr_anxious)[T.0.2]      0.0133   0.0157  0.8521 0.4422  -0.0301  0.0568
+ceca_global:C(ecr_anxious)[T.0.204]  -23.5617   9.3698 -2.5146 0.0657 -49.5764  2.4530
+ceca_global:C(ecr_anxious)[T.0.315]    0.0508   0.0929  0.5471 0.6134  -0.2070  0.3086
+ceca_global:C(ecr_anxious)[T.0.426]    0.0130   0.1274  0.1020 0.9236  -0.3407  0.3667
+ceca_global:C(ecr_anxious)[T.0.5]      2.7190   2.1668  1.2549 0.2778  -3.2969  8.7350
+ceca_global:C(ecr_anxious)[T.0.556]    0.0170   0.1249  0.1361 0.8984  -0.3297  0.3637
+ceca_global:C(ecr_anxious)[T.0.588]    0.0515   0.0905  0.5688 0.5999  -0.1997  0.3027
+ceca_global:C(ecr_anxious)[T.0.611]    0.0509   0.0924  0.5514 0.6107  -0.2056  0.3075
+ceca_global:C(ecr_anxious)[T.0.63]     0.0400   0.1082  0.3693 0.7306  -0.2604  0.3404
+ceca_global:C(ecr_anxious)[T.0.667]   24.2186   5.8896  4.1121 0.0147   7.8666 40.5707
+ceca_global:C(ecr_anxious)[T.0.685]   -0.0265   0.1519 -0.1741 0.8702  -0.4483  0.3954
+ceca_global:C(ecr_anxious)[T.0.722]    0.0513   0.0771  0.6656 0.5421  -0.1628  0.2655
+ceca_global:C(ecr_anxious)[T.0.741]   -2.0314   2.1464 -0.9464 0.3975  -7.9907  3.9280
+ceca_global:C(ecr_anxious)[T.0.759]   -0.0200   0.1479 -0.1353 0.8989  -0.4305  0.3905
+ceca_global:C(ecr_anxious)[T.0.778]    0.0065   0.1314  0.0498 0.9627  -0.3583  0.3714
+ceca_global:C(ecr_anxious)[T.0.815]   -0.1835   0.2660 -0.6901 0.5281  -0.9220  0.5549
+ceca_global:C(ecr_anxious)[T.0.926]   -0.0942   0.1980 -0.4757 0.6591  -0.6438  0.4554
+--------------------------------------------------------------------------------------
+Omnibus:                  42.488          Durbin-Watson:             1.409            
+Prob(Omnibus):            0.000           Jarque-Bera (JB):          507.699          
+Skew:                     1.360           Prob(JB):                  0.000            
+Kurtosis:                 16.989          Condition No.:             16565059694162594
+======================================================================================
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly
+specified.
+[2] The input rank is higher than the number of observations.
+[3] The smallest eigenvalue is 2.39e-31. This might indicate that                there
+are strong multicollinearity problems or that the design                matrix is
+singular.",<statsmodels.regression.linear_model.RegressionResultsWrapper object at 0x000002E7A1810250>,0.06987256484320316
+pat_neglect,n_attempts,ecr_anxious,59,,0.009633335445754225,13.944748313713141,"Intercept                                1.517643
+C(ecr_anxious)[T.-0.759]                -0.263673
+C(ecr_anxious)[T.-0.667]                 2.165063
+C(ecr_anxious)[T.-0.593]                -1.517643
+C(ecr_anxious)[T.-0.574]                 1.204705
+C(ecr_anxious)[T.-0.533]                -0.864193
+C(ecr_anxious)[T.-0.481]                -0.996197
+C(ecr_anxious)[T.-0.444]                -0.733050
+C(ecr_anxious)[T.-0.407]                -0.517643
+C(ecr_anxious)[T.-0.389]                 0.232987
+C(ecr_anxious)[T.-0.278]                 0.680595
+C(ecr_anxious)[T.-0.259]                 1.712439
+C(ecr_anxious)[T.-0.185]                -0.476123
+C(ecr_anxious)[T.-0.167]                -1.517643
+C(ecr_anxious)[T.-0.148]                -1.101919
+C(ecr_anxious)[T.-0.111]                 0.482357
+C(ecr_anxious)[T.-0.093]                -1.517643
+C(ecr_anxious)[T.-0.056]                 1.482357
+C(ecr_anxious)[T.-0.019]                 5.810697
+C(ecr_anxious)[T.0.019]                  4.290478
+C(ecr_anxious)[T.0.037]                  1.305193
+C(ecr_anxious)[T.0.056]                  7.482357
+C(ecr_anxious)[T.0.093]                  3.475928
+C(ecr_anxious)[T.0.13]                  -1.517643
+C(ecr_anxious)[T.0.148]                 -0.996197
+C(ecr_anxious)[T.0.157]                  1.890993
+C(ecr_anxious)[T.0.167]                 -1.750827
+C(ecr_anxious)[T.0.2]                   -1.517643
+C(ecr_anxious)[T.0.204]                  1.482357
+C(ecr_anxious)[T.0.315]                 -0.864193
+C(ecr_anxious)[T.0.426]                 -0.230437
+C(ecr_anxious)[T.0.5]                   -1.517643
+C(ecr_anxious)[T.0.556]                  1.108148
+C(ecr_anxious)[T.0.588]                 -1.389816
+C(ecr_anxious)[T.0.611]                  0.108555
+C(ecr_anxious)[T.0.63]                   0.795597
+C(ecr_anxious)[T.0.667]                  0.482357
+C(ecr_anxious)[T.0.685]                  1.020966
+C(ecr_anxious)[T.0.722]                 -0.733050
+C(ecr_anxious)[T.0.741]                 -1.517643
+C(ecr_anxious)[T.0.759]                 -1.259782
+C(ecr_anxious)[T.0.778]                  0.727559
+C(ecr_anxious)[T.0.815]                  0.917296
+C(ecr_anxious)[T.0.926]                 -0.230437
+pat_neglect                             -4.047049
+pat_neglect:C(ecr_anxious)[T.-0.759]    -0.016480
+pat_neglect:C(ecr_anxious)[T.-0.667]     0.405949
+pat_neglect:C(ecr_anxious)[T.-0.593]     4.047049
+pat_neglect:C(ecr_anxious)[T.-0.574]     0.602352
+pat_neglect:C(ecr_anxious)[T.-0.533]    -0.135030
+pat_neglect:C(ecr_anxious)[T.-0.481]    -0.124525
+pat_neglect:C(ecr_anxious)[T.-0.444]    -0.137447
+pat_neglect:C(ecr_anxious)[T.-0.407]     4.047049
+pat_neglect:C(ecr_anxious)[T.-0.389]     0.043685
+pat_neglect:C(ecr_anxious)[T.-0.278]     0.212686
+pat_neglect:C(ecr_anxious)[T.-0.259]     1.498384
+pat_neglect:C(ecr_anxious)[T.-0.185]    -0.119031
+pat_neglect:C(ecr_anxious)[T.-0.167]     0.000000
+pat_neglect:C(ecr_anxious)[T.-0.148]    -0.110192
+pat_neglect:C(ecr_anxious)[T.-0.111]    -0.524380
+pat_neglect:C(ecr_anxious)[T.-0.093]     0.000000
+pat_neglect:C(ecr_anxious)[T.-0.056]    -3.952951
+pat_neglect:C(ecr_anxious)[T.-0.019]     0.544753
+pat_neglect:C(ecr_anxious)[T.0.019]      2.815626
+pat_neglect:C(ecr_anxious)[T.0.037]      0.285511
+pat_neglect:C(ecr_anxious)[T.0.056]    -27.952951
+pat_neglect:C(ecr_anxious)[T.0.093]      2.824192
+pat_neglect:C(ecr_anxious)[T.0.13]       4.047049
+pat_neglect:C(ecr_anxious)[T.0.148]     -0.124525
+pat_neglect:C(ecr_anxious)[T.0.157]      0.827309
+pat_neglect:C(ecr_anxious)[T.0.167]      5.697273
+pat_neglect:C(ecr_anxious)[T.0.2]        0.000000
+pat_neglect:C(ecr_anxious)[T.0.204]     -6.619618
+pat_neglect:C(ecr_anxious)[T.0.315]     -0.135030
+pat_neglect:C(ecr_anxious)[T.0.426]     -0.072012
+pat_neglect:C(ecr_anxious)[T.0.5]        7.602605
+pat_neglect:C(ecr_anxious)[T.0.556]      0.935000
+pat_neglect:C(ecr_anxious)[T.0.588]     -0.043432
+pat_neglect:C(ecr_anxious)[T.0.611]      0.044100
+pat_neglect:C(ecr_anxious)[T.0.63]       0.522111
+pat_neglect:C(ecr_anxious)[T.0.667]     -1.286284
+pat_neglect:C(ecr_anxious)[T.0.685]      0.797629
+pat_neglect:C(ecr_anxious)[T.0.722]     -0.137447
+pat_neglect:C(ecr_anxious)[T.0.741]      4.047049
+pat_neglect:C(ecr_anxious)[T.0.759]     -0.078736
+pat_neglect:C(ecr_anxious)[T.0.778]      0.454725
+pat_neglect:C(ecr_anxious)[T.0.815]      0.659307
+pat_neglect:C(ecr_anxious)[T.0.926]     -0.072012
+dtype: float64","Intercept                               0.057661
+C(ecr_anxious)[T.-0.759]                0.698793
+C(ecr_anxious)[T.-0.667]                0.016330
+C(ecr_anxious)[T.-0.593]                0.091780
+C(ecr_anxious)[T.-0.574]                0.057172
+C(ecr_anxious)[T.-0.533]                0.200072
+C(ecr_anxious)[T.-0.481]                0.164295
+C(ecr_anxious)[T.-0.444]                0.248554
+C(ecr_anxious)[T.-0.407]                0.652789
+C(ecr_anxious)[T.-0.389]                0.690116
+C(ecr_anxious)[T.-0.278]                0.230799
+C(ecr_anxious)[T.-0.259]                0.025980
+C(ecr_anxious)[T.-0.185]                0.401852
+C(ecr_anxious)[T.-0.167]                0.091004
+C(ecr_anxious)[T.-0.148]                0.142444
+C(ecr_anxious)[T.-0.111]                0.643143
+C(ecr_anxious)[T.-0.093]                0.091004
+C(ecr_anxious)[T.-0.056]                0.091919
+C(ecr_anxious)[T.-0.019]                0.000675
+C(ecr_anxious)[T.0.019]                 0.000794
+C(ecr_anxious)[T.0.037]                 0.067660
+C(ecr_anxious)[T.0.056]                 0.141190
+C(ecr_anxious)[T.0.093]                 0.002074
+C(ecr_anxious)[T.0.13]                  0.135921
+C(ecr_anxious)[T.0.148]                 0.164295
+C(ecr_anxious)[T.0.157]                 0.014363
+C(ecr_anxious)[T.0.167]                 0.058970
+C(ecr_anxious)[T.0.2]                   0.091004
+C(ecr_anxious)[T.0.204]                 0.327497
+C(ecr_anxious)[T.0.315]                 0.200072
+C(ecr_anxious)[T.0.426]                 0.657547
+C(ecr_anxious)[T.0.5]                   0.088145
+C(ecr_anxious)[T.0.556]                 0.087754
+C(ecr_anxious)[T.0.588]                 0.102668
+C(ecr_anxious)[T.0.611]                 0.824984
+C(ecr_anxious)[T.0.63]                  0.165176
+C(ecr_anxious)[T.0.667]                 0.512348
+C(ecr_anxious)[T.0.685]                 0.103335
+C(ecr_anxious)[T.0.722]                 0.248554
+C(ecr_anxious)[T.0.741]                 0.087624
+C(ecr_anxious)[T.0.759]                 0.117808
+C(ecr_anxious)[T.0.778]                 0.192905
+C(ecr_anxious)[T.0.815]                 0.127098
+C(ecr_anxious)[T.0.926]                 0.657547
+pat_neglect                             0.035903
+pat_neglect:C(ecr_anxious)[T.-0.759]    0.698793
+pat_neglect:C(ecr_anxious)[T.-0.667]    0.016330
+pat_neglect:C(ecr_anxious)[T.-0.593]    0.068161
+pat_neglect:C(ecr_anxious)[T.-0.574]    0.057172
+pat_neglect:C(ecr_anxious)[T.-0.533]    0.200072
+pat_neglect:C(ecr_anxious)[T.-0.481]    0.164295
+pat_neglect:C(ecr_anxious)[T.-0.444]    0.248554
+pat_neglect:C(ecr_anxious)[T.-0.407]    0.135855
+pat_neglect:C(ecr_anxious)[T.-0.389]    0.690116
+pat_neglect:C(ecr_anxious)[T.-0.278]    0.230799
+pat_neglect:C(ecr_anxious)[T.-0.259]    0.025980
+pat_neglect:C(ecr_anxious)[T.-0.185]    0.401852
+pat_neglect:C(ecr_anxious)[T.-0.167]         NaN
+pat_neglect:C(ecr_anxious)[T.-0.148]    0.142444
+pat_neglect:C(ecr_anxious)[T.-0.111]    0.849724
+pat_neglect:C(ecr_anxious)[T.-0.093]         NaN
+pat_neglect:C(ecr_anxious)[T.-0.056]    0.099462
+pat_neglect:C(ecr_anxious)[T.-0.019]    0.000675
+pat_neglect:C(ecr_anxious)[T.0.019]     0.000794
+pat_neglect:C(ecr_anxious)[T.0.037]     0.067660
+pat_neglect:C(ecr_anxious)[T.0.056]     0.151505
+pat_neglect:C(ecr_anxious)[T.0.093]     0.002074
+pat_neglect:C(ecr_anxious)[T.0.13]      0.084695
+pat_neglect:C(ecr_anxious)[T.0.148]     0.164295
+pat_neglect:C(ecr_anxious)[T.0.157]     0.014363
+pat_neglect:C(ecr_anxious)[T.0.167]     0.031543
+pat_neglect:C(ecr_anxious)[T.0.2]            NaN
+pat_neglect:C(ecr_anxious)[T.0.204]     0.288321
+pat_neglect:C(ecr_anxious)[T.0.315]     0.200072
+pat_neglect:C(ecr_anxious)[T.0.426]     0.657547
+pat_neglect:C(ecr_anxious)[T.0.5]       0.008347
+pat_neglect:C(ecr_anxious)[T.0.556]     0.087754
+pat_neglect:C(ecr_anxious)[T.0.588]     0.102668
+pat_neglect:C(ecr_anxious)[T.0.611]     0.824984
+pat_neglect:C(ecr_anxious)[T.0.63]      0.165176
+pat_neglect:C(ecr_anxious)[T.0.667]     0.525167
+pat_neglect:C(ecr_anxious)[T.0.685]     0.103335
+pat_neglect:C(ecr_anxious)[T.0.722]     0.248554
+pat_neglect:C(ecr_anxious)[T.0.741]     0.054175
+pat_neglect:C(ecr_anxious)[T.0.759]     0.117808
+pat_neglect:C(ecr_anxious)[T.0.778]     0.192905
+pat_neglect:C(ecr_anxious)[T.0.815]     0.127098
+pat_neglect:C(ecr_anxious)[T.0.926]     0.657547
+dtype: float64",2.942942967305413,117.20750238212,nonrobust,"                           Results: Ordinary least squares
+======================================================================================
+Model:                     OLS                     Adj. R-squared:            0.923   
+Dependent Variable:        n_attempts              AIC:                       2.9429  
+Date:                      2025-08-27 12:44        BIC:                       117.2075
+No. Observations:          59                      Log-Likelihood:            53.529  
+Df Model:                  54                      F-statistic:               13.94   
+Df Residuals:              4                       Prob (F-statistic):        0.00963 
+R-squared:                 0.995                   Scale:                     0.14070 
+--------------------------------------------------------------------------------------
+                                      Coef.   Std.Err.    t    P>|t|   [0.025   0.975]
+--------------------------------------------------------------------------------------
+Intercept                              1.5176   0.5752  2.6387 0.0577  -0.0792  3.1145
+C(ecr_anxious)[T.-0.759]              -0.2637   0.6339 -0.4160 0.6988  -2.0237  1.4963
+C(ecr_anxious)[T.-0.667]               2.1651   0.5433  3.9852 0.0163   0.6567  3.6734
+C(ecr_anxious)[T.-0.593]              -1.5176   0.6872 -2.2085 0.0918  -3.4256  0.3903
+C(ecr_anxious)[T.-0.574]               1.2047   0.4552  2.6468 0.0572  -0.0590  2.4684
+C(ecr_anxious)[T.-0.533]              -0.8642   0.5638 -1.5329 0.2001  -2.4295  0.7011
+C(ecr_anxious)[T.-0.481]              -0.9962   0.5859 -1.7003 0.1643  -2.6229  0.6305
+C(ecr_anxious)[T.-0.444]              -0.7331   0.5433 -1.3493 0.2486  -2.2414  0.7753
+C(ecr_anxious)[T.-0.407]              -0.5176   1.0665 -0.4854 0.6528  -3.4786  2.4433
+C(ecr_anxious)[T.-0.389]               0.2330   0.5433  0.4289 0.6901  -1.2754  1.7414
+C(ecr_anxious)[T.-0.278]               0.6806   0.4820  1.4120 0.2308  -0.6577  2.0188
+C(ecr_anxious)[T.-0.259]               1.7124   0.4959  3.4531 0.0260   0.3356  3.0893
+C(ecr_anxious)[T.-0.185]              -0.4761   0.5082 -0.9369 0.4019  -1.8871  0.9348
+C(ecr_anxious)[T.-0.167]              -1.5176   0.6848 -2.2161 0.0910  -3.4190  0.3837
+C(ecr_anxious)[T.-0.148]              -1.1019   0.6046 -1.8226 0.1424  -2.7805  0.5767
+C(ecr_anxious)[T.-0.111]               0.4824   0.9642  0.5003 0.6431  -2.1946  3.1593
+C(ecr_anxious)[T.-0.093]              -1.5176   0.6848 -2.2161 0.0910  -3.4190  0.3837
+C(ecr_anxious)[T.-0.056]               1.4824   0.6716  2.2071 0.0919  -0.3824  3.3471
+C(ecr_anxious)[T.-0.019]               5.8107   0.6094  9.5355 0.0007   4.1188  7.5026
+C(ecr_anxious)[T.0.019]                4.2905   0.4692  9.1448 0.0008   2.9878  5.5931
+C(ecr_anxious)[T.0.037]                1.3052   0.5247  2.4876 0.0677  -0.1516  2.7620
+C(ecr_anxious)[T.0.056]                7.4824   4.0882  1.8302 0.1412  -3.8683 18.8330
+C(ecr_anxious)[T.0.093]                3.4759   0.4893  7.1041 0.0021   2.1174  4.8344
+C(ecr_anxious)[T.0.13]                -1.5176   0.8146 -1.8630 0.1359  -3.7794  0.7441
+C(ecr_anxious)[T.0.148]               -0.9962   0.5859 -1.7003 0.1643  -2.6229  0.6305
+C(ecr_anxious)[T.0.157]                1.8910   0.4566  4.1412 0.0144   0.6232  3.1588
+C(ecr_anxious)[T.0.167]               -1.7508   0.6690 -2.6172 0.0590  -3.6082  0.1065
+C(ecr_anxious)[T.0.2]                 -1.5176   0.6848 -2.2161 0.0910  -3.4190  0.3837
+C(ecr_anxious)[T.0.204]                1.4824   1.3300  1.1145 0.3275  -2.2104  5.1751
+C(ecr_anxious)[T.0.315]               -0.8642   0.5638 -1.5329 0.2001  -2.4295  0.7011
+C(ecr_anxious)[T.0.426]               -0.2304   0.4820 -0.4781 0.6575  -1.5687  1.1078
+C(ecr_anxious)[T.0.5]                 -1.5176   0.6760 -2.2449 0.0881  -3.3947  0.3594
+C(ecr_anxious)[T.0.556]                1.1081   0.4928  2.2489 0.0878  -0.2600  2.4763
+C(ecr_anxious)[T.0.588]               -1.3898   0.6592 -2.1085 0.1027  -3.2199  0.4403
+C(ecr_anxious)[T.0.611]                0.1086   0.4599  0.2361 0.8250  -1.1682  1.3854
+C(ecr_anxious)[T.0.63]                 0.7956   0.4692  1.6957 0.1652  -0.5070  2.0982
+C(ecr_anxious)[T.0.667]                0.4824   0.6716  0.7182 0.5123  -1.3824  2.3471
+C(ecr_anxious)[T.0.685]                1.0210   0.4855  2.1027 0.1033  -0.3271  2.3691
+C(ecr_anxious)[T.0.722]               -0.7331   0.5433 -1.3493 0.2486  -2.2414  0.7753
+C(ecr_anxious)[T.0.741]               -1.5176   0.6744 -2.2502 0.0876  -3.3902  0.3549
+C(ecr_anxious)[T.0.759]               -1.2598   0.6339 -1.9873 0.1178  -3.0198  0.5002
+C(ecr_anxious)[T.0.778]                0.7276   0.4652  1.5638 0.1929  -0.5642  2.0193
+C(ecr_anxious)[T.0.815]                0.9173   0.4775  1.9212 0.1271  -0.4084  2.2429
+C(ecr_anxious)[T.0.926]               -0.2304   0.4820 -0.4781 0.6575  -1.5687  1.1078
+pat_neglect                           -4.0470   1.3017 -3.1091 0.0359  -7.6611 -0.4330
+pat_neglect:C(ecr_anxious)[T.-0.759]  -0.0165   0.0396 -0.4160 0.6988  -0.1265  0.0935
+pat_neglect:C(ecr_anxious)[T.-0.667]   0.4059   0.1019  3.9852 0.0163   0.1231  0.6888
+pat_neglect:C(ecr_anxious)[T.-0.593]   4.0470   1.6314  2.4807 0.0682  -0.4825  8.5766
+pat_neglect:C(ecr_anxious)[T.-0.574]   0.6024   0.2276  2.6468 0.0572  -0.0295  1.2342
+pat_neglect:C(ecr_anxious)[T.-0.533]  -0.1350   0.0881 -1.5329 0.2001  -0.3796  0.1095
+pat_neglect:C(ecr_anxious)[T.-0.481]  -0.1245   0.0732 -1.7003 0.1643  -0.3279  0.0788
+pat_neglect:C(ecr_anxious)[T.-0.444]  -0.1374   0.1019 -1.3493 0.2486  -0.4203  0.1454
+pat_neglect:C(ecr_anxious)[T.-0.407]   4.0470   2.1718  1.8635 0.1359  -1.9828 10.0769
+pat_neglect:C(ecr_anxious)[T.-0.389]   0.0437   0.1019  0.4289 0.6901  -0.2391  0.3265
+pat_neglect:C(ecr_anxious)[T.-0.278]   0.2127   0.1506  1.4120 0.2308  -0.2055  0.6309
+pat_neglect:C(ecr_anxious)[T.-0.259]   1.4984   0.4339  3.4531 0.0260   0.2936  2.7031
+pat_neglect:C(ecr_anxious)[T.-0.185]  -0.1190   0.1270 -0.9369 0.4019  -0.4718  0.2337
+pat_neglect:C(ecr_anxious)[T.-0.167]   0.0000   0.0000     nan    nan   0.0000  0.0000
+pat_neglect:C(ecr_anxious)[T.-0.148]  -0.1102   0.0605 -1.8226 0.1424  -0.2781  0.0577
+pat_neglect:C(ecr_anxious)[T.-0.111]  -0.5244   2.5951 -0.2021 0.8497  -7.7294  6.6806
+pat_neglect:C(ecr_anxious)[T.-0.093]   0.0000   0.0000     nan    nan   0.0000  0.0000
+pat_neglect:C(ecr_anxious)[T.-0.056]  -3.9530   1.8501 -2.1366 0.0995  -9.0896  1.1837
+pat_neglect:C(ecr_anxious)[T.-0.019]   0.5448   0.0571  9.5355 0.0007   0.3861  0.7034
+pat_neglect:C(ecr_anxious)[T.0.019]    2.8156   0.3079  9.1448 0.0008   1.9608  3.6705
+pat_neglect:C(ecr_anxious)[T.0.037]    0.2855   0.1148  2.4876 0.0677  -0.0332  0.6042
+pat_neglect:C(ecr_anxious)[T.0.056]  -27.9530  15.7959 -1.7696 0.1515 -71.8095 15.9036
+pat_neglect:C(ecr_anxious)[T.0.093]    2.8242   0.3975  7.1041 0.0021   1.7204  3.9280
+pat_neglect:C(ecr_anxious)[T.0.13]     4.0470   1.7743  2.2810 0.0847  -0.8791  8.9732
+pat_neglect:C(ecr_anxious)[T.0.148]   -0.1245   0.0732 -1.7003 0.1643  -0.3279  0.0788
+pat_neglect:C(ecr_anxious)[T.0.157]    0.8273   0.1998  4.1412 0.0144   0.2726  1.3820
+pat_neglect:C(ecr_anxious)[T.0.167]    5.6973   1.7560  3.2444 0.0315   0.8217 10.5728
+pat_neglect:C(ecr_anxious)[T.0.2]      0.0000   0.0000     nan    nan   0.0000  0.0000
+pat_neglect:C(ecr_anxious)[T.0.204]   -6.6196   5.4109 -1.2234 0.2883 -21.6426  8.4033
+pat_neglect:C(ecr_anxious)[T.0.315]   -0.1350   0.0881 -1.5329 0.2001  -0.3796  0.1095
+pat_neglect:C(ecr_anxious)[T.0.426]   -0.0720   0.1506 -0.4781 0.6575  -0.4902  0.3462
+pat_neglect:C(ecr_anxious)[T.0.5]      7.6026   1.5680  4.8487 0.0083   3.2492 11.9560
+pat_neglect:C(ecr_anxious)[T.0.556]    0.9350   0.4158  2.2489 0.0878  -0.2193  2.0893
+pat_neglect:C(ecr_anxious)[T.0.588]   -0.0434   0.0206 -2.1085 0.1027  -0.1006  0.0138
+pat_neglect:C(ecr_anxious)[T.0.611]    0.0441   0.1868  0.2361 0.8250  -0.4746  0.5628
+pat_neglect:C(ecr_anxious)[T.0.63]     0.5221   0.3079  1.6957 0.1652  -0.3327  1.3770
+pat_neglect:C(ecr_anxious)[T.0.667]   -1.2863   1.8501 -0.6953 0.5252  -6.4229  3.8503
+pat_neglect:C(ecr_anxious)[T.0.685]    0.7976   0.3793  2.1027 0.1033  -0.2556  1.8508
+pat_neglect:C(ecr_anxious)[T.0.722]   -0.1374   0.1019 -1.3493 0.2486  -0.4203  0.1454
+pat_neglect:C(ecr_anxious)[T.0.741]    4.0470   1.4997  2.6986 0.0542  -0.1168  8.2109
+pat_neglect:C(ecr_anxious)[T.0.759]   -0.0787   0.0396 -1.9873 0.1178  -0.1887  0.0313
+pat_neglect:C(ecr_anxious)[T.0.778]    0.4547   0.2908  1.5638 0.1929  -0.3526  1.2621
+pat_neglect:C(ecr_anxious)[T.0.815]    0.6593   0.3432  1.9212 0.1271  -0.2935  1.6121
+pat_neglect:C(ecr_anxious)[T.0.926]   -0.0720   0.1506 -0.4781 0.6575  -0.4902  0.3462
+--------------------------------------------------------------------------------------
+Omnibus:                  55.040          Durbin-Watson:             1.407            
+Prob(Omnibus):            0.000           Jarque-Bera (JB):          1121.879         
+Skew:                     1.829           Prob(JB):                  0.000            
+Kurtosis:                 24.047          Condition No.:             95621822168313920
+======================================================================================
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly
+specified.
+[2] The input rank is higher than the number of observations.
+[3] The smallest eigenvalue is 7.34e-33. This might indicate that                there
+are strong multicollinearity problems or that the design                matrix is
+singular.",<statsmodels.regression.linear_model.RegressionResultsWrapper object at 0x000002E7AC3D3890>,0.09248002027924056
+mat_antipathy,n_attempts,ecr_anxious,60,,0.019240067897262302,9.646271409749671,"Intercept                                  1.555211
+C(ecr_anxious)[T.-0.759]                   0.209312
+C(ecr_anxious)[T.-0.667]                   2.433157
+C(ecr_anxious)[T.-0.593]                  -1.555211
+C(ecr_anxious)[T.-0.574]                   0.998690
+C(ecr_anxious)[T.-0.533]                   0.147676
+C(ecr_anxious)[T.-0.481]                  -0.968883
+C(ecr_anxious)[T.-0.444]                  -0.834857
+C(ecr_anxious)[T.-0.407]                  -0.555211
+C(ecr_anxious)[T.-0.389]                   0.608047
+C(ecr_anxious)[T.-0.278]                   0.209312
+C(ecr_anxious)[T.-0.259]                   1.038681
+C(ecr_anxious)[T.-0.185]                  -1.043726
+C(ecr_anxious)[T.-0.167]                  -1.355515
+C(ecr_anxious)[T.-0.148]                  -0.938995
+C(ecr_anxious)[T.-0.111]                   3.778122
+C(ecr_anxious)[T.-0.093]                  -0.531318
+C(ecr_anxious)[T.-0.056]                   7.444789
+C(ecr_anxious)[T.-0.019]                   5.843007
+C(ecr_anxious)[T.0.019]                    3.625030
+C(ecr_anxious)[T.0.037]                    1.222865
+C(ecr_anxious)[T.0.039]                    1.065030
+C(ecr_anxious)[T.0.056]                   -0.009756
+C(ecr_anxious)[T.0.093]                    2.853154
+C(ecr_anxious)[T.0.13]                    -1.555211
+C(ecr_anxious)[T.0.148]                   -1.252600
+C(ecr_anxious)[T.0.157]                    0.871352
+C(ecr_anxious)[T.0.167]                   -1.329777
+C(ecr_anxious)[T.0.2]                     -1.252600
+C(ecr_anxious)[T.0.204]                   -0.555211
+C(ecr_anxious)[T.0.315]                   -0.250294
+C(ecr_anxious)[T.0.426]                   -0.340868
+C(ecr_anxious)[T.0.5]                     -1.939826
+C(ecr_anxious)[T.0.556]                    0.147676
+C(ecr_anxious)[T.0.588]                   -1.088648
+C(ecr_anxious)[T.0.611]                   -1.043726
+C(ecr_anxious)[T.0.63]                    -0.340868
+C(ecr_anxious)[T.0.667]                   -6.555211
+C(ecr_anxious)[T.0.685]                    0.314411
+C(ecr_anxious)[T.0.722]                   -1.043726
+C(ecr_anxious)[T.0.741]                   -1.555211
+C(ecr_anxious)[T.0.759]                    0.585491
+C(ecr_anxious)[T.0.778]                    0.147676
+C(ecr_anxious)[T.0.815]                    0.543239
+C(ecr_anxious)[T.0.926]                    0.596974
+mat_antipathy                             -3.110422
+mat_antipathy:C(ecr_anxious)[T.-0.759]     0.052328
+mat_antipathy:C(ecr_anxious)[T.-0.667]     1.672796
+mat_antipathy:C(ecr_anxious)[T.-0.593]     3.110422
+mat_antipathy:C(ecr_anxious)[T.-0.574]     0.624181
+mat_antipathy:C(ecr_anxious)[T.-0.533]     0.083068
+mat_antipathy:C(ecr_anxious)[T.-0.481]    -0.173015
+mat_antipathy:C(ecr_anxious)[T.-0.444]    -0.182625
+mat_antipathy:C(ecr_anxious)[T.-0.407]     3.110422
+mat_antipathy:C(ecr_anxious)[T.-0.389]     0.247019
+mat_antipathy:C(ecr_anxious)[T.-0.278]     0.052328
+mat_antipathy:C(ecr_anxious)[T.-0.259]     0.681634
+mat_antipathy:C(ecr_anxious)[T.-0.185]    -0.163082
+mat_antipathy:C(ecr_anxious)[T.-0.167]    -0.084720
+mat_antipathy:C(ecr_anxious)[T.-0.148]    -0.176062
+mat_antipathy:C(ecr_anxious)[T.-0.111]    -2.222911
+mat_antipathy:C(ecr_anxious)[T.-0.093]    -0.166037
+mat_antipathy:C(ecr_anxious)[T.-0.056]   -28.889578
+mat_antipathy:C(ecr_anxious)[T.-0.019]     1.252073
+mat_antipathy:C(ecr_anxious)[T.0.019]      0.226564
+mat_antipathy:C(ecr_anxious)[T.0.037]      0.343931
+mat_antipathy:C(ecr_anxious)[T.0.039]      0.722699
+mat_antipathy:C(ecr_anxious)[T.0.056]      0.201331
+mat_antipathy:C(ecr_anxious)[T.0.093]      2.674832
+mat_antipathy:C(ecr_anxious)[T.0.13]       3.110422
+mat_antipathy:C(ecr_anxious)[T.0.148]     -0.117431
+mat_antipathy:C(ecr_anxious)[T.0.157]      0.124479
+mat_antipathy:C(ecr_anxious)[T.0.167]      3.017936
+mat_antipathy:C(ecr_anxious)[T.0.2]       -0.117431
+mat_antipathy:C(ecr_anxious)[T.0.204]    -12.889578
+mat_antipathy:C(ecr_anxious)[T.0.315]     -0.101682
+mat_antipathy:C(ecr_anxious)[T.0.426]     -0.127826
+mat_antipathy:C(ecr_anxious)[T.0.5]        5.571960
+mat_antipathy:C(ecr_anxious)[T.0.556]      0.083068
+mat_antipathy:C(ecr_anxious)[T.0.588]     -0.155521
+mat_antipathy:C(ecr_anxious)[T.0.611]     -0.163082
+mat_antipathy:C(ecr_anxious)[T.0.63]      -0.127826
+mat_antipathy:C(ecr_anxious)[T.0.667]     13.777089
+mat_antipathy:C(ecr_anxious)[T.0.685]      0.202121
+mat_antipathy:C(ecr_anxious)[T.0.722]     -0.163082
+mat_antipathy:C(ecr_anxious)[T.0.741]      3.110422
+mat_antipathy:C(ecr_anxious)[T.0.759]      0.475712
+mat_antipathy:C(ecr_anxious)[T.0.778]      0.083068
+mat_antipathy:C(ecr_anxious)[T.0.815]      0.424406
+mat_antipathy:C(ecr_anxious)[T.0.926]      0.490371
+dtype: float64","Intercept                                 0.088953
+C(ecr_anxious)[T.-0.759]                  0.753944
+C(ecr_anxious)[T.-0.667]                  0.007131
+C(ecr_anxious)[T.-0.593]                  0.114614
+C(ecr_anxious)[T.-0.574]                  0.108162
+C(ecr_anxious)[T.-0.533]                  0.779125
+C(ecr_anxious)[T.-0.481]                  0.225097
+C(ecr_anxious)[T.-0.444]                  0.265631
+C(ecr_anxious)[T.-0.407]                  0.570129
+C(ecr_anxious)[T.-0.389]                  0.320320
+C(ecr_anxious)[T.-0.278]                  0.753944
+C(ecr_anxious)[T.-0.259]                  0.097293
+C(ecr_anxious)[T.-0.185]                  0.206846
+C(ecr_anxious)[T.-0.167]                  0.153509
+C(ecr_anxious)[T.-0.148]                  0.233190
+C(ecr_anxious)[T.-0.111]                  0.277102
+C(ecr_anxious)[T.-0.093]                  0.414022
+C(ecr_anxious)[T.-0.056]                  0.008516
+C(ecr_anxious)[T.-0.019]                  0.000842
+C(ecr_anxious)[T.0.019]                   0.009292
+C(ecr_anxious)[T.0.037]                   0.112332
+C(ecr_anxious)[T.0.039]                   0.090900
+C(ecr_anxious)[T.0.056]                   0.992426
+C(ecr_anxious)[T.0.093]                   0.003978
+C(ecr_anxious)[T.0.13]                    0.581927
+C(ecr_anxious)[T.0.148]                   0.167892
+C(ecr_anxious)[T.0.157]                   0.283742
+C(ecr_anxious)[T.0.167]                   0.151497
+C(ecr_anxious)[T.0.2]                     0.167892
+C(ecr_anxious)[T.0.204]                   0.473023
+C(ecr_anxious)[T.0.315]                   0.665062
+C(ecr_anxious)[T.0.426]                   0.569182
+C(ecr_anxious)[T.0.5]                     0.088078
+C(ecr_anxious)[T.0.556]                   0.779125
+C(ecr_anxious)[T.0.588]                   0.197119
+C(ecr_anxious)[T.0.611]                   0.206846
+C(ecr_anxious)[T.0.63]                    0.569182
+C(ecr_anxious)[T.0.667]                   0.027036
+C(ecr_anxious)[T.0.685]                   0.550332
+C(ecr_anxious)[T.0.722]                   0.206846
+C(ecr_anxious)[T.0.741]                   0.114329
+C(ecr_anxious)[T.0.759]                   0.287622
+C(ecr_anxious)[T.0.778]                   0.779125
+C(ecr_anxious)[T.0.815]                   0.319047
+C(ecr_anxious)[T.0.926]                   0.279629
+mat_antipathy                             0.070433
+mat_antipathy:C(ecr_anxious)[T.-0.759]    0.753944
+mat_antipathy:C(ecr_anxious)[T.-0.667]    0.007131
+mat_antipathy:C(ecr_anxious)[T.-0.593]    0.761367
+mat_antipathy:C(ecr_anxious)[T.-0.574]    0.108162
+mat_antipathy:C(ecr_anxious)[T.-0.533]    0.779125
+mat_antipathy:C(ecr_anxious)[T.-0.481]    0.225097
+mat_antipathy:C(ecr_anxious)[T.-0.444]    0.265631
+mat_antipathy:C(ecr_anxious)[T.-0.407]    0.174956
+mat_antipathy:C(ecr_anxious)[T.-0.389]    0.320320
+mat_antipathy:C(ecr_anxious)[T.-0.278]    0.753944
+mat_antipathy:C(ecr_anxious)[T.-0.259]    0.097293
+mat_antipathy:C(ecr_anxious)[T.-0.185]    0.206846
+mat_antipathy:C(ecr_anxious)[T.-0.167]    0.153509
+mat_antipathy:C(ecr_anxious)[T.-0.148]    0.233190
+mat_antipathy:C(ecr_anxious)[T.-0.111]    0.540220
+mat_antipathy:C(ecr_anxious)[T.-0.093]    0.414022
+mat_antipathy:C(ecr_anxious)[T.-0.056]    0.010778
+mat_antipathy:C(ecr_anxious)[T.-0.019]    0.000842
+mat_antipathy:C(ecr_anxious)[T.0.019]     0.009292
+mat_antipathy:C(ecr_anxious)[T.0.037]     0.112332
+mat_antipathy:C(ecr_anxious)[T.0.039]     0.090900
+mat_antipathy:C(ecr_anxious)[T.0.056]     0.929151
+mat_antipathy:C(ecr_anxious)[T.0.093]     0.003978
+mat_antipathy:C(ecr_anxious)[T.0.13]      0.759735
+mat_antipathy:C(ecr_anxious)[T.0.148]     0.167892
+mat_antipathy:C(ecr_anxious)[T.0.157]     0.283742
+mat_antipathy:C(ecr_anxious)[T.0.167]     0.114663
+mat_antipathy:C(ecr_anxious)[T.0.2]       0.167892
+mat_antipathy:C(ecr_anxious)[T.0.204]     0.249515
+mat_antipathy:C(ecr_anxious)[T.0.315]     0.665062
+mat_antipathy:C(ecr_anxious)[T.0.426]     0.569182
+mat_antipathy:C(ecr_anxious)[T.0.5]       0.018756
+mat_antipathy:C(ecr_anxious)[T.0.556]     0.779125
+mat_antipathy:C(ecr_anxious)[T.0.588]     0.197119
+mat_antipathy:C(ecr_anxious)[T.0.611]     0.206846
+mat_antipathy:C(ecr_anxious)[T.0.63]      0.569182
+mat_antipathy:C(ecr_anxious)[T.0.667]     0.014810
+mat_antipathy:C(ecr_anxious)[T.0.685]     0.550332
+mat_antipathy:C(ecr_anxious)[T.0.722]     0.206846
+mat_antipathy:C(ecr_anxious)[T.0.741]     0.168418
+mat_antipathy:C(ecr_anxious)[T.0.759]     0.287622
+mat_antipathy:C(ecr_anxious)[T.0.778]     0.779125
+mat_antipathy:C(ecr_anxious)[T.0.815]     0.319047
+mat_antipathy:C(ecr_anxious)[T.0.926]     0.279629
+dtype: float64",23.049675690800257,140.33297117523787,nonrobust,"                             Results: Ordinary least squares
+=========================================================================================
+Model:                      OLS                      Adj. R-squared:             0.890   
+Dependent Variable:         n_attempts               AIC:                        23.0497 
+Date:                       2025-08-27 12:44         BIC:                        140.3330
+No. Observations:           60                       Log-Likelihood:             44.475  
+Df Model:                   55                       F-statistic:                9.646   
+Df Residuals:               4                        Prob (F-statistic):         0.0192  
+R-squared:                  0.993                    Scale:                      0.19942 
+-----------------------------------------------------------------------------------------
+                                        Coef.   Std.Err.    t    P>|t|   [0.025   0.975] 
+-----------------------------------------------------------------------------------------
+Intercept                                1.5552   0.6953  2.2366 0.0890  -0.3753   3.4858
+C(ecr_anxious)[T.-0.759]                 0.2093   0.6235  0.3357 0.7539  -1.5217   1.9403
+C(ecr_anxious)[T.-0.667]                 2.4332   0.4799  5.0699 0.0071   1.1007   3.7656
+C(ecr_anxious)[T.-0.593]                -1.5552   0.7732 -2.0114 0.1146  -3.7019   0.5915
+C(ecr_anxious)[T.-0.574]                 0.9987   0.4842  2.0624 0.1082  -0.3458   2.3432
+C(ecr_anxious)[T.-0.533]                 0.1477   0.4923  0.3000 0.7791  -1.2191   1.5144
+C(ecr_anxious)[T.-0.481]                -0.9689   0.6760 -1.4332 0.2251  -2.8459   0.9081
+C(ecr_anxious)[T.-0.444]                -0.8349   0.6457 -1.2930 0.2656  -2.6275   0.9578
+C(ecr_anxious)[T.-0.407]                -0.5552   0.8987 -0.6178 0.5701  -3.0503   1.9398
+C(ecr_anxious)[T.-0.389]                 0.6080   0.5364  1.1335 0.3203  -0.8813   2.0974
+C(ecr_anxious)[T.-0.278]                 0.2093   0.6235  0.3357 0.7539  -1.5217   1.9403
+C(ecr_anxious)[T.-0.259]                 1.0387   0.4817  2.1563 0.0973  -0.2987   2.3761
+C(ecr_anxious)[T.-0.185]                -1.0437   0.6936 -1.5047 0.2068  -2.9696   0.8821
+C(ecr_anxious)[T.-0.167]                -1.3555   0.7709 -1.7584 0.1535  -3.4959   0.7848
+C(ecr_anxious)[T.-0.148]                -0.9390   0.6691 -1.4033 0.2332  -2.7968   0.9188
+C(ecr_anxious)[T.-0.111]                 3.7781   3.0053  1.2571 0.2771  -4.5660  12.1223
+C(ecr_anxious)[T.-0.093]                -0.5313   0.5835 -0.9106 0.4140  -2.1513   1.0887
+C(ecr_anxious)[T.-0.056]                 7.4448   1.5442  4.8211 0.0085   3.1574  11.7322
+C(ecr_anxious)[T.-0.019]                 5.8430   0.6489  9.0038 0.0008   4.0412   7.6448
+C(ecr_anxious)[T.0.019]                  3.6250   0.7709  4.7024 0.0093   1.4847   5.7654
+C(ecr_anxious)[T.0.037]                  1.2229   0.6027  2.0291 0.1123  -0.4504   2.8962
+C(ecr_anxious)[T.0.039]                  1.0650   0.4804  2.2172 0.0909  -0.2687   2.3987
+C(ecr_anxious)[T.0.056]                 -0.0098   0.9661 -0.0101 0.9924  -2.6920   2.6725
+C(ecr_anxious)[T.0.093]                  2.8532   0.4787  5.9604 0.0040   1.5241   4.1822
+C(ecr_anxious)[T.0.13]                  -1.5552   2.5998 -0.5982 0.5819  -8.7734   5.6630
+C(ecr_anxious)[T.0.148]                 -1.2526   0.7448 -1.6818 0.1679  -3.3204   0.8152
+C(ecr_anxious)[T.0.157]                  0.8714   0.7044  1.2370 0.2837  -1.0844   2.8271
+C(ecr_anxious)[T.0.167]                 -1.3298   0.7514 -1.7697 0.1515  -3.4161   0.7565
+C(ecr_anxious)[T.0.2]                   -1.2526   0.7448 -1.6818 0.1679  -3.3204   0.8152
+C(ecr_anxious)[T.0.204]                 -0.5552   0.7016 -0.7913 0.4730  -2.5032   1.3928
+C(ecr_anxious)[T.0.315]                 -0.2503   0.5364 -0.4666 0.6651  -1.7396   1.2390
+C(ecr_anxious)[T.0.426]                 -0.3409   0.5503 -0.6194 0.5692  -1.8688   1.1870
+C(ecr_anxious)[T.0.5]                   -1.9398   0.8639 -2.2455 0.0881  -4.3383   0.4586
+C(ecr_anxious)[T.0.556]                  0.1477   0.4923  0.3000 0.7791  -1.2191   1.5144
+C(ecr_anxious)[T.0.588]                 -1.0886   0.7044 -1.5455 0.1971  -3.0444   0.8671
+C(ecr_anxious)[T.0.611]                 -1.0437   0.6936 -1.5047 0.2068  -2.9696   0.8821
+C(ecr_anxious)[T.0.63]                  -0.3409   0.5503 -0.6194 0.5692  -1.8688   1.1870
+C(ecr_anxious)[T.0.667]                 -6.5552   1.9225 -3.4097 0.0270 -11.8930  -1.2174
+C(ecr_anxious)[T.0.685]                  0.3144   0.4827  0.6514 0.5503  -1.0257   1.6546
+C(ecr_anxious)[T.0.722]                 -1.0437   0.6936 -1.5047 0.2068  -2.9696   0.8821
+C(ecr_anxious)[T.0.741]                 -1.5552   0.7724 -2.0136 0.1143  -3.6996   0.5892
+C(ecr_anxious)[T.0.759]                  0.5855   0.4778  1.2255 0.2876  -0.7410   1.9120
+C(ecr_anxious)[T.0.778]                  0.1477   0.4923  0.3000 0.7791  -1.2191   1.5144
+C(ecr_anxious)[T.0.815]                  0.5432   0.4778  1.1370 0.3190  -0.7834   1.8698
+C(ecr_anxious)[T.0.926]                  0.5970   0.4778  1.2494 0.2796  -0.7296   1.9236
+mat_antipathy                           -3.1104   1.2695 -2.4502 0.0704  -6.6351   0.4142
+mat_antipathy:C(ecr_anxious)[T.-0.759]   0.0523   0.1559  0.3357 0.7539  -0.3804   0.4851
+mat_antipathy:C(ecr_anxious)[T.-0.667]   1.6728   0.3299  5.0699 0.0071   0.7567   2.5889
+mat_antipathy:C(ecr_anxious)[T.-0.593]   3.1104   9.5662  0.3251 0.7614 -23.4497  29.6706
+mat_antipathy:C(ecr_anxious)[T.-0.574]   0.6242   0.3027  2.0624 0.1082  -0.2161   1.4645
+mat_antipathy:C(ecr_anxious)[T.-0.533]   0.0831   0.2769  0.3000 0.7791  -0.6857   0.8519
+mat_antipathy:C(ecr_anxious)[T.-0.481]  -0.1730   0.1207 -1.4332 0.2251  -0.5082   0.1622
+mat_antipathy:C(ecr_anxious)[T.-0.444]  -0.1826   0.1412 -1.2930 0.2656  -0.5748   0.2095
+mat_antipathy:C(ecr_anxious)[T.-0.407]   3.1104   1.8888  1.6467 0.1750  -2.1338   8.3547
+mat_antipathy:C(ecr_anxious)[T.-0.389]   0.2470   0.2179  1.1335 0.3203  -0.3580   0.8521
+mat_antipathy:C(ecr_anxious)[T.-0.278]   0.0523   0.1559  0.3357 0.7539  -0.3804   0.4851
+mat_antipathy:C(ecr_anxious)[T.-0.259]   0.6816   0.3161  2.1563 0.0973  -0.1960   1.5593
+mat_antipathy:C(ecr_anxious)[T.-0.185]  -0.1631   0.1084 -1.5047 0.2068  -0.4640   0.1378
+mat_antipathy:C(ecr_anxious)[T.-0.167]  -0.0847   0.0482 -1.7584 0.1535  -0.2185   0.0491
+mat_antipathy:C(ecr_anxious)[T.-0.148]  -0.1761   0.1255 -1.4033 0.2332  -0.5244   0.1723
+mat_antipathy:C(ecr_anxious)[T.-0.111]  -2.2229   3.3235 -0.6688 0.5402 -11.4506   7.0047
+mat_antipathy:C(ecr_anxious)[T.-0.093]  -0.1660   0.1823 -0.9106 0.4140  -0.6723   0.3402
+mat_antipathy:C(ecr_anxious)[T.-0.056] -28.8896   6.4122 -4.5054 0.0108 -46.6926 -11.0866
+mat_antipathy:C(ecr_anxious)[T.-0.019]   1.2521   0.1391  9.0038 0.0008   0.8660   1.6382
+mat_antipathy:C(ecr_anxious)[T.0.019]    0.2266   0.0482  4.7024 0.0093   0.0928   0.3603
+mat_antipathy:C(ecr_anxious)[T.0.037]    0.3439   0.1695  2.0291 0.1123  -0.1267   0.8145
+mat_antipathy:C(ecr_anxious)[T.0.039]    0.7227   0.3260  2.2172 0.0909  -0.1823   1.6277
+mat_antipathy:C(ecr_anxious)[T.0.056]    0.2013   2.1273  0.0946 0.9292  -5.7050   6.1077
+mat_antipathy:C(ecr_anxious)[T.0.093]    2.6748   0.4488  5.9604 0.0040   1.4289   3.9208
+mat_antipathy:C(ecr_anxious)[T.0.13]     3.1104   9.4984  0.3275 0.7597 -23.2613  29.4821
+mat_antipathy:C(ecr_anxious)[T.0.148]   -0.1174   0.0698 -1.6818 0.1679  -0.3113   0.0764
+mat_antipathy:C(ecr_anxious)[T.0.157]    0.1245   0.1006  1.2370 0.2837  -0.1549   0.4039
+mat_antipathy:C(ecr_anxious)[T.0.167]    3.0179   1.5007  2.0110 0.1147  -1.1486   7.1845
+mat_antipathy:C(ecr_anxious)[T.0.2]     -0.1174   0.0698 -1.6818 0.1679  -0.3113   0.0764
+mat_antipathy:C(ecr_anxious)[T.0.204]  -12.8896   9.5759 -1.3460 0.2495 -39.4766  13.6974
+mat_antipathy:C(ecr_anxious)[T.0.315]   -0.1017   0.2179 -0.4666 0.6651  -0.7067   0.5034
+mat_antipathy:C(ecr_anxious)[T.0.426]   -0.1278   0.2064 -0.6194 0.5692  -0.7008   0.4451
+mat_antipathy:C(ecr_anxious)[T.0.5]      5.5720   1.4581  3.8214 0.0188   1.5237   9.6203
+mat_antipathy:C(ecr_anxious)[T.0.556]    0.0831   0.2769  0.3000 0.7791  -0.6857   0.8519
+mat_antipathy:C(ecr_anxious)[T.0.588]   -0.1555   0.1006 -1.5455 0.1971  -0.4349   0.1239
+mat_antipathy:C(ecr_anxious)[T.0.611]   -0.1631   0.1084 -1.5047 0.2068  -0.4640   0.1378
+mat_antipathy:C(ecr_anxious)[T.0.63]    -0.1278   0.2064 -0.6194 0.5692  -0.7008   0.4451
+mat_antipathy:C(ecr_anxious)[T.0.667]   13.7771   3.3574  4.1035 0.0148   4.4555  23.0986
+mat_antipathy:C(ecr_anxious)[T.0.685]    0.2021   0.3103  0.6514 0.5503  -0.6594   1.0636
+mat_antipathy:C(ecr_anxious)[T.0.722]   -0.1631   0.1084 -1.5047 0.2068  -0.4640   0.1378
+mat_antipathy:C(ecr_anxious)[T.0.741]    3.1104   1.8524  1.6792 0.1684  -2.0325   8.2534
+mat_antipathy:C(ecr_anxious)[T.0.759]    0.4757   0.3882  1.2255 0.2876  -0.6021   1.5535
+mat_antipathy:C(ecr_anxious)[T.0.778]    0.0831   0.2769  0.3000 0.7791  -0.6857   0.8519
+mat_antipathy:C(ecr_anxious)[T.0.815]    0.4244   0.3733  1.1370 0.3190  -0.6120   1.4608
+mat_antipathy:C(ecr_anxious)[T.0.926]    0.4904   0.3925  1.2494 0.2796  -0.5993   1.5801
+-----------------------------------------------------------------------------------------
+Omnibus:                  104.862           Durbin-Watson:              1.142            
+Prob(Omnibus):            0.000             Jarque-Bera (JB):           3474.923         
+Skew:                     5.159             Prob(JB):                   0.000            
+Kurtosis:                 38.826            Condition No.:              44580532449407728
+=========================================================================================
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly
+specified.
+[2] The input rank is higher than the number of observations.
+[3] The smallest eigenvalue is 3.56e-32. This might indicate that                there
+are strong multicollinearity problems or that the design                matrix is
+singular.",<statsmodels.regression.linear_model.RegressionResultsWrapper object at 0x000002E7ABE8A310>,0.13430648275932353
+mat_psychab,n_attempts,ecr_anxious,57,,0.019586362069068015,6.858360517731244,"Intercept                              -2.789315e+00
+C(ecr_anxious)[T.-0.759]                2.734004e+00
+C(ecr_anxious)[T.-0.667]                3.494642e+00
+C(ecr_anxious)[T.-0.593]                2.789315e+00
+C(ecr_anxious)[T.-0.574]                4.924678e-01
+C(ecr_anxious)[T.-0.533]                1.132710e+00
+C(ecr_anxious)[T.-0.481]                2.789315e+00
+C(ecr_anxious)[T.-0.444]                2.587839e+00
+C(ecr_anxious)[T.-0.407]                3.789315e+00
+C(ecr_anxious)[T.-0.389]                3.789315e+00
+C(ecr_anxious)[T.-0.278]                2.951516e+00
+C(ecr_anxious)[T.-0.259]                3.379149e+00
+C(ecr_anxious)[T.-0.185]                2.789315e+00
+C(ecr_anxious)[T.-0.167]                2.789315e+00
+C(ecr_anxious)[T.-0.148]                2.382597e+00
+C(ecr_anxious)[T.-0.111]                6.503600e+00
+C(ecr_anxious)[T.-0.093]                2.789315e+00
+C(ecr_anxious)[T.-0.056]               -1.821069e+01
+C(ecr_anxious)[T.-0.019]                5.404649e+00
+C(ecr_anxious)[T.0.037]                 2.799991e+00
+C(ecr_anxious)[T.0.039]                 1.746002e+00
+C(ecr_anxious)[T.0.056]                 4.455981e+00
+C(ecr_anxious)[T.0.093]                 2.721832e+00
+C(ecr_anxious)[T.0.13]                  2.789315e+00
+C(ecr_anxious)[T.0.148]                 2.789315e+00
+C(ecr_anxious)[T.0.157]                 4.789315e+00
+C(ecr_anxious)[T.0.167]                 3.063438e+00
+C(ecr_anxious)[T.0.204]                 3.289315e+00
+C(ecr_anxious)[T.0.315]                 9.309527e-01
+C(ecr_anxious)[T.0.426]                -1.195421e+00
+C(ecr_anxious)[T.0.5]                   2.554021e+00
+C(ecr_anxious)[T.0.556]                 1.965168e+00
+C(ecr_anxious)[T.0.611]                 2.382597e+00
+C(ecr_anxious)[T.0.63]                  2.382597e+00
+C(ecr_anxious)[T.0.667]                -2.067828e+00
+C(ecr_anxious)[T.0.685]                 1.433595e+00
+C(ecr_anxious)[T.0.722]                 1.132710e+00
+C(ecr_anxious)[T.0.741]                 2.789315e+00
+C(ecr_anxious)[T.0.759]                -6.224803e-01
+C(ecr_anxious)[T.0.778]                -3.053994e-01
+C(ecr_anxious)[T.0.815]                 1.738247e-01
+C(ecr_anxious)[T.0.926]                -3.262290e-01
+mat_psychab                             6.774050e+00
+mat_psychab:C(ecr_anxious)[T.-0.759]    4.020595e-01
+mat_psychab:C(ecr_anxious)[T.-0.667]    1.027836e+00
+mat_psychab:C(ecr_anxious)[T.-0.593]   -6.774050e+00
+mat_psychab:C(ecr_anxious)[T.-0.574]    2.317496e-01
+mat_psychab:C(ecr_anxious)[T.-0.533]    2.665200e-01
+mat_psychab:C(ecr_anxious)[T.-0.481]    1.320657e-16
+mat_psychab:C(ecr_anxious)[T.-0.444]    7.611292e-02
+mat_psychab:C(ecr_anxious)[T.-0.407]   -6.774050e+00
+mat_psychab:C(ecr_anxious)[T.-0.389]   -1.496383e-16
+mat_psychab:C(ecr_anxious)[T.-0.278]    3.472372e-01
+mat_psychab:C(ecr_anxious)[T.-0.259]    1.987734e-01
+mat_psychab:C(ecr_anxious)[T.-0.185]    1.257315e-16
+mat_psychab:C(ecr_anxious)[T.-0.167]    0.000000e+00
+mat_psychab:C(ecr_anxious)[T.-0.148]    1.401528e-01
+mat_psychab:C(ecr_anxious)[T.-0.111]   -1.163119e+01
+mat_psychab:C(ecr_anxious)[T.-0.093]    0.000000e+00
+mat_psychab:C(ecr_anxious)[T.-0.056]    8.922595e+01
+mat_psychab:C(ecr_anxious)[T.-0.019]    2.543364e+00
+mat_psychab:C(ecr_anxious)[T.0.037]     7.411740e-01
+mat_psychab:C(ecr_anxious)[T.0.039]     4.910630e-01
+mat_psychab:C(ecr_anxious)[T.0.056]    -1.810738e+01
+mat_psychab:C(ecr_anxious)[T.0.093]     1.360916e+00
+mat_psychab:C(ecr_anxious)[T.0.13]     -6.774050e+00
+mat_psychab:C(ecr_anxious)[T.0.148]     0.000000e+00
+mat_psychab:C(ecr_anxious)[T.0.157]     0.000000e+00
+mat_psychab:C(ecr_anxious)[T.0.167]    -7.743348e+00
+mat_psychab:C(ecr_anxious)[T.0.204]     0.000000e+00
+mat_psychab:C(ecr_anxious)[T.0.315]     2.464287e-01
+mat_psychab:C(ecr_anxious)[T.0.426]    -7.969471e-01
+mat_psychab:C(ecr_anxious)[T.0.5]      -2.774050e+00
+mat_psychab:C(ecr_anxious)[T.0.556]     2.311962e-01
+mat_psychab:C(ecr_anxious)[T.0.611]     1.401528e-01
+mat_psychab:C(ecr_anxious)[T.0.63]      1.401528e-01
+mat_psychab:C(ecr_anxious)[T.0.667]     8.768807e+00
+mat_psychab:C(ecr_anxious)[T.0.685]     2.756914e-01
+mat_psychab:C(ecr_anxious)[T.0.722]     2.665200e-01
+mat_psychab:C(ecr_anxious)[T.0.741]    -6.774050e+00
+mat_psychab:C(ecr_anxious)[T.0.759]    -3.295484e-01
+mat_psychab:C(ecr_anxious)[T.0.778]    -1.425197e-01
+mat_psychab:C(ecr_anxious)[T.0.815]     6.646238e-02
+mat_psychab:C(ecr_anxious)[T.0.926]    -1.535195e-01
+dtype: float64","Intercept                               0.030956
+C(ecr_anxious)[T.-0.759]                0.021495
+C(ecr_anxious)[T.-0.667]                0.003177
+C(ecr_anxious)[T.-0.593]                0.031937
+C(ecr_anxious)[T.-0.574]                0.444987
+C(ecr_anxious)[T.-0.533]                0.174293
+C(ecr_anxious)[T.-0.481]                0.046117
+C(ecr_anxious)[T.-0.444]                0.050548
+C(ecr_anxious)[T.-0.407]                0.015125
+C(ecr_anxious)[T.-0.389]                0.015824
+C(ecr_anxious)[T.-0.278]                0.019561
+C(ecr_anxious)[T.-0.259]                0.017130
+C(ecr_anxious)[T.-0.185]                0.046117
+C(ecr_anxious)[T.-0.167]                0.046117
+C(ecr_anxious)[T.-0.148]                0.056274
+C(ecr_anxious)[T.-0.111]                0.039713
+C(ecr_anxious)[T.-0.093]                0.046117
+C(ecr_anxious)[T.-0.056]                0.011261
+C(ecr_anxious)[T.-0.019]                0.000269
+C(ecr_anxious)[T.0.037]                 0.009470
+C(ecr_anxious)[T.0.039]                 0.047823
+C(ecr_anxious)[T.0.056]                 0.011375
+C(ecr_anxious)[T.0.093]                 0.006061
+C(ecr_anxious)[T.0.13]                  0.107090
+C(ecr_anxious)[T.0.148]                 0.046117
+C(ecr_anxious)[T.0.157]                 0.006234
+C(ecr_anxious)[T.0.167]                 0.024710
+C(ecr_anxious)[T.0.204]                 0.021674
+C(ecr_anxious)[T.0.315]                 0.232222
+C(ecr_anxious)[T.0.426]                 0.124480
+C(ecr_anxious)[T.0.5]                   0.062958
+C(ecr_anxious)[T.0.556]                 0.073906
+C(ecr_anxious)[T.0.611]                 0.056274
+C(ecr_anxious)[T.0.63]                  0.056274
+C(ecr_anxious)[T.0.667]                 0.375047
+C(ecr_anxious)[T.0.685]                 0.120602
+C(ecr_anxious)[T.0.722]                 0.174293
+C(ecr_anxious)[T.0.741]                 0.037844
+C(ecr_anxious)[T.0.759]                 0.348835
+C(ecr_anxious)[T.0.778]                 0.629109
+C(ecr_anxious)[T.0.815]                 0.786064
+C(ecr_anxious)[T.0.926]                 0.606621
+mat_psychab                             0.025041
+mat_psychab:C(ecr_anxious)[T.-0.759]    0.021495
+mat_psychab:C(ecr_anxious)[T.-0.667]    0.003177
+mat_psychab:C(ecr_anxious)[T.-0.593]    0.574877
+mat_psychab:C(ecr_anxious)[T.-0.574]    0.444987
+mat_psychab:C(ecr_anxious)[T.-0.533]    0.174293
+mat_psychab:C(ecr_anxious)[T.-0.481]    0.136868
+mat_psychab:C(ecr_anxious)[T.-0.444]    0.050548
+mat_psychab:C(ecr_anxious)[T.-0.407]    0.042507
+mat_psychab:C(ecr_anxious)[T.-0.389]    0.099812
+mat_psychab:C(ecr_anxious)[T.-0.278]    0.019561
+mat_psychab:C(ecr_anxious)[T.-0.259]    0.017130
+mat_psychab:C(ecr_anxious)[T.-0.185]    0.304579
+mat_psychab:C(ecr_anxious)[T.-0.167]         NaN
+mat_psychab:C(ecr_anxious)[T.-0.148]    0.056274
+mat_psychab:C(ecr_anxious)[T.-0.111]    0.027400
+mat_psychab:C(ecr_anxious)[T.-0.093]         NaN
+mat_psychab:C(ecr_anxious)[T.-0.056]    0.007877
+mat_psychab:C(ecr_anxious)[T.-0.019]    0.000269
+mat_psychab:C(ecr_anxious)[T.0.037]     0.009470
+mat_psychab:C(ecr_anxious)[T.0.039]     0.047823
+mat_psychab:C(ecr_anxious)[T.0.056]     0.064993
+mat_psychab:C(ecr_anxious)[T.0.093]     0.006061
+mat_psychab:C(ecr_anxious)[T.0.13]      0.573902
+mat_psychab:C(ecr_anxious)[T.0.148]          NaN
+mat_psychab:C(ecr_anxious)[T.0.157]          NaN
+mat_psychab:C(ecr_anxious)[T.0.167]     0.034998
+mat_psychab:C(ecr_anxious)[T.0.204]          NaN
+mat_psychab:C(ecr_anxious)[T.0.315]     0.232222
+mat_psychab:C(ecr_anxious)[T.0.426]     0.124480
+mat_psychab:C(ecr_anxious)[T.0.5]       0.318115
+mat_psychab:C(ecr_anxious)[T.0.556]     0.073906
+mat_psychab:C(ecr_anxious)[T.0.611]     0.056274
+mat_psychab:C(ecr_anxious)[T.0.63]      0.056274
+mat_psychab:C(ecr_anxious)[T.0.667]     0.168805
+mat_psychab:C(ecr_anxious)[T.0.685]     0.120602
+mat_psychab:C(ecr_anxious)[T.0.722]     0.174293
+mat_psychab:C(ecr_anxious)[T.0.741]     0.130203
+mat_psychab:C(ecr_anxious)[T.0.759]     0.348835
+mat_psychab:C(ecr_anxious)[T.0.778]     0.629109
+mat_psychab:C(ecr_anxious)[T.0.815]     0.786064
+mat_psychab:C(ecr_anxious)[T.0.926]     0.606621
+dtype: float64",46.91350034628397,153.1521662736806,nonrobust,"                            Results: Ordinary least squares
+=======================================================================================
+Model:                      OLS                     Adj. R-squared:            0.842   
+Dependent Variable:         n_attempts              AIC:                       46.9135 
+Date:                       2025-08-27 12:44        BIC:                       153.1522
+No. Observations:           57                      Log-Likelihood:            28.543  
+Df Model:                   51                      F-statistic:               6.858   
+Df Residuals:               5                       Prob (F-statistic):        0.0196  
+R-squared:                  0.986                   Scale:                     0.24518 
+---------------------------------------------------------------------------------------
+                                      Coef.   Std.Err.    t    P>|t|   [0.025   0.975] 
+---------------------------------------------------------------------------------------
+Intercept                             -2.7893   0.9374 -2.9756 0.0310  -5.1990  -0.3797
+C(ecr_anxious)[T.-0.759]               2.7340   0.8287  3.2992 0.0215   0.6038   4.8642
+C(ecr_anxious)[T.-0.667]               3.4946   0.6587  5.3057 0.0032   1.8015   5.1878
+C(ecr_anxious)[T.-0.593]               2.7893   0.9460  2.9486 0.0319   0.3576   5.2210
+C(ecr_anxious)[T.-0.574]               0.4925   0.5942  0.8288 0.4450  -1.0350   2.0200
+C(ecr_anxious)[T.-0.533]               1.1327   0.7156  1.5829 0.1743  -0.7068   2.9722
+C(ecr_anxious)[T.-0.481]               2.7893   1.0576  2.6375 0.0461   0.0707   5.5079
+C(ecr_anxious)[T.-0.444]               2.5878   1.0102  2.5616 0.0505  -0.0091   5.1847
+C(ecr_anxious)[T.-0.407]               3.7893   1.0451  3.6259 0.0151   1.1029   6.4757
+C(ecr_anxious)[T.-0.389]               3.7893   1.0576  3.5830 0.0158   1.0707   6.5079
+C(ecr_anxious)[T.-0.278]               2.9515   0.8719  3.3853 0.0196   0.7103   5.1927
+C(ecr_anxious)[T.-0.259]               3.3791   0.9632  3.5084 0.0171   0.9032   5.8551
+C(ecr_anxious)[T.-0.185]               2.7893   1.0576  2.6375 0.0461   0.0707   5.5079
+C(ecr_anxious)[T.-0.167]               2.7893   1.0576  2.6375 0.0461   0.0707   5.5079
+C(ecr_anxious)[T.-0.148]               2.3826   0.9632  2.4737 0.0563  -0.0933   4.8585
+C(ecr_anxious)[T.-0.111]               6.5036   2.3542  2.7626 0.0397   0.4520  12.5552
+C(ecr_anxious)[T.-0.093]               2.7893   1.0576  2.6375 0.0461   0.0707   5.5079
+C(ecr_anxious)[T.-0.056]             -18.2107   4.6539 -3.9130 0.0113 -30.1738  -6.2476
+C(ecr_anxious)[T.-0.019]               5.4046   0.5942  9.0953 0.0003   3.8772   6.9321
+C(ecr_anxious)[T.0.037]                2.8000   0.6850  4.0875 0.0095   1.0391   4.5609
+C(ecr_anxious)[T.0.039]                1.7460   0.6696  2.6073 0.0478   0.0246   3.4674
+C(ecr_anxious)[T.0.056]                4.4560   1.1417  3.9030 0.0114   1.5212   7.3908
+C(ecr_anxious)[T.0.093]                2.7218   0.5970  4.5592 0.0061   1.1872   4.2565
+C(ecr_anxious)[T.0.13]                 2.7893   1.4221  1.9614 0.1071  -0.8662   6.4449
+C(ecr_anxious)[T.0.148]                2.7893   1.0576  2.6375 0.0461   0.0707   5.5079
+C(ecr_anxious)[T.0.157]                4.7893   1.0576  4.5286 0.0062   2.0707   7.5079
+C(ecr_anxious)[T.0.167]                3.0634   0.9652  3.1738 0.0247   0.5822   5.5447
+C(ecr_anxious)[T.0.204]                3.2893   0.9993  3.2916 0.0217   0.7206   5.8581
+C(ecr_anxious)[T.0.315]                0.9310   0.6850  1.3590 0.2322  -0.8299   2.6918
+C(ecr_anxious)[T.0.426]               -1.1954   0.6482 -1.8442 0.1245  -2.8617   0.4709
+C(ecr_anxious)[T.0.5]                  2.5540   1.0719  2.3826 0.0630  -0.2015   5.3095
+C(ecr_anxious)[T.0.556]                1.9652   0.8719  2.2540 0.0739  -0.2760   4.2064
+C(ecr_anxious)[T.0.611]                2.3826   0.9632  2.4737 0.0563  -0.0933   4.8585
+C(ecr_anxious)[T.0.63]                 2.3826   0.9632  2.4737 0.0563  -0.0933   4.8585
+C(ecr_anxious)[T.0.667]               -2.0678   2.1243 -0.9734 0.3750  -7.5284   3.3928
+C(ecr_anxious)[T.0.685]                1.4336   0.7671  1.8688 0.1206  -0.5384   3.4056
+C(ecr_anxious)[T.0.722]                1.1327   0.7156  1.5829 0.1743  -0.7068   2.9722
+C(ecr_anxious)[T.0.741]                2.7893   0.9950  2.8033 0.0378   0.2316   5.3470
+C(ecr_anxious)[T.0.759]               -0.6225   0.6024 -1.0333 0.3488  -2.1711   0.9261
+C(ecr_anxious)[T.0.778]               -0.3054   0.5941 -0.5141 0.6291  -1.8325   1.2217
+C(ecr_anxious)[T.0.815]                0.1738   0.6069  0.2864 0.7861  -1.3864   1.7340
+C(ecr_anxious)[T.0.926]               -0.3262   0.5942 -0.5490 0.6066  -1.8537   1.2013
+mat_psychab                            6.7741   2.1424  3.1619 0.0250   1.2669  12.2812
+mat_psychab:C(ecr_anxious)[T.-0.759]   0.4021   0.1219  3.2992 0.0215   0.0888   0.7153
+mat_psychab:C(ecr_anxious)[T.-0.667]   1.0278   0.1937  5.3057 0.0032   0.5299   1.5258
+mat_psychab:C(ecr_anxious)[T.-0.593]  -6.7741  11.2967 -0.5996 0.5749 -35.8131  22.2650
+mat_psychab:C(ecr_anxious)[T.-0.574]   0.2317   0.2796  0.8288 0.4450  -0.4871   0.9506
+mat_psychab:C(ecr_anxious)[T.-0.533]   0.2665   0.1684  1.5829 0.1743  -0.1663   0.6993
+mat_psychab:C(ecr_anxious)[T.-0.481]   0.0000   0.0000  1.7705 0.1369  -0.0000   0.0000
+mat_psychab:C(ecr_anxious)[T.-0.444]   0.0761   0.0297  2.5616 0.0505  -0.0003   0.1525
+mat_psychab:C(ecr_anxious)[T.-0.407]  -6.7741   2.5039 -2.7054 0.0425 -13.2104  -0.3377
+mat_psychab:C(ecr_anxious)[T.-0.389]  -0.0000   0.0000 -2.0165 0.0998  -0.0000   0.0000
+mat_psychab:C(ecr_anxious)[T.-0.278]   0.3472   0.1026  3.3853 0.0196   0.0836   0.6109
+mat_psychab:C(ecr_anxious)[T.-0.259]   0.1988   0.0567  3.5084 0.0171   0.0531   0.3444
+mat_psychab:C(ecr_anxious)[T.-0.185]   0.0000   0.0000  1.1436 0.3046  -0.0000   0.0000
+mat_psychab:C(ecr_anxious)[T.-0.167]   0.0000   0.0000     nan    nan   0.0000   0.0000
+mat_psychab:C(ecr_anxious)[T.-0.148]   0.1402   0.0567  2.4737 0.0563  -0.0055   0.2858
+mat_psychab:C(ecr_anxious)[T.-0.111] -11.6312   3.7736 -3.0822 0.0274 -21.3316  -1.9308
+mat_psychab:C(ecr_anxious)[T.-0.093]   0.0000   0.0000     nan    nan   0.0000   0.0000
+mat_psychab:C(ecr_anxious)[T.-0.056]  89.2259  20.8562  4.2782 0.0079  35.6135 142.8384
+mat_psychab:C(ecr_anxious)[T.-0.019]   2.5434   0.2796  9.0953 0.0003   1.8245   3.2622
+mat_psychab:C(ecr_anxious)[T.0.037]    0.7412   0.1813  4.0875 0.0095   0.2751   1.2073
+mat_psychab:C(ecr_anxious)[T.0.039]    0.4911   0.1883  2.6073 0.0478   0.0069   0.9752
+mat_psychab:C(ecr_anxious)[T.0.056]  -18.1074   7.6824 -2.3570 0.0650 -37.8556   1.6409
+mat_psychab:C(ecr_anxious)[T.0.093]    1.3609   0.2985  4.5592 0.0061   0.5936   2.1282
+mat_psychab:C(ecr_anxious)[T.0.13]    -6.7741  11.2670 -0.6012 0.5739 -35.7367  22.1886
+mat_psychab:C(ecr_anxious)[T.0.148]    0.0000   0.0000     nan    nan   0.0000   0.0000
+mat_psychab:C(ecr_anxious)[T.0.157]    0.0000   0.0000     nan    nan   0.0000   0.0000
+mat_psychab:C(ecr_anxious)[T.0.167]   -7.7433   2.6981 -2.8699 0.0350 -14.6791  -0.8076
+mat_psychab:C(ecr_anxious)[T.0.204]    0.0000   0.0000     nan    nan   0.0000   0.0000
+mat_psychab:C(ecr_anxious)[T.0.315]    0.2464   0.1813  1.3590 0.2322  -0.2197   0.7125
+mat_psychab:C(ecr_anxious)[T.0.426]   -0.7969   0.4321 -1.8442 0.1245  -1.9078   0.3139
+mat_psychab:C(ecr_anxious)[T.0.5]     -2.7741   2.5026 -1.1085 0.3181  -9.2073   3.6592
+mat_psychab:C(ecr_anxious)[T.0.556]    0.2312   0.1026  2.2540 0.0739  -0.0325   0.4949
+mat_psychab:C(ecr_anxious)[T.0.611]    0.1402   0.0567  2.4737 0.0563  -0.0055   0.2858
+mat_psychab:C(ecr_anxious)[T.0.63]     0.1402   0.0567  2.4737 0.0563  -0.0055   0.2858
+mat_psychab:C(ecr_anxious)[T.0.667]    8.7688   5.4541  1.6077 0.1688  -5.2515  22.7891
+mat_psychab:C(ecr_anxious)[T.0.685]    0.2757   0.1475  1.8688 0.1206  -0.1035   0.6549
+mat_psychab:C(ecr_anxious)[T.0.722]    0.2665   0.1684  1.5829 0.1743  -0.1663   0.6993
+mat_psychab:C(ecr_anxious)[T.0.741]   -6.7741   3.7442 -1.8092 0.1302 -16.3988   2.8507
+mat_psychab:C(ecr_anxious)[T.0.759]   -0.3295   0.3189 -1.0333 0.3488  -1.1494   0.4903
+mat_psychab:C(ecr_anxious)[T.0.778]   -0.1425   0.2772 -0.5141 0.6291  -0.8552   0.5701
+mat_psychab:C(ecr_anxious)[T.0.815]    0.0665   0.2321  0.2864 0.7861  -0.5301   0.6630
+mat_psychab:C(ecr_anxious)[T.0.926]   -0.1535   0.2796 -0.5490 0.6066  -0.8723   0.5653
+---------------------------------------------------------------------------------------
+Omnibus:                 47.241           Durbin-Watson:              1.509            
+Prob(Omnibus):           0.000            Jarque-Bera (JB):           420.374          
+Skew:                    1.842            Prob(JB):                   0.000            
+Kurtosis:                15.784           Condition No.:              96081532973730160
+=======================================================================================
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly
+specified.
+[2] The input rank is higher than the number of observations.
+[3] The smallest eigenvalue is 6.64e-33. This might indicate that                there
+are strong multicollinearity problems or that the design                matrix is
+singular.",<statsmodels.regression.linear_model.RegressionResultsWrapper object at 0x000002E7A701B8D0>,0.13430648275932353
+physab,comorbid_dx,ecr_anxious,60,,0.03831254577791085,3.0489056603773586,"Intercept                          5.000000e-01
+C(ecr_anxious)[T.-0.759]           2.500000e+00
+C(ecr_anxious)[T.-0.667]           1.899437e+00
+C(ecr_anxious)[T.-0.593]          -5.000000e-01
+C(ecr_anxious)[T.-0.574]           1.620539e-01
+C(ecr_anxious)[T.-0.533]           5.000000e-01
+C(ecr_anxious)[T.-0.481]           3.500000e+00
+C(ecr_anxious)[T.-0.444]           3.723823e+00
+C(ecr_anxious)[T.-0.407]           1.500000e+00
+C(ecr_anxious)[T.-0.389]           2.500000e+00
+C(ecr_anxious)[T.-0.278]           1.038766e+00
+C(ecr_anxious)[T.-0.259]           1.500000e+00
+C(ecr_anxious)[T.-0.185]           1.500000e+00
+C(ecr_anxious)[T.-0.167]          -5.000000e-01
+C(ecr_anxious)[T.-0.148]           2.500000e+00
+C(ecr_anxious)[T.-0.111]           2.500000e+00
+C(ecr_anxious)[T.-0.093]           1.500000e+00
+C(ecr_anxious)[T.-0.056]           5.000000e-01
+C(ecr_anxious)[T.-0.019]           3.500000e+00
+C(ecr_anxious)[T.0.019]            1.930499e+00
+C(ecr_anxious)[T.0.037]            3.500000e+00
+C(ecr_anxious)[T.0.039]           -5.000000e-01
+C(ecr_anxious)[T.0.056]            2.000000e+00
+C(ecr_anxious)[T.0.093]            1.915479e+00
+C(ecr_anxious)[T.0.13]             1.032442e-14
+C(ecr_anxious)[T.0.148]            4.500000e+00
+C(ecr_anxious)[T.0.157]           -5.000000e-01
+C(ecr_anxious)[T.0.167]            1.750000e+00
+C(ecr_anxious)[T.0.2]              6.500000e+00
+C(ecr_anxious)[T.0.204]           -5.000000e-01
+C(ecr_anxious)[T.0.315]           -5.000000e-01
+C(ecr_anxious)[T.0.426]            1.500000e+00
+C(ecr_anxious)[T.0.5]              6.500000e+00
+C(ecr_anxious)[T.0.556]            1.500000e+00
+C(ecr_anxious)[T.0.588]            2.500000e+00
+C(ecr_anxious)[T.0.611]            1.930499e+00
+C(ecr_anxious)[T.0.63]             4.500000e+00
+C(ecr_anxious)[T.0.667]           -5.000000e-01
+C(ecr_anxious)[T.0.685]            4.612347e-01
+C(ecr_anxious)[T.0.722]            3.500000e+00
+C(ecr_anxious)[T.0.741]            5.000000e-01
+C(ecr_anxious)[T.0.759]            6.500000e+00
+C(ecr_anxious)[T.0.778]            1.500000e+00
+C(ecr_anxious)[T.0.815]            7.500000e+00
+C(ecr_anxious)[T.0.926]            1.836599e+00
+physab                            -1.826247e+00
+physab:C(ecr_anxious)[T.-0.759]    6.774002e-16
+physab:C(ecr_anxious)[T.-0.667]    1.187148e+00
+physab:C(ecr_anxious)[T.-0.593]   -7.741463e-16
+physab:C(ecr_anxious)[T.-0.574]    6.077022e-02
+physab:C(ecr_anxious)[T.-0.533]   -9.657176e-16
+physab:C(ecr_anxious)[T.-0.481]   -8.592573e-16
+physab:C(ecr_anxious)[T.-0.444]    9.309557e-01
+physab:C(ecr_anxious)[T.-0.407]   -3.462051e-16
+physab:C(ecr_anxious)[T.-0.389]   -3.502352e-16
+physab:C(ecr_anxious)[T.-0.278]    3.895373e-01
+physab:C(ecr_anxious)[T.-0.259]   -2.444115e-16
+physab:C(ecr_anxious)[T.-0.185]    1.306299e-16
+physab:C(ecr_anxious)[T.-0.167]    2.513358e-16
+physab:C(ecr_anxious)[T.-0.148]    0.000000e+00
+physab:C(ecr_anxious)[T.-0.111]    1.826247e+00
+physab:C(ecr_anxious)[T.-0.093]    0.000000e+00
+physab:C(ecr_anxious)[T.-0.056]   -2.173753e+00
+physab:C(ecr_anxious)[T.-0.019]    0.000000e+00
+physab:C(ecr_anxious)[T.0.019]     9.652495e-01
+physab:C(ecr_anxious)[T.0.037]     0.000000e+00
+physab:C(ecr_anxious)[T.0.039]     0.000000e+00
+physab:C(ecr_anxious)[T.0.056]     0.000000e+00
+physab:C(ecr_anxious)[T.0.093]     7.183045e-01
+physab:C(ecr_anxious)[T.0.13]      2.826247e+00
+physab:C(ecr_anxious)[T.0.148]     0.000000e+00
+physab:C(ecr_anxious)[T.0.157]     0.000000e+00
+physab:C(ecr_anxious)[T.0.167]    -1.617375e+01
+physab:C(ecr_anxious)[T.0.2]       0.000000e+00
+physab:C(ecr_anxious)[T.0.204]     0.000000e+00
+physab:C(ecr_anxious)[T.0.315]     0.000000e+00
+physab:C(ecr_anxious)[T.0.426]     0.000000e+00
+physab:C(ecr_anxious)[T.0.5]      -2.173753e+00
+physab:C(ecr_anxious)[T.0.556]     0.000000e+00
+physab:C(ecr_anxious)[T.0.588]     0.000000e+00
+physab:C(ecr_anxious)[T.0.611]     9.652495e-01
+physab:C(ecr_anxious)[T.0.63]      0.000000e+00
+physab:C(ecr_anxious)[T.0.667]     7.159581e+00
+physab:C(ecr_anxious)[T.0.685]     2.882717e-01
+physab:C(ecr_anxious)[T.0.722]     0.000000e+00
+physab:C(ecr_anxious)[T.0.741]     0.000000e+00
+physab:C(ecr_anxious)[T.0.759]     0.000000e+00
+physab:C(ecr_anxious)[T.0.778]     0.000000e+00
+physab:C(ecr_anxious)[T.0.815]     0.000000e+00
+physab:C(ecr_anxious)[T.0.926]     1.377449e+00
+dtype: float64","Intercept                          0.689921
+C(ecr_anxious)[T.-0.759]           0.179122
+C(ecr_anxious)[T.-0.667]           0.173979
+C(ecr_anxious)[T.-0.593]           0.744234
+C(ecr_anxious)[T.-0.574]           0.915331
+C(ecr_anxious)[T.-0.533]           0.777360
+C(ecr_anxious)[T.-0.481]           0.071800
+C(ecr_anxious)[T.-0.444]           0.042559
+C(ecr_anxious)[T.-0.407]           0.339154
+C(ecr_anxious)[T.-0.389]           0.179122
+C(ecr_anxious)[T.-0.278]           0.501097
+C(ecr_anxious)[T.-0.259]           0.404755
+C(ecr_anxious)[T.-0.185]           0.404755
+C(ecr_anxious)[T.-0.167]           0.777360
+C(ecr_anxious)[T.-0.148]           0.179122
+C(ecr_anxious)[T.-0.111]           0.179122
+C(ecr_anxious)[T.-0.093]           0.404755
+C(ecr_anxious)[T.-0.056]           0.777360
+C(ecr_anxious)[T.-0.019]           0.071800
+C(ecr_anxious)[T.0.019]            0.196162
+C(ecr_anxious)[T.0.037]            0.071800
+C(ecr_anxious)[T.0.039]            0.777360
+C(ecr_anxious)[T.0.056]            0.211270
+C(ecr_anxious)[T.0.093]            0.228408
+C(ecr_anxious)[T.0.13]             1.000000
+C(ecr_anxious)[T.0.148]            0.027698
+C(ecr_anxious)[T.0.157]            0.777360
+C(ecr_anxious)[T.0.167]            0.229202
+C(ecr_anxious)[T.0.2]              0.004296
+C(ecr_anxious)[T.0.204]            0.744234
+C(ecr_anxious)[T.0.315]            0.777360
+C(ecr_anxious)[T.0.426]            0.404755
+C(ecr_anxious)[T.0.5]              0.004296
+C(ecr_anxious)[T.0.556]            0.404755
+C(ecr_anxious)[T.0.588]            0.179122
+C(ecr_anxious)[T.0.611]            0.196162
+C(ecr_anxious)[T.0.63]             0.027698
+C(ecr_anxious)[T.0.667]            0.777360
+C(ecr_anxious)[T.0.685]            0.728248
+C(ecr_anxious)[T.0.722]            0.071800
+C(ecr_anxious)[T.0.741]            0.729411
+C(ecr_anxious)[T.0.759]            0.004296
+C(ecr_anxious)[T.0.778]            0.404755
+C(ecr_anxious)[T.0.815]            0.001795
+C(ecr_anxious)[T.0.926]            0.159472
+physab                             0.297733
+physab:C(ecr_anxious)[T.-0.759]    0.160120
+physab:C(ecr_anxious)[T.-0.667]    0.173979
+physab:C(ecr_anxious)[T.-0.593]    0.015210
+physab:C(ecr_anxious)[T.-0.574]    0.915331
+physab:C(ecr_anxious)[T.-0.533]    0.004573
+physab:C(ecr_anxious)[T.-0.481]    0.004480
+physab:C(ecr_anxious)[T.-0.444]    0.042559
+physab:C(ecr_anxious)[T.-0.407]    0.096306
+physab:C(ecr_anxious)[T.-0.389]    0.144400
+physab:C(ecr_anxious)[T.-0.278]    0.501097
+physab:C(ecr_anxious)[T.-0.259]    0.132489
+physab:C(ecr_anxious)[T.-0.185]    0.119304
+physab:C(ecr_anxious)[T.-0.167]    0.002097
+physab:C(ecr_anxious)[T.-0.148]         NaN
+physab:C(ecr_anxious)[T.-0.111]    0.435254
+physab:C(ecr_anxious)[T.-0.093]         NaN
+physab:C(ecr_anxious)[T.-0.056]    0.736023
+physab:C(ecr_anxious)[T.-0.019]         NaN
+physab:C(ecr_anxious)[T.0.019]     0.196162
+physab:C(ecr_anxious)[T.0.037]          NaN
+physab:C(ecr_anxious)[T.0.039]          NaN
+physab:C(ecr_anxious)[T.0.056]          NaN
+physab:C(ecr_anxious)[T.0.093]     0.228408
+physab:C(ecr_anxious)[T.0.13]      0.432213
+physab:C(ecr_anxious)[T.0.148]          NaN
+physab:C(ecr_anxious)[T.0.157]          NaN
+physab:C(ecr_anxious)[T.0.167]     0.128886
+physab:C(ecr_anxious)[T.0.2]            NaN
+physab:C(ecr_anxious)[T.0.204]          NaN
+physab:C(ecr_anxious)[T.0.315]          NaN
+physab:C(ecr_anxious)[T.0.426]          NaN
+physab:C(ecr_anxious)[T.0.5]       0.425044
+physab:C(ecr_anxious)[T.0.556]          NaN
+physab:C(ecr_anxious)[T.0.588]          NaN
+physab:C(ecr_anxious)[T.0.611]     0.196162
+physab:C(ecr_anxious)[T.0.63]           NaN
+physab:C(ecr_anxious)[T.0.667]     0.022405
+physab:C(ecr_anxious)[T.0.685]     0.728248
+physab:C(ecr_anxious)[T.0.722]          NaN
+physab:C(ecr_anxious)[T.0.741]          NaN
+physab:C(ecr_anxious)[T.0.759]          NaN
+physab:C(ecr_anxious)[T.0.778]          NaN
+physab:C(ecr_anxious)[T.0.815]          NaN
+physab:C(ecr_anxious)[T.0.926]     0.159472
+dtype: float64",181.65180339716855,288.46337607049566,nonrobust,"                         Results: Ordinary least squares
+=================================================================================
+Model:                    OLS                   Adj. R-squared:          0.635   
+Dependent Variable:       comorbid_dx           AIC:                     181.6518
+Date:                     2025-08-27 12:44      BIC:                     288.4634
+No. Observations:         60                    Log-Likelihood:          -39.826 
+Df Model:                 50                    F-statistic:             3.049   
+Df Residuals:             9                     Prob (F-statistic):      0.0383  
+R-squared:                0.944                 Scale:                   1.4722  
+---------------------------------------------------------------------------------
+                                 Coef.   Std.Err.    t    P>|t|   [0.025   0.975]
+---------------------------------------------------------------------------------
+Intercept                         0.5000   1.2134  0.4121 0.6899  -2.2448  3.2448
+C(ecr_anxious)[T.-0.759]          2.5000   1.7159  1.4569 0.1791  -1.3817  6.3817
+C(ecr_anxious)[T.-0.667]          1.8994   1.2866  1.4763 0.1740  -1.0111  4.8100
+C(ecr_anxious)[T.-0.593]         -0.5000   1.4860 -0.3365 0.7442  -3.8617  2.8617
+C(ecr_anxious)[T.-0.574]          0.1621   1.4821  0.1093 0.9153  -3.1907  3.5148
+C(ecr_anxious)[T.-0.533]          0.5000   1.7159  0.2914 0.7774  -3.3817  4.3817
+C(ecr_anxious)[T.-0.481]          3.5000   1.7159  2.0397 0.0718  -0.3817  7.3817
+C(ecr_anxious)[T.-0.444]          3.7238   1.5775  2.3606 0.0426   0.1553  7.2923
+C(ecr_anxious)[T.-0.407]          1.5000   1.4860  1.0094 0.3392  -1.8617  4.8617
+C(ecr_anxious)[T.-0.389]          2.5000   1.7159  1.4569 0.1791  -1.3817  6.3817
+C(ecr_anxious)[T.-0.278]          1.0388   1.4821  0.7009 0.5011  -2.3140  4.3915
+C(ecr_anxious)[T.-0.259]          1.5000   1.7159  0.8742 0.4048  -2.3817  5.3817
+C(ecr_anxious)[T.-0.185]          1.5000   1.7159  0.8742 0.4048  -2.3817  5.3817
+C(ecr_anxious)[T.-0.167]         -0.5000   1.7159 -0.2914 0.7774  -4.3817  3.3817
+C(ecr_anxious)[T.-0.148]          2.5000   1.7159  1.4569 0.1791  -1.3817  6.3817
+C(ecr_anxious)[T.-0.111]          2.5000   1.7159  1.4569 0.1791  -1.3817  6.3817
+C(ecr_anxious)[T.-0.093]          1.5000   1.7159  0.8742 0.4048  -2.3817  5.3817
+C(ecr_anxious)[T.-0.056]          0.5000   1.7159  0.2914 0.7774  -3.3817  4.3817
+C(ecr_anxious)[T.-0.019]          3.5000   1.7159  2.0397 0.0718  -0.3817  7.3817
+C(ecr_anxious)[T.0.019]           1.9305   1.3828  1.3961 0.1962  -1.1976  5.0586
+C(ecr_anxious)[T.0.037]           3.5000   1.7159  2.0397 0.0718  -0.3817  7.3817
+C(ecr_anxious)[T.0.039]          -0.5000   1.7159 -0.2914 0.7774  -4.3817  3.3817
+C(ecr_anxious)[T.0.056]           2.0000   1.4860  1.3459 0.2113  -1.3617  5.3617
+C(ecr_anxious)[T.0.093]           1.9155   1.4821  1.2924 0.2284  -1.4373  5.2682
+C(ecr_anxious)[T.0.13]            0.0000   1.7159  0.0000 1.0000  -3.8817  3.8817
+C(ecr_anxious)[T.0.148]           4.5000   1.7159  2.6225 0.0277   0.6183  8.3817
+C(ecr_anxious)[T.0.157]          -0.5000   1.7159 -0.2914 0.7774  -4.3817  3.3817
+C(ecr_anxious)[T.0.167]           1.7500   1.3566  1.2900 0.2292  -1.3188  4.8188
+C(ecr_anxious)[T.0.2]             6.5000   1.7159  3.7880 0.0043   2.6183 10.3817
+C(ecr_anxious)[T.0.204]          -0.5000   1.4860 -0.3365 0.7442  -3.8617  2.8617
+C(ecr_anxious)[T.0.315]          -0.5000   1.7159 -0.2914 0.7774  -4.3817  3.3817
+C(ecr_anxious)[T.0.426]           1.5000   1.7159  0.8742 0.4048  -2.3817  5.3817
+C(ecr_anxious)[T.0.5]             6.5000   1.7159  3.7880 0.0043   2.6183 10.3817
+C(ecr_anxious)[T.0.556]           1.5000   1.7159  0.8742 0.4048  -2.3817  5.3817
+C(ecr_anxious)[T.0.588]           2.5000   1.7159  1.4569 0.1791  -1.3817  6.3817
+C(ecr_anxious)[T.0.611]           1.9305   1.3828  1.3961 0.1962  -1.1976  5.0586
+C(ecr_anxious)[T.0.63]            4.5000   1.7159  2.6225 0.0277   0.6183  8.3817
+C(ecr_anxious)[T.0.667]          -0.5000   1.7159 -0.2914 0.7774  -4.3817  3.3817
+C(ecr_anxious)[T.0.685]           0.4612   1.2866  0.3585 0.7282  -2.4493  3.3718
+C(ecr_anxious)[T.0.722]           3.5000   1.7159  2.0397 0.0718  -0.3817  7.3817
+C(ecr_anxious)[T.0.741]           0.5000   1.4011  0.3569 0.7294  -2.6694  3.6694
+C(ecr_anxious)[T.0.759]           6.5000   1.7159  3.7880 0.0043   2.6183 10.3817
+C(ecr_anxious)[T.0.778]           1.5000   1.7159  0.8742 0.4048  -2.3817  5.3817
+C(ecr_anxious)[T.0.815]           7.5000   1.7159  4.3708 0.0018   3.6183 11.3817
+C(ecr_anxious)[T.0.926]           1.8366   1.1975  1.5337 0.1595  -0.8723  4.5455
+physab                           -1.8262   1.6524 -1.1052 0.2977  -5.5642  1.9117
+physab:C(ecr_anxious)[T.-0.759]   0.0000   0.0000  1.5310 0.1601  -0.0000  0.0000
+physab:C(ecr_anxious)[T.-0.667]   1.1871   0.8041  1.4763 0.1740  -0.6320  3.0063
+physab:C(ecr_anxious)[T.-0.593]  -0.0000   0.0000 -2.9896 0.0152  -0.0000 -0.0000
+physab:C(ecr_anxious)[T.-0.574]   0.0608   0.5558  0.1093 0.9153  -1.1965  1.3180
+physab:C(ecr_anxious)[T.-0.533]  -0.0000   0.0000 -3.7474 0.0046  -0.0000 -0.0000
+physab:C(ecr_anxious)[T.-0.481]  -0.0000   0.0000 -3.7608 0.0045  -0.0000 -0.0000
+physab:C(ecr_anxious)[T.-0.444]   0.9310   0.3944  2.3606 0.0426   0.0388  1.8231
+physab:C(ecr_anxious)[T.-0.407]  -0.0000   0.0000 -1.8568 0.0963  -0.0000  0.0000
+physab:C(ecr_anxious)[T.-0.389]  -0.0000   0.0000 -1.5985 0.1444  -0.0000  0.0000
+physab:C(ecr_anxious)[T.-0.278]   0.3895   0.5558  0.7009 0.5011  -0.8677  1.6468
+physab:C(ecr_anxious)[T.-0.259]  -0.0000   0.0000 -1.6541 0.1325  -0.0000  0.0000
+physab:C(ecr_anxious)[T.-0.185]   0.0000   0.0000  1.7213 0.1193  -0.0000  0.0000
+physab:C(ecr_anxious)[T.-0.167]   0.0000   0.0000  4.2646 0.0021   0.0000  0.0000
+physab:C(ecr_anxious)[T.-0.148]   0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.-0.111]   1.8262   2.2365  0.8166 0.4353  -3.2330  6.8855
+physab:C(ecr_anxious)[T.-0.093]   0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.-0.056]  -2.1738   6.2509 -0.3477 0.7360 -16.3143 11.9668
+physab:C(ecr_anxious)[T.-0.019]   0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.019]    0.9652   0.6914  1.3961 0.1962  -0.5988  2.5293
+physab:C(ecr_anxious)[T.0.037]    0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.039]    0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.056]    0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.093]    0.7183   0.5558  1.2924 0.2284  -0.5390  1.9756
+physab:C(ecr_anxious)[T.0.13]     2.8262   3.4375  0.8222 0.4322  -4.9499 10.6024
+physab:C(ecr_anxious)[T.0.148]    0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.157]    0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.167]  -16.1738   9.6741 -1.6719 0.1289 -38.0582  5.7107
+physab:C(ecr_anxious)[T.0.2]      0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.204]    0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.315]    0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.426]    0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.5]     -2.1738   2.6016 -0.8355 0.4250  -8.0591  3.7116
+physab:C(ecr_anxious)[T.0.556]    0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.588]    0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.611]    0.9652   0.6914  1.3961 0.1962  -0.5988  2.5293
+physab:C(ecr_anxious)[T.0.63]     0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.667]    7.1596   2.6016  2.7519 0.0224   1.2743 13.0449
+physab:C(ecr_anxious)[T.0.685]    0.2883   0.8041  0.3585 0.7282  -1.5308  2.1074
+physab:C(ecr_anxious)[T.0.722]    0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.741]    0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.759]    0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.778]    0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.815]    0.0000   0.0000     nan    nan   0.0000  0.0000
+physab:C(ecr_anxious)[T.0.926]    1.3774   0.8981  1.5337 0.1595  -0.6542  3.4091
+---------------------------------------------------------------------------------
+Omnibus:                34.079        Durbin-Watson:           2.014             
+Prob(Omnibus):          0.000         Jarque-Bera (JB):        400.914           
+Skew:                   -0.903        Prob(JB):                0.000             
+Kurtosis:               15.534        Condition No.:           429324530426989184
+=================================================================================
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly
+specified.
+[2] The input rank is higher than the number of observations.
+[3] The smallest eigenvalue is 3.41e-34. This might indicate that
+there are strong multicollinearity problems or that the design
+matrix is singular.",<statsmodels.regression.linear_model.RegressionResultsWrapper object at 0x000002E7A05A3DD0>,0.2298752746674651

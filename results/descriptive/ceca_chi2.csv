@@ -1,0 +1,76 @@
+var,n,prop,chi,p,p_adj,sig
+parental_loss,171,"                 ALL   MDD   BP1   BP2
+parental_loss                         
+False          71.35  22.8  25.7  22.8
+True           28.65  10.5   8.8   9.4",0.545,0.76155,1.0,
+rolerev_di,175,"             ALL   MDD   BP1   BP2
+rolerev_di                        
+False       84.0  28.0  30.9  25.1
+True        16.0   4.6   4.0   7.4",3.058,0.21675,1.0,
+rolerev_figure,107,"                  ALL   MDD   BP1   BP2
+rolerev_figure                         
+mother figure   47.66  15.9  15.0  16.8
+both            27.10  10.3   8.4   8.4
+other           15.89   1.9   9.3   4.7
+father figure    9.35   1.9   4.7   2.8",6.553,0.36412,1.0,
+antipathy_di,217,"                ALL   MDD   BP1   BP2
+antipathy_di                         
+False         75.12  24.9  28.1  22.1
+True          24.88   9.7   7.4   7.8",1.14,0.5656,1.0,
+mat_antipathy_di,216,"                    ALL   MDD   BP1   BP2
+mat_antipathy_di                         
+False             82.87  29.2  30.1  23.6
+True              17.13   5.6   5.1   6.5",1.335,0.51296,1.0,
+pat_antipathy_di,211,"                    ALL   MDD   BP1   BP2
+pat_antipathy_di                         
+False             87.68  29.4  30.8  27.5
+True              12.32   5.7   4.3   2.4",2.162,0.33926,1.0,
+neglect_di,217,"              ALL   MDD   BP1   BP2
+neglect_di                         
+False       77.42  25.3  29.0  23.0
+True        22.58   9.2   6.5   6.9",1.578,0.45437,1.0,
+mat_neglect_di,215,"                  ALL   MDD   BP1   BP2
+mat_neglect_di                         
+False           93.02  31.6  34.0  27.4
+True             6.98   3.3   0.9   2.8",3.297,0.1923,1.0,
+pat_neglect_di,210,"                  ALL   MDD   BP1   BP2
+pat_neglect_di                         
+False           78.57  25.7  28.6  24.3
+True            21.43   9.0   6.7   5.7",1.406,0.49512,1.0,
+psychab_di,217,"              ALL   MDD   BP1   BP2
+psychab_di                         
+False       74.65  24.9  27.6  22.1
+True        25.35   9.7   7.8   7.8",0.736,0.69203,1.0,
+mat_psychab_di,210,"                  ALL   MDD   BP1   BP2
+mat_psychab_di                         
+False           83.33  30.0  31.0  22.4
+True            16.67   5.2   4.8   6.7",2.507,0.28545,1.0,
+pat_psychab_di,202,"                  ALL   MDD   BP1   BP2
+pat_psychab_di                         
+False           84.16  29.7  30.2  24.3
+True            15.84   6.4   5.9   3.5",0.7,0.70458,1.0,
+physab_di,217,"             ALL   MDD   BP1   BP2
+physab_di                         
+False      67.28  22.1  22.1  23.0
+True       32.72  12.4  13.4   6.9",3.967,0.13761,1.0,
+mat_physab_di,217,"                 ALL   MDD   BP1   BP2
+mat_physab_di                         
+False          76.96  27.2  26.3  23.5
+True           23.04   7.4   9.2   6.5",0.58,0.74839,1.0,
+pat_physab_di,217,"                 ALL   MDD   BP1   BP2
+pat_physab_di                         
+False          76.96  26.3  24.9  25.8
+True           23.04   8.3  10.6   4.1",5.163,0.07566,1.0,
+sexab_di,217,"            ALL   MDD   BP1   BP2
+sexab_di                         
+False     67.74  25.8  21.7  20.3
+True      32.26   8.8  13.8   9.7",3.229,0.19899,1.0,
+n_adversity,217,"               ALL   MDD  BP1  BP2
+n_adversity                       
+0.0          28.57  10.6  9.2  8.8
+1.0          24.88   7.4  9.7  7.8
+2.0          17.51   4.6  8.3  4.6
+3.0          12.90   6.5  3.2  3.2
+5.0           9.22   3.7  2.8  2.8
+4.0           6.45   1.8  2.3  2.3
+6.0           0.46   0.0  0.0  0.5",9.341,0.67356,1.0,

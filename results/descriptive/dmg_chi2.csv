@@ -1,0 +1,28 @@
+var,n,prop,chi,p,p_adj,sig
+sex,244,"          ALL   MDD   BP1   BP2
+sex                            
+female  61.07  19.3  20.9  20.9
+male    38.93  13.1  14.8  11.1",0.913,0.63356,0.9722,
+education,242,"                            ALL   MDD   BP1   BP2
+education                                        
+University/College        45.04  12.8  17.4  14.9
+None/Some Post-Secondary  31.40  10.3  11.6   9.5
+Graduate Studies          23.55   9.5   6.2   7.9",3.446,0.4861,0.9722,
+occupation,243,"                            ALL   MDD   BP1   BP2
+occupation                                       
+administrative/executive  39.92  16.0  11.1  12.8
+unskilled labor           27.98   7.0  13.2   7.8
+skilled labor/technical   18.52   6.2   7.0   5.3
+student                   13.58   3.3   4.1   6.2",10.49,0.10549,0.52745,
+living_with,233,"                                   ALL   MDD   BP1   BP2
+living_with                                             
+alone                            39.06  15.0  13.3  10.7
+partner only                     22.32   6.9   7.7   7.7
+partner and children              13.3   5.6   1.7   6.0
+other                            12.88   3.0   5.6   4.3
+parents/relatives/children only  12.45   3.4   5.6   3.4",11.024,0.20035,0.8014,
+marital,244,"                              ALL   MDD   BP1   BP2
+marital                                            
+never married/single        42.62  11.1  16.8  14.8
+married/common-law          34.02  12.7   9.8  11.5
+divorced/separated/widowed  23.36   8.6   9.0   5.7",5.204,0.26701,0.8014,

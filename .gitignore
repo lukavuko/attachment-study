@@ -1,0 +1,32 @@
+# Custom
+resources/*.docx
+data/source/*
+literature/supplementary/*
+analysis/.archive/*
+analysis/python/lib/
+*.sav
+*.dta
+
+# Python
+__pycache__/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# IDE / Editor
+.vscode/
+.idea/
+.claude/
+.DS_Store
+
+# R
+.Rhistory
+.RData
+.Rproj.user
+*.Rproj
+
+# Temporary files
+*.tmp
+*.temp
+~$*

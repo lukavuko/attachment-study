@@ -1,0 +1,245 @@
+pid,sex,age,education,occupation,living_with,marital,children
+1,female,67,Higher Education,administrative,alone,never married/single,1
+2,female,27,Higher Education,student,,never married/single,0
+3,male,42,Higher Education,professional,alone,never married/single,0
+4,male,24,Highschool,unskilled labor,other,never married/single,0
+5,male,49,Higher Education,technical/clerical,partner only,married/common-law,0
+6,female,29,Highschool,student,,never married/single,0
+7,female,49,Highschool,unskilled labor,,divorced/separated/widowed,1
+8,female,25,Higher Education,professional,parents/relatives/children only,never married/single,0
+9,female,58,Highschool,unskilled labor,parents/relatives/children only,divorced/separated/widowed,2
+10,female,35,Higher Education,professional,partner only,never married/single,0
+11,female,43,Higher Education,technical/clerical,partner only,divorced/separated/widowed,3
+12,female,57,Higher Education,professional,alone,never married/single,0
+13,female,66,Higher Education,professional,alone,divorced/separated/widowed,3
+14,female,51,Higher Education,unskilled labor,parents/relatives/children only,divorced/separated/widowed,1
+15,male,30,Higher Education,unskilled labor,alone,never married/single,0
+16,male,68,Primary,unskilled labor,partner only,married/common-law,4
+17,female,49,Higher Education,technical/clerical,,never married/single,0
+18,female,52,Higher Education,unskilled labor,other,divorced/separated/widowed,3
+19,male,46,Higher Education,professional,alone,never married/single,2
+20,female,66,Higher Education,technical/clerical,,never married/single,1
+21,female,22,Higher Education,unskilled labor,alone,never married/single,0
+22,female,35,Highschool,administrative,partner only,married/common-law,0
+23,male,70,Higher Education,professional,other,divorced/separated/widowed,2
+24,male,42,Highschool,skilled labor,alone,divorced/separated/widowed,2
+25,female,69,Higher Education,unskilled labor,alone,divorced/separated/widowed,2
+26,female,41,Higher Education,unskilled labor,alone,divorced/separated/widowed,3
+27,female,41,Higher Education,technical/clerical,partner & children,married/common-law,1
+28,female,20,Highschool,unskilled labor,other,never married/single,0
+29,female,41,Higher Education,unskilled labor,alone,never married/single,0
+30,female,48,Higher Education,unskilled labor,partner only,married/common-law,0
+31,female,28,Highschool,student,alone,never married/single,0
+32,male,43,Higher Education,professional,parents/relatives/children only,divorced/separated/widowed,2
+33,male,60,Primary,skilled labor,,divorced/separated/widowed,2
+34,female,64,Higher Education,administrative,partner only,married/common-law,2
+35,female,64,Primary,technical/clerical,alone,divorced/separated/widowed,2
+36,female,60,Higher Education,technical/clerical,partner only,married/common-law,3
+37,male,61,Higher Education,professional,partner only,married/common-law,3
+38,female,52,Higher Education,unskilled labor,alone,never married/single,1
+39,female,28,Higher Education,technical/clerical,parents/relatives/children only,never married/single,0
+40,female,42,Highschool,skilled labor,partner only,married/common-law,0
+41,female,64,,skilled labor,partner only,married/common-law,1
+42,female,54,Highschool,unskilled labor,,married/common-law,2
+43,female,61,Higher Education,professional,alone,divorced/separated/widowed,2
+44,female,48,Highschool,student,partner only,married/common-law,0
+45,female,54,Primary,unskilled labor,alone,divorced/separated/widowed,3
+46,male,34,Higher Education,professional,alone,never married/single,0
+47,male,25,Higher Education,student,,never married/single,0
+48,male,60,Higher Education,professional,partner only,married/common-law,1
+49,male,63,Higher Education,professional,partner only,married/common-law,2
+50,female,44,Higher Education,professional,alone,divorced/separated/widowed,0
+51,female,32,Highschool,technical/clerical,parents/relatives/children only,divorced/separated/widowed,1
+52,male,36,Higher Education,technical/clerical,alone,never married/single,0
+53,male,36,Higher Education,professional,,never married/single,0
+54,female,60,Higher Education,professional,partner only,married/common-law,1
+55,male,48,Higher Education,,,divorced/separated/widowed,1
+56,female,49,Higher Education,professional,partner & children,married/common-law,2
+57,male,62,Higher Education,professional,partner & children,married/common-law,4
+58,male,47,Primary,skilled labor,alone,never married/single,3
+59,male,68,Higher Education,professional,alone,never married/single,0
+60,male,65,Higher Education,professional,partner only,married/common-law,0
+61,female,37,Higher Education,professional,other,never married/single,0
+62,male,46,Higher Education,unskilled labor,alone,divorced/separated/widowed,1
+63,female,43,Higher Education,professional,alone,never married/single,0
+64,female,60,Higher Education,professional,alone,never married/single,0
+65,male,65,Higher Education,skilled labor,alone,never married/single,0
+66,female,58,Highschool,unskilled labor,parents/relatives/children only,divorced/separated/widowed,2
+67,female,52,Highschool,technical/clerical,alone,never married/single,1
+68,male,48,Higher Education,skilled labor,other,divorced/separated/widowed,2
+69,female,43,Higher Education,professional,alone,divorced/separated/widowed,0
+70,female,56,,technical/clerical,alone,divorced/separated/widowed,0
+71,female,58,Higher Education,professional,partner only,married/common-law,0
+72,male,55,Higher Education,unskilled labor,alone,never married/single,0
+73,male,62,Higher Education,professional,alone,never married/single,0
+74,female,42,Highschool,unskilled labor,partner only,married/common-law,0
+75,female,32,Highschool,student,other,never married/single,0
+76,female,58,Highschool,administrative,alone,divorced/separated/widowed,2
+77,female,55,Higher Education,professional,alone,divorced/separated/widowed,2
+78,male,61,Higher Education,unskilled labor,partner only,married/common-law,2
+79,male,28,Higher Education,professional,alone,never married/single,0
+80,male,53,Higher Education,professional,alone,divorced/separated/widowed,1
+81,female,57,Higher Education,professional,partner only,married/common-law,0
+82,female,25,Higher Education,unskilled labor,other,never married/single,0
+83,female,70,Highschool,technical/clerical,alone,divorced/separated/widowed,2
+84,female,36,Higher Education,administrative,partner only,married/common-law,0
+85,female,63,Highschool,administrative,partner only,married/common-law,0
+86,male,43,Higher Education,professional,alone,never married/single,0
+87,male,51,Highschool,unskilled labor,alone,never married/single,0
+88,female,50,Highschool,administrative,partner only,married/common-law,0
+89,male,53,Higher Education,unskilled labor,other,divorced/separated/widowed,0
+90,male,47,Highschool,unskilled labor,alone,divorced/separated/widowed,5
+91,female,50,Higher Education,skilled labor,partner & children,married/common-law,1
+92,male,40,Higher Education,professional,alone,never married/single,0
+93,male,55,Higher Education,professional,alone,divorced/separated/widowed,0
+94,male,47,Highschool,unskilled labor,partner & children,married/common-law,0
+95,female,51,Higher Education,professional,partner & children,married/common-law,2
+96,female,71,Higher Education,professional,partner only,married/common-law,2
+97,female,60,Higher Education,professional,partner & children,married/common-law,2
+98,female,54,Higher Education,technical/clerical,alone,divorced/separated/widowed,2
+99,male,58,Higher Education,unskilled labor,other,never married/single,0
+100,male,49,Highschool,unskilled labor,alone,never married/single,0
+101,male,45,Highschool,unskilled labor,alone,never married/single,0
+102,male,25,Higher Education,unskilled labor,parents/relatives/children only,never married/single,0
+103,female,23,Highschool,unskilled labor,other,never married/single,0
+104,female,62,Higher Education,professional,partner & children,married/common-law,4
+105,male,61,Highschool,skilled labor,parents/relatives/children only,married/common-law,4
+106,female,58,Higher Education,professional,alone,divorced/separated/widowed,2
+107,female,35,Higher Education,professional,partner only,married/common-law,0
+108,male,49,Higher Education,unskilled labor,partner & children,married/common-law,4
+109,female,62,Higher Education,professional,parents/relatives/children only,divorced/separated/widowed,1
+110,female,38,Highschool,unskilled labor,other,divorced/separated/widowed,0
+111,male,53,Higher Education,student,partner only,never married/single,0
+112,female,61,Highschool,unskilled labor,alone,divorced/separated/widowed,0
+113,male,48,Higher Education,professional,partner only,married/common-law,0
+114,male,58,Higher Education,professional,partner only,married/common-law,2
+115,female,32,Higher Education,administrative,alone,never married/single,0
+116,male,67,Higher Education,professional,partner only,married/common-law,0
+117,female,32,Higher Education,skilled labor,alone,never married/single,0
+118,female,51,Higher Education,professional,alone,divorced/separated/widowed,2
+119,male,25,Higher Education,unskilled labor,alone,never married/single,0
+120,male,49,Higher Education,technical/clerical,alone,never married/single,0
+121,female,66,Higher Education,professional,alone,divorced/separated/widowed,1
+122,male,60,Higher Education,technical/clerical,alone,never married/single,0
+123,female,55,Higher Education,technical/clerical,partner & children,married/common-law,1
+124,female,60,Highschool,unskilled labor,alone,divorced/separated/widowed,3
+125,female,52,Higher Education,unskilled labor,partner & children,married/common-law,4
+126,male,42,Highschool,skilled labor,other,divorced/separated/widowed,2
+127,male,23,Higher Education,technical/clerical,alone,never married/single,0
+128,male,57,Primary,unskilled labor,alone,divorced/separated/widowed,0
+129,male,59,Highschool,administrative,alone,divorced/separated/widowed,3
+130,female,49,Highschool,student,partner & children,married/common-law,4
+131,female,43,Higher Education,administrative,partner & children,married/common-law,2
+132,female,59,Higher Education,administrative,alone,never married/single,0
+133,female,42,Higher Education,administrative,partner only,married/common-law,1
+134,male,36,Higher Education,technical/clerical,alone,never married/single,0
+135,female,46,Higher Education,professional,alone,never married/single,0
+136,female,62,Higher Education,unskilled labor,partner only,married/common-law,1
+137,female,32,Highschool,administrative,alone,divorced/separated/widowed,0
+138,female,51,Higher Education,technical/clerical,partner only,married/common-law,2
+139,male,62,Higher Education,professional,partner & children,married/common-law,2
+140,female,24,Higher Education,unskilled labor,other,divorced/separated/widowed,0
+141,female,23,Higher Education,student,other,never married/single,0
+142,female,52,Highschool,unskilled labor,other,divorced/separated/widowed,1
+143,female,54,Higher Education,professional,alone,divorced/separated/widowed,2
+144,female,57,Highschool,unskilled labor,partner only,married/common-law,2
+145,male,56,Highschool,technical/clerical,partner only,married/common-law,0
+146,female,69,Primary,professional,alone,never married/single,0
+147,female,47,Higher Education,professional,partner & children,married/common-law,1
+148,male,55,Higher Education,student,other,married/common-law,4
+149,female,72,Higher Education,professional,partner only,married/common-law,1
+150,female,28,Higher Education,technical/clerical,alone,never married/single,0
+151,male,18,Highschool,student,parents/relatives/children only,never married/single,0
+152,male,36,Higher Education,professional,alone,never married/single,0
+153,male,59,Higher Education,professional,partner only,married/common-law,0
+154,male,36,Higher Education,administrative,partner & children,married/common-law,2
+155,female,36,Higher Education,unskilled labor,partner only,married/common-law,0
+156,male,26,Higher Education,student,,never married/single,0
+157,female,37,Higher Education,unskilled labor,alone,never married/single,0
+158,female,19,Highschool,student,alone,never married/single,0
+159,female,60,Higher Education,professional,partner & children,married/common-law,2
+160,female,57,Highschool,unskilled labor,alone,divorced/separated/widowed,2
+161,male,50,Higher Education,professional,partner & children,married/common-law,1
+162,female,72,Primary,unskilled labor,partner only,married/common-law,2
+163,female,64,Highschool,technical/clerical,partner only,married/common-law,2
+164,male,61,Higher Education,professional,partner only,married/common-law,2
+165,female,37,Higher Education,administrative,parents/relatives/children only,never married/single,1
+166,male,41,Higher Education,technical/clerical,other,married/common-law,2
+167,male,70,Higher Education,skilled labor,partner only,married/common-law,3
+168,female,50,Higher Education,professional,partner & children,married/common-law,2
+169,female,49,Highschool,unskilled labor,partner only,married/common-law,2
+170,female,42,Higher Education,professional,alone,never married/single,1
+171,female,63,Primary,unskilled labor,alone,divorced/separated/widowed,2
+172,male,43,Higher Education,skilled labor,partner only,married/common-law,1
+173,male,57,Higher Education,unskilled labor,other,never married/single,0
+174,female,25,Higher Education,unskilled labor,parents/relatives/children only,never married/single,0
+175,female,29,Higher Education,student,partner only,married/common-law,0
+176,male,52,Highschool,technical/clerical,alone,divorced/separated/widowed,3
+177,male,45,Highschool,unskilled labor,partner only,married/common-law,0
+178,female,46,Higher Education,professional,partner & children,married/common-law,3
+179,female,24,Higher Education,student,other,never married/single,0
+180,female,62,Higher Education,professional,parents/relatives/children only,married/common-law,3
+181,female,21,Highschool,student,parents/relatives/children only,never married/single,0
+182,female,21,Highschool,student,other,never married/single,0
+183,female,57,Primary,unskilled labor,alone,divorced/separated/widowed,1
+184,male,22,Highschool,student,parents/relatives/children only,never married/single,0
+185,male,31,Highschool,unskilled labor,parents/relatives/children only,never married/single,0
+186,female,63,Higher Education,professional,alone,divorced/separated/widowed,2
+187,male,24,Higher Education,student,parents/relatives/children only,never married/single,0
+188,male,20,Highschool,student,parents/relatives/children only,never married/single,0
+189,male,47,Highschool,unskilled labor,alone,never married/single,0
+190,male,62,Higher Education,skilled labor,parents/relatives/children only,married/common-law,0
+191,female,26,Higher Education,administrative,partner only,never married/single,0
+192,female,48,Higher Education,professional,partner & children,married/common-law,2
+193,female,46,Higher Education,technical/clerical,partner only,married/common-law,0
+194,male,58,Primary,unskilled labor,alone,never married/single,0
+195,female,37,Primary,administrative,partner only,married/common-law,0
+196,male,18,Highschool,student,other,never married/single,0
+197,female,27,Higher Education,student,parents/relatives/children only,never married/single,0
+198,female,28,Higher Education,professional,parents/relatives/children only,never married/single,0
+199,female,20,Highschool,student,other,never married/single,0
+200,female,30,Higher Education,student,alone,never married/single,0
+201,female,52,Higher Education,professional,partner & children,married/common-law,3
+202,female,37,Highschool,technical/clerical,alone,never married/single,0
+203,male,56,Primary,unskilled labor,parents/relatives/children only,divorced/separated/widowed,2
+204,male,41,Higher Education,skilled labor,partner & children,married/common-law,1
+205,female,22,Higher Education,professional,partner only,married/common-law,0
+206,female,19,Highschool,student,other,never married/single,0
+207,male,30,Higher Education,unskilled labor,other,never married/single,2
+208,female,22,Highschool,unskilled labor,alone,never married/single,0
+209,male,29,Highschool,unskilled labor,alone,never married/single,0
+210,female,50,Higher Education,professional,partner only,divorced/separated/widowed,1
+211,female,20,Highschool,student,alone,never married/single,0
+212,female,44,Higher Education,professional,partner & children,married/common-law,2
+213,male,43,Higher Education,unskilled labor,partner & children,married/common-law,2
+214,male,34,Higher Education,student,partner & children,married/common-law,0
+215,female,59,Higher Education,professional,alone,divorced/separated/widowed,0
+216,female,20,Highschool,unskilled labor,other,never married/single,0
+217,male,30,Higher Education,student,alone,never married/single,0
+218,female,17,Highschool,student,parents/relatives/children only,never married/single,0
+219,female,38,Higher Education,professional,partner & children,married/common-law,1
+220,female,25,Higher Education,technical/clerical,parents/relatives/children only,divorced/separated/widowed,0
+221,female,18,Highschool,student,other,never married/single,0
+222,male,21,Highschool,skilled labor,parents/relatives/children only,never married/single,0
+223,female,30,Higher Education,professional,alone,never married/single,0
+224,female,60,Higher Education,professional,parents/relatives/children only,divorced/separated/widowed,3
+225,female,31,Higher Education,professional,partner & children,married/common-law,1
+226,male,25,Higher Education,skilled labor,other,never married/single,0
+227,female,35,Higher Education,unskilled labor,other,never married/single,0
+228,female,23,Higher Education,professional,alone,never married/single,0
+229,female,28,Higher Education,student,partner only,never married/single,0
+230,female,48,Higher Education,professional,partner only,married/common-law,0
+231,male,18,Highschool,unskilled labor,parents/relatives/children only,never married/single,0
+232,male,24,Highschool,student,alone,never married/single,0
+233,female,34,Higher Education,unskilled labor,partner & children,married/common-law,2
+234,male,34,Higher Education,unskilled labor,alone,never married/single,0
+235,female,24,Higher Education,unskilled labor,parents/relatives/children only,never married/single,0
+236,female,32,Higher Education,student,alone,never married/single,0
+237,female,42,Higher Education,professional,alone,divorced/separated/widowed,0
+238,male,26,Higher Education,professional,other,never married/single,0
+239,female,77,Higher Education,professional,alone,divorced/separated/widowed,2
+240,female,34,Higher Education,professional,partner & children,married/common-law,2
+241,male,51,Higher Education,professional,alone,never married/single,0
+242,male,44,Higher Education,unskilled labor,alone,never married/single,0
+243,female,34,Higher Education,technical/clerical,partner & children,married/common-law,1
+244,male,73,Higher Education,administrative,alone,never married/single,0

@@ -1,0 +1,187 @@
+<html>
+    <head>
+        <meta charset="utf-8">
+        
+            <script src="lib/bindings/utils.js"></script>
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/dist/vis-network.min.css" integrity="sha512-WgxfT5LWjfszlPHXRmBWHkV2eceiWTOBvrKCNbdgDYTHrT2AeLCGbF4sZlZw3UMN3WtL0tGUoIAKsu8mllg/XA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/vis-network.min.js" integrity="sha512-LnvoEWDFrqGHlHmDD2101OrLcbsfkrzoSpvtSQtxK3RMnRV0eOkhhBN2dXHKRrUU8p2DGRTk35n4O8nWSVe1mQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+            
+        
+<center>
+<h1></h1>
+</center>
+
+<!-- <link rel="stylesheet" href="../node_modules/vis/dist/vis.min.css" type="text/css" />
+<script type="text/javascript" src="../node_modules/vis/dist/vis.js"> </script>-->
+        <link
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-eOJMYsd53ii+scO/bJGFsiCZc+5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6"
+          crossorigin="anonymous"
+        />
+        <script
+          src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-JEW9xMcG8R+pH31jmWH6WWP0WintQrMb4s7ZOdauHnUtxwoG2vI5DkLtS3qm9Ekf"
+          crossorigin="anonymous"
+        ></script>
+
+
+        <center>
+          <h1></h1>
+        </center>
+        <style type="text/css">
+
+             #mynetwork {
+                 width: 100%;
+                 height: 750px;
+                 background-color: #222222;
+                 border: 1px solid lightgray;
+                 position: relative;
+                 float: left;
+             }
+
+             
+
+             
+             #config {
+                 float: left;
+                 width: 400px;
+                 height: 600px;
+             }
+             
+
+             
+        </style>
+    </head>
+
+
+    <body>
+        <div class="card" style="width: 100%">
+            
+            
+            <div id="mynetwork" class="card-body"></div>
+        </div>
+
+        
+        
+            <div id="config"></div>
+        
+
+        <script type="text/javascript">
+
+              // initialize global variables.
+              var edges;
+              var nodes;
+              var allNodes;
+              var allEdges;
+              var nodeColors;
+              var originalNodes;
+              var network;
+              var container;
+              var options, data;
+              var filter = {
+                  item : '',
+                  property : '',
+                  value : []
+              };
+
+              
+
+              
+
+              // This method is responsible for drawing the graph, returns the drawn network
+              function drawGraph() {
+                  var container = document.getElementById('mynetwork');
+
+                  
+
+                  // parsing and collecting nodes and edges from the python
+                  nodes = new vis.DataSet([{"color": "lightgray", "font": {"color": "white"}, "id": "age", "label": "age", "shape": "dot", "title": "age"}, {"color": "lightgray", "font": {"color": "white"}, "id": "onset", "label": "onset", "shape": "dot", "title": "onset"}, {"color": "lightgray", "font": {"color": "white"}, "id": "years_since_onset", "label": "years_since_onset", "shape": "dot", "title": "years_since_onset"}, {"color": "lightgray", "font": {"color": "white"}, "id": "episodes_dep", "label": "episodes_dep", "shape": "dot", "title": "episodes_dep"}, {"color": "lightgray", "font": {"color": "white"}, "id": "episodes_hypo", "label": "episodes_hypo", "shape": "dot", "title": "episodes_hypo"}, {"color": "lightgray", "font": {"color": "white"}, "id": "episodes_man", "label": "episodes_man", "shape": "dot", "title": "episodes_man"}, {"color": "lightgray", "font": {"color": "white"}, "id": "episodes_mix", "label": "episodes_mix", "shape": "dot", "title": "episodes_mix"}, {"color": "lightgray", "font": {"color": "white"}, "id": "episodes_total", "label": "episodes_total", "shape": "dot", "title": "episodes_total"}, {"color": "lightgray", "font": {"color": "white"}, "id": "admissions_dep", "label": "admissions_dep", "shape": "dot", "title": "admissions_dep"}, {"color": "lightgray", "font": {"color": "white"}, "id": "admissions_mania", "label": "admissions_mania", "shape": "dot", "title": "admissions_mania"}, {"color": "lightgray", "font": {"color": "white"}, "id": "admissions_mixed", "label": "admissions_mixed", "shape": "dot", "title": "admissions_mixed"}, {"color": "lightgray", "font": {"color": "white"}, "id": "admissions_hr", "label": "admissions_hr", "shape": "dot", "title": "admissions_hr"}, {"color": "lightgray", "font": {"color": "white"}, "id": "n_attempts", "label": "n_attempts", "shape": "dot", "title": "n_attempts"}, {"color": "lightgray", "font": {"color": "white"}, "id": "comorbid_dx", "label": "comorbid_dx", "shape": "dot", "title": "comorbid_dx"}, {"color": "lightgray", "font": {"color": "white"}, "id": "comorbid_sx", "label": "comorbid_sx", "shape": "dot", "title": "comorbid_sx"}, {"color": "lightgray", "font": {"color": "white"}, "id": "mdd_sx", "label": "mdd_sx", "shape": "dot", "title": "mdd_sx"}, {"color": "lightgray", "font": {"color": "white"}, "id": "mdd_sx_raw", "label": "mdd_sx_raw", "shape": "dot", "title": "mdd_sx_raw"}, {"color": "lightgray", "font": {"color": "white"}, "id": "bp_sx", "label": "bp_sx", "shape": "dot", "title": "bp_sx"}, {"color": "lightgray", "font": {"color": "white"}, "id": "bp_sx_raw", "label": "bp_sx_raw", "shape": "dot", "title": "bp_sx_raw"}, {"color": "lightgray", "font": {"color": "white"}, "id": "antipathy_maternal", "label": "antipathy_maternal", "shape": "dot", "title": "antipathy_maternal"}, {"color": "lightgray", "font": {"color": "white"}, "id": "antipathy_paternal", "label": "antipathy_paternal", "shape": "dot", "title": "antipathy_paternal"}, {"color": "lightgray", "font": {"color": "white"}, "id": "neglect_maternal", "label": "neglect_maternal", "shape": "dot", "title": "neglect_maternal"}, {"color": "lightgray", "font": {"color": "white"}, "id": "neglect_paternal", "label": "neglect_paternal", "shape": "dot", "title": "neglect_paternal"}, {"color": "lightgray", "font": {"color": "white"}, "id": "rr", "label": "rr", "shape": "dot", "title": "rr"}, {"color": "lightgray", "font": {"color": "white"}, "id": "psychab_maternal", "label": "psychab_maternal", "shape": "dot", "title": "psychab_maternal"}, {"color": "lightgray", "font": {"color": "white"}, "id": "psychab_paternal", "label": "psychab_paternal", "shape": "dot", "title": "psychab_paternal"}, {"color": "lightgray", "font": {"color": "white"}, "id": "maternal_physab", "label": "maternal_physab", "shape": "dot", "title": "maternal_physab"}, {"color": "lightgray", "font": {"color": "white"}, "id": "paternal_physab", "label": "paternal_physab", "shape": "dot", "title": "paternal_physab"}, {"color": "lightgray", "font": {"color": "white"}, "id": "physab", "label": "physab", "shape": "dot", "title": "physab"}, {"color": "lightgray", "font": {"color": "white"}, "id": "sexual_ab", "label": "sexual_ab", "shape": "dot", "title": "sexual_ab"}, {"color": "lightgray", "font": {"color": "white"}, "id": "parental_loss_mother", "label": "parental_loss_mother", "shape": "dot", "title": "parental_loss_mother"}, {"color": "lightgray", "font": {"color": "white"}, "id": "parental_loss_father", "label": "parental_loss_father", "shape": "dot", "title": "parental_loss_father"}, {"color": "lightgray", "font": {"color": "white"}, "id": "parental_loss", "label": "parental_loss", "shape": "dot", "title": "parental_loss"}, {"color": "lightgray", "font": {"color": "white"}, "id": "parent_mental_health", "label": "parent_mental_health", "shape": "dot", "title": "parent_mental_health"}, {"color": "lightgray", "font": {"color": "white"}, "id": "parent_physical_illness", "label": "parent_physical_illness", "shape": "dot", "title": "parent_physical_illness"}, {"color": "lightgray", "font": {"color": "white"}, "id": "supportive_adults", "label": "supportive_adults", "shape": "dot", "title": "supportive_adults"}, {"color": "lightgray", "font": {"color": "white"}, "id": "supportive_peers", "label": "supportive_peers", "shape": "dot", "title": "supportive_peers"}, {"color": "lightgray", "font": {"color": "white"}, "id": "avoidance", "label": "avoidance", "shape": "dot", "title": "avoidance"}, {"color": "lightgray", "font": {"color": "white"}, "id": "anxiety", "label": "anxiety", "shape": "dot", "title": "anxiety"}, {"color": "lightgray", "font": {"color": "white"}, "id": "self_esteem", "label": "self_esteem", "shape": "dot", "title": "self_esteem"}, {"color": "lightgray", "font": {"color": "white"}, "id": "tt_social", "label": "tt_social", "shape": "dot", "title": "tt_social"}, {"color": "lightgray", "font": {"color": "white"}, "id": "tt_achievement", "label": "tt_achievement", "shape": "dot", "title": "tt_achievement"}, {"color": "lightgray", "font": {"color": "white"}, "id": "sex_female", "label": "sex_female", "shape": "dot", "title": "sex_female"}, {"color": "lightgray", "font": {"color": "white"}, "id": "sex_male", "label": "sex_male", "shape": "dot", "title": "sex_male"}, {"color": "lightgray", "font": {"color": "white"}, "id": "moodgroup_BP1", "label": "moodgroup_BP1", "shape": "dot", "title": "moodgroup_BP1"}, {"color": "lightgray", "font": {"color": "white"}, "id": "moodgroup_BP2", "label": "moodgroup_BP2", "shape": "dot", "title": "moodgroup_BP2"}, {"color": "lightgray", "font": {"color": "white"}, "id": "moodgroup_MDD", "label": "moodgroup_MDD", "shape": "dot", "title": "moodgroup_MDD"}, {"color": "lightgray", "font": {"color": "white"}, "id": "rr_parent_both_parents", "label": "rr_parent_both_parents", "shape": "dot", "title": "rr_parent_both_parents"}, {"color": "lightgray", "font": {"color": "white"}, "id": "rr_parent_father_fig", "label": "rr_parent_father_fig", "shape": "dot", "title": "rr_parent_father_fig"}, {"color": "lightgray", "font": {"color": "white"}, "id": "rr_parent_mother_fig", "label": "rr_parent_mother_fig", "shape": "dot", "title": "rr_parent_mother_fig"}, {"color": "lightgray", "font": {"color": "white"}, "id": "rr_parent_other", "label": "rr_parent_other", "shape": "dot", "title": "rr_parent_other"}]);
+                  edges = new vis.DataSet([{"color": "#f3a481", "from": "age", "title": "r = 0.41", "to": "onset", "value": 0.4052016869782242}, {"color": "#cb4942", "from": "age", "title": "r = 0.66", "to": "years_since_onset", "value": 0.6579646710758058}, {"color": "#aed3e6", "from": "age", "title": "r = -0.31", "to": "bp_sx", "value": 0.3082463862223201}, {"color": "#b1d5e7", "from": "onset", "title": "r = -0.30", "to": "rr", "value": 0.30409741793072226}, {"color": "#a21328", "from": "episodes_dep", "title": "r = 0.84", "to": "episodes_total", "value": 0.841434637795858}, {"color": "#78b4d5", "from": "episodes_dep", "title": "r = -0.46", "to": "admissions_mania", "value": 0.46411226082283874}, {"color": "#ea8e70", "from": "episodes_hypo", "title": "r = 0.47", "to": "episodes_total", "value": 0.4655725263136905}, {"color": "#7eb8d7", "from": "episodes_hypo", "title": "r = -0.45", "to": "admissions_mania", "value": 0.4528054248205664}, {"color": "#67001f", "from": "episodes_man", "title": "r = 1.47", "to": "admissions_mania", "value": 1.4682618863482857}, {"color": "#b72230", "from": "episodes_man", "title": "r = 0.77", "to": "admissions_hr", "value": 0.7690549222728024}, {"color": "#f7b596", "from": "episodes_man", "title": "r = 0.34", "to": "bp_sx", "value": 0.3372354425159701}, {"color": "#f7b799", "from": "episodes_man", "title": "r = 0.34", "to": "bp_sx_raw", "value": 0.33571591946326307}, {"color": "#a9d1e5", "from": "episodes_man", "title": "r = -0.32", "to": "anxiety", "value": 0.32188750226137414}, {"color": "#e37e64", "from": "episodes_mix", "title": "r = 0.51", "to": "admissions_mixed", "value": 0.5133616563215622}, {"color": "#f7b99c", "from": "admissions_dep", "title": "r = 0.32", "to": "n_attempts", "value": 0.324026110951138}, {"color": "#81bad8", "from": "admissions_mania", "title": "r = -0.44", "to": "admissions_mixed", "value": 0.4405621915723346}, {"color": "#67001f", "from": "admissions_mania", "title": "r = 1.91", "to": "admissions_hr", "value": 1.9073295138478847}, {"color": "#e27b62", "from": "admissions_mania", "title": "r = 0.52", "to": "mdd_sx", "value": 0.5228455339240647}, {"color": "#ef9979", "from": "admissions_mania", "title": "r = 0.44", "to": "mdd_sx_raw", "value": 0.4371793227103017}, {"color": "#8a0b25", "from": "admissions_mania", "title": "r = 0.90", "to": "bp_sx", "value": 0.9003044907325873}, {"color": "#991027", "from": "admissions_mania", "title": "r = 0.86", "to": "bp_sx_raw", "value": 0.8637753911167408}, {"color": "#96c7df", "from": "admissions_mania", "title": "r = -0.38", "to": "anxiety", "value": 0.38360561908543617}, {"color": "#f3a481", "from": "admissions_hr", "title": "r = 0.40", "to": "bp_sx", "value": 0.4029516978311566}, {"color": "#f4a683", "from": "admissions_hr", "title": "r = 0.39", "to": "bp_sx_raw", "value": 0.39246940501500155}, {"color": "#a81529", "from": "comorbid_dx", "title": "r = 0.82", "to": "comorbid_sx", "value": 0.8238800485594303}, {"color": "#8a0b25", "from": "mdd_sx", "title": "r = 0.90", "to": "mdd_sx_raw", "value": 0.9039092300686854}, {"color": "#f2a17f", "from": "mdd_sx", "title": "r = 0.41", "to": "bp_sx", "value": 0.40908099541995635}, {"color": "#f3a481", "from": "mdd_sx", "title": "r = 0.40", "to": "bp_sx_raw", "value": 0.4048674097700594}, {"color": "#f5ac8b", "from": "mdd_sx_raw", "title": "r = 0.37", "to": "bp_sx", "value": 0.36981605306678894}, {"color": "#f5ac8b", "from": "mdd_sx_raw", "title": "r = 0.37", "to": "bp_sx_raw", "value": 0.3719093020194583}, {"color": "#67001f", "from": "bp_sx", "title": "r = 1.08", "to": "bp_sx_raw", "value": 1.082512213870897}, {"color": "#f7b799", "from": "bp_sx_raw", "title": "r = 0.33", "to": "rr", "value": 0.3308304900651875}, {"color": "#d55d4c", "from": "antipathy_maternal", "title": "r = 0.60", "to": "neglect_maternal", "value": 0.60327483929394}, {"color": "#f7b99c", "from": "antipathy_maternal", "title": "r = 0.32", "to": "neglect_paternal", "value": 0.323020122328288}, {"color": "#f4a683", "from": "antipathy_maternal", "title": "r = 0.40", "to": "rr", "value": 0.3956448133250894}, {"color": "#c84440", "from": "antipathy_maternal", "title": "r = 0.68", "to": "psychab_maternal", "value": 0.6754744643472864}, {"color": "#f3a481", "from": "antipathy_maternal", "title": "r = 0.40", "to": "maternal_physab", "value": 0.40146213131370456}, {"color": "#f3a481", "from": "antipathy_maternal", "title": "r = 0.40", "to": "physab", "value": 0.4025359292224152}, {"color": "#f4a683", "from": "antipathy_paternal", "title": "r = 0.39", "to": "neglect_maternal", "value": 0.3944919559709635}, {"color": "#cc4c44", "from": "antipathy_paternal", "title": "r = 0.66", "to": "neglect_paternal", "value": 0.6556631921765779}, {"color": "#f7b99c", "from": "antipathy_paternal", "title": "r = 0.32", "to": "rr", "value": 0.32406290401182336}, {"color": "#f6b394", "from": "antipathy_paternal", "title": "r = 0.34", "to": "psychab_maternal", "value": 0.34396263884198747}, {"color": "#c94741", "from": "antipathy_paternal", "title": "r = 0.67", "to": "psychab_paternal", "value": 0.667657444213443}, {"color": "#df765e", "from": "neglect_maternal", "title": "r = 0.53", "to": "neglect_paternal", "value": 0.5336671683807037}, {"color": "#f7b596", "from": "neglect_maternal", "title": "r = 0.34", "to": "rr", "value": 0.3364758157252124}, {"color": "#eb9172", "from": "neglect_maternal", "title": "r = 0.46", "to": "psychab_maternal", "value": 0.4598989177238651}, {"color": "#f7b799", "from": "neglect_maternal", "title": "r = 0.33", "to": "physab", "value": 0.332130700059046}, {"color": "#f2a17f", "from": "neglect_paternal", "title": "r = 0.41", "to": "psychab_paternal", "value": 0.41396108721773567}, {"color": "#a5cee3", "from": "neglect_paternal", "title": "r = -0.34", "to": "supportive_adults", "value": 0.34366803823043807}, {"color": "#e58368", "from": "rr", "title": "r = 0.49", "to": "psychab_maternal", "value": 0.4934027845316933}, {"color": "#f7b596", "from": "rr", "title": "r = 0.34", "to": "psychab_paternal", "value": 0.3418641758053921}, {"color": "#eb9172", "from": "psychab_maternal", "title": "r = 0.45", "to": "psychab_paternal", "value": 0.45428079544971994}, {"color": "#f6af8e", "from": "psychab_maternal", "title": "r = 0.36", "to": "maternal_physab", "value": 0.3627765369769683}, {"color": "#f5ac8b", "from": "psychab_maternal", "title": "r = 0.37", "to": "physab", "value": 0.37078132489469073}, {"color": "#f19e7d", "from": "maternal_physab", "title": "r = 0.42", "to": "paternal_physab", "value": 0.41817327557913675}, {"color": "#b3192c", "from": "maternal_physab", "title": "r = 0.80", "to": "physab", "value": 0.7965292084215138}, {"color": "#ae172a", "from": "paternal_physab", "title": "r = 0.81", "to": "physab", "value": 0.8054209638820582}, {"color": "#e37e64", "from": "parental_loss_mother", "title": "r = 0.51", "to": "parental_loss", "value": 0.514378711783237}, {"color": "#a81529", "from": "parental_loss_father", "title": "r = 0.83", "to": "parental_loss", "value": 0.8269045191119969}, {"color": "#aed3e6", "from": "anxiety", "title": "r = -0.31", "to": "self_esteem", "value": 0.30827664934906496}, {"color": "#e37e64", "from": "anxiety", "title": "r = 0.51", "to": "tt_social", "value": 0.5083719369483333}, {"color": "#eb9172", "from": "anxiety", "title": "r = 0.45", "to": "tt_achievement", "value": 0.4549880735107135}, {"color": "#3783bb", "from": "self_esteem", "title": "r = -0.67", "to": "tt_social", "value": 0.6650945596812508}, {"color": "#3e8cbf", "from": "self_esteem", "title": "r = -0.63", "to": "tt_achievement", "value": 0.6270484918916526}, {"color": "#6d0220", "from": "tt_social", "title": "r = 0.98", "to": "tt_achievement", "value": 0.9770985249077276}]);
+
+                  nodeColors = {};
+                  allNodes = nodes.get({ returnType: "Object" });
+                  for (nodeId in allNodes) {
+                    nodeColors[nodeId] = allNodes[nodeId].color;
+                  }
+                  allEdges = edges.get({ returnType: "Object" });
+                  // adding nodes and edges to the graph
+                  data = {nodes: nodes, edges: edges};
+
+                  var options = {
+    "configure": {
+        "enabled": true,
+        "filter": [
+            "physics"
+        ]
+    },
+    "edges": {
+        "color": {
+            "inherit": true
+        },
+        "smooth": {
+            "enabled": true,
+            "type": "dynamic"
+        }
+    },
+    "interaction": {
+        "dragNodes": true,
+        "hideEdgesOnDrag": false,
+        "hideNodesOnDrag": false
+    },
+    "physics": {
+        "barnesHut": {
+            "avoidOverlap": 0,
+            "centralGravity": 0.3,
+            "damping": 0.09,
+            "gravitationalConstant": -80000,
+            "springConstant": 0.001,
+            "springLength": 250
+        },
+        "enabled": true,
+        "forceAtlas2Based": {
+            "avoidOverlap": 0,
+            "centralGravity": 0.01,
+            "damping": 0.4,
+            "gravitationalConstant": -50,
+            "springConstant": 0.08,
+            "springLength": 100
+        },
+        "solver": "forceAtlas2Based",
+        "stabilization": {
+            "enabled": true,
+            "fit": true,
+            "iterations": 1000,
+            "onlyDynamicEdges": false,
+            "updateInterval": 50
+        }
+    }
+};
+
+                  
+
+
+                  
+                  // if this network requires displaying the configure window,
+                  // put it in its div
+                  options.configure["container"] = document.getElementById("config");
+                  
+
+                  network = new vis.Network(container, data, options);
+
+                  
+
+                  
+
+                  
+
+
+                  
+
+                  return network;
+
+              }
+              drawGraph();
+        </script>
+    </body>
+</html>

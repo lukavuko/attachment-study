@@ -1,0 +1,667 @@
+x,y,mod,n,message,p,fvalue,params,pvalues,aic,bic,cov_type,summary,model,padj
+rolerev,n_attempts,ecr_avoidant,60,,1.3716728629408126e-40,4.706147190286022e+26,"Intercept                            -1.807770
+C(ecr_avoidant)[T.-0.981]             1.807770
+C(ecr_avoidant)[T.-0.944]             0.425853
+C(ecr_avoidant)[T.-0.852]            -0.329143
+C(ecr_avoidant)[T.-0.833]             2.436355
+C(ecr_avoidant)[T.-0.815]            -0.170775
+C(ecr_avoidant)[T.-0.796]            -0.554900
+C(ecr_avoidant)[T.-0.778]             0.881248
+C(ecr_avoidant)[T.-0.741]             0.337161
+C(ecr_avoidant)[T.-0.704]             1.807770
+C(ecr_avoidant)[T.-0.685]            -1.804990
+C(ecr_avoidant)[T.-0.667]             1.067031
+C(ecr_avoidant)[T.-0.63]              2.807770
+C(ecr_avoidant)[T.-0.611]             0.973991
+C(ecr_avoidant)[T.-0.574]             1.807770
+C(ecr_avoidant)[T.-0.556]             1.439803
+C(ecr_avoidant)[T.-0.537]             1.807770
+C(ecr_avoidant)[T.-0.519]             0.425853
+C(ecr_avoidant)[T.-0.5]               1.462447
+C(ecr_avoidant)[T.-0.481]             2.436355
+C(ecr_avoidant)[T.-0.463]             1.346757
+C(ecr_avoidant)[T.-0.426]            -0.626847
+C(ecr_avoidant)[T.-0.407]             0.425853
+C(ecr_avoidant)[T.-0.37]              0.342676
+C(ecr_avoidant)[T.-0.315]            -1.081769
+C(ecr_avoidant)[T.-0.278]            -0.765607
+C(ecr_avoidant)[T.-0.259]            -0.406012
+C(ecr_avoidant)[T.-0.241]            -0.222086
+C(ecr_avoidant)[T.-0.222]            -2.192230
+C(ecr_avoidant)[T.-0.185]           -13.192230
+C(ecr_avoidant)[T.-0.148]            -0.002591
+C(ecr_avoidant)[T.-0.137]            -0.170775
+C(ecr_avoidant)[T.-0.074]             0.913794
+C(ecr_avoidant)[T.-0.019]             0.697104
+C(ecr_avoidant)[T.0.0]                1.807770
+C(ecr_avoidant)[T.0.02]              -0.765607
+C(ecr_avoidant)[T.0.056]             -1.022086
+C(ecr_avoidant)[T.0.074]              1.439803
+C(ecr_avoidant)[T.0.111]             -1.250182
+C(ecr_avoidant)[T.0.167]              1.807770
+C(ecr_avoidant)[T.0.185]             -0.006588
+C(ecr_avoidant)[T.0.204]              0.162919
+C(ecr_avoidant)[T.0.222]             -0.329143
+C(ecr_avoidant)[T.0.333]             -5.374048
+C(ecr_avoidant)[T.0.426]             -1.539062
+C(ecr_avoidant)[T.0.667]             -1.022086
+rolerev                               6.170756
+rolerev:C(ecr_avoidant)[T.-0.981]    -6.170756
+rolerev:C(ecr_avoidant)[T.-0.944]     0.093938
+rolerev:C(ecr_avoidant)[T.-0.852]    -0.116168
+rolerev:C(ecr_avoidant)[T.-0.833]     0.143315
+rolerev:C(ecr_avoidant)[T.-0.815]    -0.055251
+rolerev:C(ecr_avoidant)[T.-0.796]    -0.220328
+rolerev:C(ecr_avoidant)[T.-0.778]     0.129595
+rolerev:C(ecr_avoidant)[T.-0.741]     0.079332
+rolerev:C(ecr_avoidant)[T.-0.704]    -6.170756
+rolerev:C(ecr_avoidant)[T.-0.685]    -1.353742
+rolerev:C(ecr_avoidant)[T.-0.667]     0.125533
+rolerev:C(ecr_avoidant)[T.-0.63]     -6.170756
+rolerev:C(ecr_avoidant)[T.-0.611]     0.128911
+rolerev:C(ecr_avoidant)[T.-0.574]    -6.170756
+rolerev:C(ecr_avoidant)[T.-0.556]     0.084694
+rolerev:C(ecr_avoidant)[T.-0.537]    -6.170756
+rolerev:C(ecr_avoidant)[T.-0.519]     0.093938
+rolerev:C(ecr_avoidant)[T.-0.5]      -4.213922
+rolerev:C(ecr_avoidant)[T.-0.481]     0.143315
+rolerev:C(ecr_avoidant)[T.-0.463]     0.099026
+rolerev:C(ecr_avoidant)[T.-0.426]    -0.258114
+rolerev:C(ecr_avoidant)[T.-0.407]     0.093938
+rolerev:C(ecr_avoidant)[T.-0.37]      0.080315
+rolerev:C(ecr_avoidant)[T.-0.315]    -0.556793
+rolerev:C(ecr_avoidant)[T.-0.278]    -0.337768
+rolerev:C(ecr_avoidant)[T.-0.259]    -0.149269
+rolerev:C(ecr_avoidant)[T.-0.241]    -0.111043
+rolerev:C(ecr_avoidant)[T.-0.222]     8.940355
+rolerev:C(ecr_avoidant)[T.-0.185]    27.829244
+rolerev:C(ecr_avoidant)[T.-0.148]    -0.001600
+rolerev:C(ecr_avoidant)[T.-0.137]    -0.055251
+rolerev:C(ecr_avoidant)[T.-0.074]     0.268763
+rolerev:C(ecr_avoidant)[T.-0.019]     0.123018
+rolerev:C(ecr_avoidant)[T.0.0]       -6.170756
+rolerev:C(ecr_avoidant)[T.0.02]      -0.337768
+rolerev:C(ecr_avoidant)[T.0.056]     -0.511043
+rolerev:C(ecr_avoidant)[T.0.074]      0.084694
+rolerev:C(ecr_avoidant)[T.0.111]     -0.698631
+rolerev:C(ecr_avoidant)[T.0.167]     -6.170756
+rolerev:C(ecr_avoidant)[T.0.185]     -0.001938
+rolerev:C(ecr_avoidant)[T.0.204]      0.043126
+rolerev:C(ecr_avoidant)[T.0.222]     -0.116168
+rolerev:C(ecr_avoidant)[T.0.333]     21.647426
+rolerev:C(ecr_avoidant)[T.0.426]     -1.403262
+rolerev:C(ecr_avoidant)[T.0.667]     -0.511043
+dtype: float64","Intercept                            1.720535e-39
+C(ecr_avoidant)[T.-0.981]            9.381285e-38
+C(ecr_avoidant)[T.-0.944]            7.687984e-38
+C(ecr_avoidant)[T.-0.852]            9.140481e-38
+C(ecr_avoidant)[T.-0.833]            7.399544e-40
+C(ecr_avoidant)[T.-0.815]            7.531702e-37
+C(ecr_avoidant)[T.-0.796]            1.535856e-38
+C(ecr_avoidant)[T.-0.778]            1.159283e-38
+C(ecr_avoidant)[T.-0.741]            1.455900e-37
+C(ecr_avoidant)[T.-0.704]            2.270900e-39
+C(ecr_avoidant)[T.-0.685]            8.311323e-41
+C(ecr_avoidant)[T.-0.667]            7.259842e-39
+C(ecr_avoidant)[T.-0.63]             6.784547e-40
+C(ecr_avoidant)[T.-0.611]            9.060064e-39
+C(ecr_avoidant)[T.-0.574]            4.837954e-39
+C(ecr_avoidant)[T.-0.556]            3.585233e-39
+C(ecr_avoidant)[T.-0.537]            3.079030e-39
+C(ecr_avoidant)[T.-0.519]            7.687984e-38
+C(ecr_avoidant)[T.-0.5]              4.680141e-39
+C(ecr_avoidant)[T.-0.481]            7.399544e-40
+C(ecr_avoidant)[T.-0.463]            4.183916e-39
+C(ecr_avoidant)[T.-0.426]            9.898787e-39
+C(ecr_avoidant)[T.-0.407]            7.687984e-38
+C(ecr_avoidant)[T.-0.37]             1.392181e-37
+C(ecr_avoidant)[T.-0.315]            1.141470e-39
+C(ecr_avoidant)[T.-0.278]            4.683707e-39
+C(ecr_avoidant)[T.-0.259]            4.533574e-38
+C(ecr_avoidant)[T.-0.241]            1.048780e-37
+C(ecr_avoidant)[T.-0.222]            4.329413e-39
+C(ecr_avoidant)[T.-0.185]            2.463221e-39
+C(ecr_avoidant)[T.-0.148]            4.982921e-32
+C(ecr_avoidant)[T.-0.137]            7.531702e-37
+C(ecr_avoidant)[T.-0.074]            5.636733e-39
+C(ecr_avoidant)[T.-0.019]            2.094406e-38
+C(ecr_avoidant)[T.0.0]               2.222422e-39
+C(ecr_avoidant)[T.0.02]              4.683707e-39
+C(ecr_avoidant)[T.0.056]             1.458665e-39
+C(ecr_avoidant)[T.0.074]             3.585233e-39
+C(ecr_avoidant)[T.0.111]             5.916788e-40
+C(ecr_avoidant)[T.0.167]             3.911690e-39
+C(ecr_avoidant)[T.0.185]             1.504274e-32
+C(ecr_avoidant)[T.0.204]             1.135555e-36
+C(ecr_avoidant)[T.0.222]             7.321765e-38
+C(ecr_avoidant)[T.0.333]             1.361582e-40
+C(ecr_avoidant)[T.0.426]             8.383850e-41
+C(ecr_avoidant)[T.0.667]             1.458665e-39
+rolerev                              5.979263e-41
+rolerev:C(ecr_avoidant)[T.-0.981]    2.938893e-37
+rolerev:C(ecr_avoidant)[T.-0.944]    7.687984e-38
+rolerev:C(ecr_avoidant)[T.-0.852]    9.140481e-38
+rolerev:C(ecr_avoidant)[T.-0.833]    7.399544e-40
+rolerev:C(ecr_avoidant)[T.-0.815]    7.531702e-37
+rolerev:C(ecr_avoidant)[T.-0.796]    1.535856e-38
+rolerev:C(ecr_avoidant)[T.-0.778]    1.159283e-38
+rolerev:C(ecr_avoidant)[T.-0.741]    1.455900e-37
+rolerev:C(ecr_avoidant)[T.-0.704]    1.108432e-40
+rolerev:C(ecr_avoidant)[T.-0.685]    8.311323e-41
+rolerev:C(ecr_avoidant)[T.-0.667]    7.259842e-39
+rolerev:C(ecr_avoidant)[T.-0.63]     9.060636e-40
+rolerev:C(ecr_avoidant)[T.-0.611]    9.060064e-39
+rolerev:C(ecr_avoidant)[T.-0.574]    2.637826e-39
+rolerev:C(ecr_avoidant)[T.-0.556]    3.585233e-39
+rolerev:C(ecr_avoidant)[T.-0.537]    8.998587e-40
+rolerev:C(ecr_avoidant)[T.-0.519]    7.687984e-38
+rolerev:C(ecr_avoidant)[T.-0.5]      5.085015e-40
+rolerev:C(ecr_avoidant)[T.-0.481]    7.399544e-40
+rolerev:C(ecr_avoidant)[T.-0.463]    4.183916e-39
+rolerev:C(ecr_avoidant)[T.-0.426]    9.898787e-39
+rolerev:C(ecr_avoidant)[T.-0.407]    7.687984e-38
+rolerev:C(ecr_avoidant)[T.-0.37]     1.392181e-37
+rolerev:C(ecr_avoidant)[T.-0.315]    1.141470e-39
+rolerev:C(ecr_avoidant)[T.-0.278]    4.683707e-39
+rolerev:C(ecr_avoidant)[T.-0.259]    4.533574e-38
+rolerev:C(ecr_avoidant)[T.-0.241]    1.048780e-37
+rolerev:C(ecr_avoidant)[T.-0.222]    1.158011e-39
+rolerev:C(ecr_avoidant)[T.-0.185]    3.140949e-39
+rolerev:C(ecr_avoidant)[T.-0.148]    4.982921e-32
+rolerev:C(ecr_avoidant)[T.-0.137]    7.531702e-37
+rolerev:C(ecr_avoidant)[T.-0.074]    5.636733e-39
+rolerev:C(ecr_avoidant)[T.-0.019]    2.094406e-38
+rolerev:C(ecr_avoidant)[T.0.0]       3.105256e-40
+rolerev:C(ecr_avoidant)[T.0.02]      4.683707e-39
+rolerev:C(ecr_avoidant)[T.0.056]     1.458665e-39
+rolerev:C(ecr_avoidant)[T.0.074]     3.585233e-39
+rolerev:C(ecr_avoidant)[T.0.111]     5.916788e-40
+rolerev:C(ecr_avoidant)[T.0.167]     8.976295e-40
+rolerev:C(ecr_avoidant)[T.0.185]     1.504274e-32
+rolerev:C(ecr_avoidant)[T.0.204]     1.135555e-36
+rolerev:C(ecr_avoidant)[T.0.222]     7.321765e-38
+rolerev:C(ecr_avoidant)[T.0.333]     8.489760e-42
+rolerev:C(ecr_avoidant)[T.0.426]     8.383850e-41
+rolerev:C(ecr_avoidant)[T.0.667]     1.458665e-39
+dtype: float64",-3534.218165257929,-3414.840525211269,nonrobust,"                                 Results: Ordinary least squares
+=================================================================================================
+Model:                        OLS                        Adj. R-squared:               1.000     
+Dependent Variable:           n_attempts                 AIC:                          -3534.2182
+Date:                         2025-08-27 12:44           BIC:                          -3414.8405
+No. Observations:             60                         Log-Likelihood:               1824.1    
+Df Model:                     56                         F-statistic:                  4.706e+26 
+Df Residuals:                 3                          Prob (F-statistic):           1.37e-40  
+R-squared:                    1.000                      Scale:                        4.5906e-27
+-------------------------------------------------------------------------------------------------
+                                   Coef.   Std.Err.          t           P>|t|   [0.025   0.975] 
+-------------------------------------------------------------------------------------------------
+Intercept                          -1.8078   0.0000 -10862649828757.8438 0.0000  -1.8078  -1.8078
+C(ecr_avoidant)[T.-0.981]           1.8078   0.0000   2864636211157.1909 0.0000   1.8078   1.8078
+C(ecr_avoidant)[T.-0.944]           0.4259   0.0000   3061160397081.7466 0.0000   0.4259   0.4259
+C(ecr_avoidant)[T.-0.852]          -0.3291   0.0000  -2889574508779.1782 0.0000  -0.3291  -0.3291
+C(ecr_avoidant)[T.-0.833]           2.4364   0.0000  14390921220566.8594 0.0000   2.4364   2.4364
+C(ecr_avoidant)[T.-0.815]          -0.1708   0.0000  -1430625214645.2273 0.0000  -0.1708  -0.1708
+C(ecr_avoidant)[T.-0.796]          -0.5549   0.0000  -5236487947991.8467 0.0000  -0.5549  -0.5549
+C(ecr_avoidant)[T.-0.778]           0.8812   0.0000   5751225280702.9785 0.0000   0.8812   0.8812
+C(ecr_avoidant)[T.-0.741]           0.3372   0.0000   2474266102777.3916 0.0000   0.3372   0.3372
+C(ecr_avoidant)[T.-0.704]           1.8078   0.0000   9902790427485.0078 0.0000   1.8078   1.8078
+C(ecr_avoidant)[T.-0.685]          -1.8050   0.0000 -29826355439227.5625 0.0000  -1.8050  -1.8050
+C(ecr_avoidant)[T.-0.667]           1.0670   0.0000   6722247951530.0918 0.0000   1.0670   1.0670
+C(ecr_avoidant)[T.-0.63]            2.8078   0.0000  14813236906746.5879 0.0000   2.8078   2.8078
+C(ecr_avoidant)[T.-0.611]           0.9740   0.0000   6243764303048.7588 0.0000   0.9740   0.9740
+C(ecr_avoidant)[T.-0.574]           1.8078   0.0000   7696081580869.7246 0.0000   1.8078   1.8078
+C(ecr_avoidant)[T.-0.556]           1.4398   0.0000   8504545769964.6582 0.0000   1.4398   1.4398
+C(ecr_avoidant)[T.-0.537]           1.8078   0.0000   8947168016847.8613 0.0000   1.8078   1.8078
+C(ecr_avoidant)[T.-0.519]           0.4259   0.0000   3061160397081.7979 0.0000   0.4259   0.4259
+C(ecr_avoidant)[T.-0.5]             1.4624   0.0000   7781630191280.7959 0.0000   1.4624   1.4624
+C(ecr_avoidant)[T.-0.481]           2.4364   0.0000  14390921220566.8496 0.0000   2.4364   2.4364
+C(ecr_avoidant)[T.-0.463]           1.3468   0.0000   8077852939481.1045 0.0000   1.3468   1.3468
+C(ecr_avoidant)[T.-0.426]          -0.6268   0.0000  -6062190558329.5996 0.0000  -0.6268  -0.6268
+C(ecr_avoidant)[T.-0.407]           0.4259   0.0000   3061160397081.7134 0.0000   0.4259   0.4259
+C(ecr_avoidant)[T.-0.37]            0.3427   0.0000   2511453039436.9458 0.0000   0.3427   0.3427
+C(ecr_avoidant)[T.-0.315]          -1.0818   0.0000 -12454759777404.2266 0.0000  -1.0818  -1.0818
+C(ecr_avoidant)[T.-0.278]          -0.7656   0.0000  -7779655002037.3936 0.0000  -0.7656  -0.7656
+C(ecr_avoidant)[T.-0.259]          -0.4060   0.0000  -3650424218924.7554 0.0000  -0.4060  -0.4060
+C(ecr_avoidant)[T.-0.241]          -0.2221   0.0000  -2760125050133.7168 0.0000  -0.2221  -0.2221
+C(ecr_avoidant)[T.-0.222]          -2.1922   0.0000  -7986329750524.5928 0.0000  -2.1922  -2.1922
+C(ecr_avoidant)[T.-0.185]         -13.1922   0.0000  -9638048822130.1875 0.0000 -13.1922 -13.1922
+C(ecr_avoidant)[T.-0.148]          -0.0026   0.0000    -35372214692.6064 0.0000  -0.0026  -0.0026
+C(ecr_avoidant)[T.-0.137]          -0.1708   0.0000  -1430625214645.2397 0.0000  -0.1708  -0.1708
+C(ecr_avoidant)[T.-0.074]           0.9138   0.0000   7313878662687.7227 0.0000   0.9138   0.9138
+C(ecr_avoidant)[T.-0.019]           0.6971   0.0000   4722115598345.0830 0.0000   0.6971   0.6971
+C(ecr_avoidant)[T.0.0]              1.8078   0.0000   9974275987780.0254 0.0000   1.8078   1.8078
+C(ecr_avoidant)[T.0.02]            -0.7656   0.0000  -7779655002037.9600 0.0000  -0.7656  -0.7656
+C(ecr_avoidant)[T.0.056]           -1.0221   0.0000 -11477263527200.7969 0.0000  -1.0221  -1.0221
+C(ecr_avoidant)[T.0.074]            1.4398   0.0000   8504545769964.6172 0.0000   1.4398   1.4398
+C(ecr_avoidant)[T.0.111]           -1.2502   0.0000 -15504636267771.9844 0.0000  -1.2502  -1.2502
+C(ecr_avoidant)[T.0.167]            1.8078   0.0000   8261053668522.8184 0.0000   1.8078   1.8078
+C(ecr_avoidant)[T.0.185]           -0.0066   0.0000    -52728808667.4024 0.0000  -0.0066  -0.0066
+C(ecr_avoidant)[T.0.204]            0.1629   0.0000   1247635010116.2061 0.0000   0.1629   0.1629
+C(ecr_avoidant)[T.0.222]           -0.3291   0.0000  -3111369931424.5425 0.0000  -0.3291  -0.3291
+C(ecr_avoidant)[T.0.333]           -5.3740   0.0000 -25301268070731.3398 0.0000  -5.3740  -5.3740
+C(ecr_avoidant)[T.0.426]           -1.5391   0.0000 -29740099481567.5156 0.0000  -1.5391  -1.5391
+C(ecr_avoidant)[T.0.667]           -1.0221   0.0000 -11477263527200.3555 0.0000  -1.0221  -1.0221
+rolerev                             6.1708   0.0000  33286977848023.6484 0.0000   6.1708   6.1708
+rolerev:C(ecr_avoidant)[T.-0.981]  -6.1708   0.0000  -1957773053920.6145 0.0000  -6.1708  -6.1708
+rolerev:C(ecr_avoidant)[T.-0.944]   0.0939   0.0000   3061160397081.4048 0.0000   0.0939   0.0939
+rolerev:C(ecr_avoidant)[T.-0.852]  -0.1162   0.0000  -2889574508777.3335 0.0000  -0.1162  -0.1162
+rolerev:C(ecr_avoidant)[T.-0.833]   0.1433   0.0000  14390921220566.2695 0.0000   0.1433   0.1433
+rolerev:C(ecr_avoidant)[T.-0.815]  -0.0553   0.0000  -1430625214645.7817 0.0000  -0.0553  -0.0553
+rolerev:C(ecr_avoidant)[T.-0.796]  -0.2203   0.0000  -5236487947991.9414 0.0000  -0.2203  -0.2203
+rolerev:C(ecr_avoidant)[T.-0.778]   0.1296   0.0000   5751225280701.7822 0.0000   0.1296   0.1296
+rolerev:C(ecr_avoidant)[T.-0.741]   0.0793   0.0000   2474266102778.5249 0.0000   0.0793   0.0793
+rolerev:C(ecr_avoidant)[T.-0.704]  -6.1708   0.0000 -27096958225794.6094 0.0000  -6.1708  -6.1708
+rolerev:C(ecr_avoidant)[T.-0.685]  -1.3537   0.0000 -29826355439228.0703 0.0000  -1.3537  -1.3537
+rolerev:C(ecr_avoidant)[T.-0.667]   0.1255   0.0000   6722247951529.8643 0.0000   0.1255   0.1255
+rolerev:C(ecr_avoidant)[T.-0.63]   -6.1708   0.0000 -13451499181832.5000 0.0000  -6.1708  -6.1708
+rolerev:C(ecr_avoidant)[T.-0.611]   0.1289   0.0000   6243764303049.9756 0.0000   0.1289   0.1289
+rolerev:C(ecr_avoidant)[T.-0.574]  -6.1708   0.0000  -9420520277286.3320 0.0000  -6.1708  -6.1708
+rolerev:C(ecr_avoidant)[T.-0.556]   0.0847   0.0000   8504545769963.8174 0.0000   0.0847   0.0847
+rolerev:C(ecr_avoidant)[T.-0.537]  -6.1708   0.0000 -13482346023302.4082 0.0000  -6.1708  -6.1708
+rolerev:C(ecr_avoidant)[T.-0.519]   0.0939   0.0000   3061160397080.7964 0.0000   0.0939   0.0939
+rolerev:C(ecr_avoidant)[T.-0.5]    -4.2139   0.0000 -16307704297399.8652 0.0000  -4.2139  -4.2139
+rolerev:C(ecr_avoidant)[T.-0.481]   0.1433   0.0000  14390921220567.0234 0.0000   0.1433   0.1433
+rolerev:C(ecr_avoidant)[T.-0.463]   0.0990   0.0000   8077852939480.4707 0.0000   0.0990   0.0990
+rolerev:C(ecr_avoidant)[T.-0.426]  -0.2581   0.0000  -6062190558333.3643 0.0000  -0.2581  -0.2581
+rolerev:C(ecr_avoidant)[T.-0.407]   0.0939   0.0000   3061160397082.7925 0.0000   0.0939   0.0939
+rolerev:C(ecr_avoidant)[T.-0.37]    0.0803   0.0000   2511453039437.9521 0.0000   0.0803   0.0803
+rolerev:C(ecr_avoidant)[T.-0.315]  -0.5568   0.0000 -12454759777401.7051 0.0000  -0.5568  -0.5568
+rolerev:C(ecr_avoidant)[T.-0.278]  -0.3378   0.0000  -7779655002040.9600 0.0000  -0.3378  -0.3378
+rolerev:C(ecr_avoidant)[T.-0.259]  -0.1493   0.0000  -3650424218922.8735 0.0000  -0.1493  -0.1493
+rolerev:C(ecr_avoidant)[T.-0.241]  -0.1110   0.0000  -2760125050135.4224 0.0000  -0.1110  -0.1110
+rolerev:C(ecr_avoidant)[T.-0.222]   8.9404   0.0000  12395175087838.7461 0.0000   8.9404   8.9404
+rolerev:C(ecr_avoidant)[T.-0.185]  27.8292   0.0000   8887984432394.0176 0.0000  27.8292  27.8292
+rolerev:C(ecr_avoidant)[T.-0.148]  -0.0016   0.0000    -35372214690.4673 0.0000  -0.0016  -0.0016
+rolerev:C(ecr_avoidant)[T.-0.137]  -0.0553   0.0000  -1430625214645.6738 0.0000  -0.0553  -0.0553
+rolerev:C(ecr_avoidant)[T.-0.074]   0.2688   0.0000   7313878662686.8984 0.0000   0.2688   0.2688
+rolerev:C(ecr_avoidant)[T.-0.019]   0.1230   0.0000   4722115598345.1338 0.0000   0.1230   0.1230
+rolerev:C(ecr_avoidant)[T.0.0]     -6.1708   0.0000 -19221669496640.7148 0.0000  -6.1708  -6.1708
+rolerev:C(ecr_avoidant)[T.0.02]    -0.3378   0.0000  -7779655002037.5645 0.0000  -0.3378  -0.3378
+rolerev:C(ecr_avoidant)[T.0.056]   -0.5110   0.0000 -11477263527200.6211 0.0000  -0.5110  -0.5110
+rolerev:C(ecr_avoidant)[T.0.074]    0.0847   0.0000   8504545769965.6260 0.0000   0.0847   0.0847
+rolerev:C(ecr_avoidant)[T.0.111]   -0.6986   0.0000 -15504636267771.2148 0.0000  -0.6986  -0.6986
+rolerev:C(ecr_avoidant)[T.0.167]   -6.1708   0.0000 -13493497922281.5273 0.0000  -6.1708  -6.1708
+rolerev:C(ecr_avoidant)[T.0.185]   -0.0019   0.0000    -52728808667.2520 0.0000  -0.0019  -0.0019
+rolerev:C(ecr_avoidant)[T.0.204]    0.0431   0.0000   1247635010117.5403 0.0000   0.0431   0.0431
+rolerev:C(ecr_avoidant)[T.0.222]   -0.1162   0.0000  -3111369931425.9473 0.0000  -0.1162  -0.1162
+rolerev:C(ecr_avoidant)[T.0.333]   21.6474   0.0000  63805547185139.7109 0.0000  21.6474  21.6474
+rolerev:C(ecr_avoidant)[T.0.426]   -1.4033   0.0000 -29740099481566.8398 0.0000  -1.4033  -1.4033
+rolerev:C(ecr_avoidant)[T.0.667]   -0.5110   0.0000 -11477263527202.6289 0.0000  -0.5110  -0.5110
+-------------------------------------------------------------------------------------------------
+Omnibus:                      5.221              Durbin-Watson:                 0.165            
+Prob(Omnibus):                0.073              Jarque-Bera (JB):              4.277            
+Skew:                         0.611              Prob(JB):                      0.118            
+Kurtosis:                     3.464              Condition No.:                 31958053767593148
+=================================================================================================
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The input rank is higher than the number of observations.
+[3] The smallest eigenvalue is 6.76e-32. This might indicate that                there are strong
+multicollinearity problems or that the design                matrix is singular.",<statsmodels.regression.linear_model.RegressionResultsWrapper object at 0x000002E7A185E2D0>,6.584029742115901e-39
+sexab,n_attempts,ecr_avoidant,74,,0.0013521120644704242,21.420906200317965,"Intercept                          4.405548e-01
+C(ecr_avoidant)[T.-0.981]         -4.405548e-01
+C(ecr_avoidant)[T.-0.944]         -4.405548e-01
+C(ecr_avoidant)[T.-0.852]         -4.405548e-01
+C(ecr_avoidant)[T.-0.833]          5.594452e-01
+C(ecr_avoidant)[T.-0.815]         -4.405548e-01
+C(ecr_avoidant)[T.-0.796]         -4.405548e-01
+C(ecr_avoidant)[T.-0.778]         -4.405548e-01
+C(ecr_avoidant)[T.-0.741]         -4.405548e-01
+C(ecr_avoidant)[T.-0.704]         -4.405548e-01
+C(ecr_avoidant)[T.-0.685]         -4.405548e-01
+C(ecr_avoidant)[T.-0.667]         -1.947820e+00
+C(ecr_avoidant)[T.-0.63]           5.594452e-01
+C(ecr_avoidant)[T.-0.611]         -4.405548e-01
+C(ecr_avoidant)[T.-0.574]         -4.405548e-01
+C(ecr_avoidant)[T.-0.556]         -4.405548e-01
+C(ecr_avoidant)[T.-0.537]         -4.405548e-01
+C(ecr_avoidant)[T.-0.519]         -2.000000e+00
+C(ecr_avoidant)[T.-0.5]           -4.405548e-01
+C(ecr_avoidant)[T.-0.481]         -1.500000e+00
+C(ecr_avoidant)[T.-0.463]         -1.464333e+00
+C(ecr_avoidant)[T.-0.426]         -4.405548e-01
+C(ecr_avoidant)[T.-0.407]         -1.464333e+00
+C(ecr_avoidant)[T.-0.37]          -2.000000e+00
+C(ecr_avoidant)[T.-0.353]          2.559445e+00
+C(ecr_avoidant)[T.-0.315]         -1.464333e+00
+C(ecr_avoidant)[T.-0.278]         -4.405548e-01
+C(ecr_avoidant)[T.-0.259]         -4.405548e-01
+C(ecr_avoidant)[T.-0.241]          5.594452e-01
+C(ecr_avoidant)[T.-0.222]         -4.405548e-01
+C(ecr_avoidant)[T.-0.185]          5.594452e-01
+C(ecr_avoidant)[T.-0.148]          1.559445e+00
+C(ecr_avoidant)[T.-0.137]         -4.405548e-01
+C(ecr_avoidant)[T.-0.093]         -5.000000e-01
+C(ecr_avoidant)[T.-0.074]          5.594452e-01
+C(ecr_avoidant)[T.-0.019]         -4.405548e-01
+C(ecr_avoidant)[T.0.0]            -4.405548e-01
+C(ecr_avoidant)[T.0.02]           -2.000000e+00
+C(ecr_avoidant)[T.0.056]          -4.405548e-01
+C(ecr_avoidant)[T.0.074]          -1.464333e+00
+C(ecr_avoidant)[T.0.111]          -4.405548e-01
+C(ecr_avoidant)[T.0.13]           -4.405548e-01
+C(ecr_avoidant)[T.0.167]          -4.405548e-01
+C(ecr_avoidant)[T.0.185]          -4.405548e-01
+C(ecr_avoidant)[T.0.204]          -1.947820e+00
+C(ecr_avoidant)[T.0.222]           1.559445e+00
+C(ecr_avoidant)[T.0.278]          -2.000000e+00
+C(ecr_avoidant)[T.0.333]           5.944518e-02
+C(ecr_avoidant)[T.0.37]           -4.405548e-01
+C(ecr_avoidant)[T.0.426]           5.594452e-01
+C(ecr_avoidant)[T.0.451]          -4.405548e-01
+C(ecr_avoidant)[T.0.463]          -1.947820e+00
+C(ecr_avoidant)[T.0.519]          -1.464333e+00
+C(ecr_avoidant)[T.0.63]            1.559445e+00
+C(ecr_avoidant)[T.0.667]          -4.405548e-01
+C(ecr_avoidant)[T.0.685]          -4.405548e-01
+C(ecr_avoidant)[T.0.852]          -4.405548e-01
+sexab                              3.559445e+00
+sexab:C(ecr_avoidant)[T.-0.981]   -3.559445e+00
+sexab:C(ecr_avoidant)[T.-0.944]    3.752862e-16
+sexab:C(ecr_avoidant)[T.-0.852]    6.223343e-17
+sexab:C(ecr_avoidant)[T.-0.833]    5.257010e-17
+sexab:C(ecr_avoidant)[T.-0.815]   -4.001124e-17
+sexab:C(ecr_avoidant)[T.-0.796]    3.528241e-17
+sexab:C(ecr_avoidant)[T.-0.778]    1.252364e-16
+sexab:C(ecr_avoidant)[T.-0.741]   -3.177127e-17
+sexab:C(ecr_avoidant)[T.-0.704]   -3.559445e+00
+sexab:C(ecr_avoidant)[T.-0.685]    2.908416e-16
+sexab:C(ecr_avoidant)[T.-0.667]   -1.298547e+00
+sexab:C(ecr_avoidant)[T.-0.63]     1.075480e-16
+sexab:C(ecr_avoidant)[T.-0.611]   -1.383788e-18
+sexab:C(ecr_avoidant)[T.-0.574]   -3.559445e+00
+sexab:C(ecr_avoidant)[T.-0.556]    7.759508e-18
+sexab:C(ecr_avoidant)[T.-0.537]   -3.559445e+00
+sexab:C(ecr_avoidant)[T.-0.519]   -2.000000e+00
+sexab:C(ecr_avoidant)[T.-0.5]     -2.559445e+00
+sexab:C(ecr_avoidant)[T.-0.481]   -1.500000e+00
+sexab:C(ecr_avoidant)[T.-0.463]   -4.881110e-01
+sexab:C(ecr_avoidant)[T.-0.426]    0.000000e+00
+sexab:C(ecr_avoidant)[T.-0.407]   -4.881110e-01
+sexab:C(ecr_avoidant)[T.-0.37]    -2.000000e+00
+sexab:C(ecr_avoidant)[T.-0.353]    0.000000e+00
+sexab:C(ecr_avoidant)[T.-0.315]   -4.881110e-01
+sexab:C(ecr_avoidant)[T.-0.278]    0.000000e+00
+sexab:C(ecr_avoidant)[T.-0.259]    0.000000e+00
+sexab:C(ecr_avoidant)[T.-0.241]   -3.559445e+00
+sexab:C(ecr_avoidant)[T.-0.222]   -1.559445e+00
+sexab:C(ecr_avoidant)[T.-0.185]   -5.059445e+00
+sexab:C(ecr_avoidant)[T.-0.148]    0.000000e+00
+sexab:C(ecr_avoidant)[T.-0.137]    0.000000e+00
+sexab:C(ecr_avoidant)[T.-0.093]   -5.000000e-01
+sexab:C(ecr_avoidant)[T.-0.074]    0.000000e+00
+sexab:C(ecr_avoidant)[T.-0.019]    0.000000e+00
+sexab:C(ecr_avoidant)[T.0.0]       0.000000e+00
+sexab:C(ecr_avoidant)[T.0.02]     -2.000000e+00
+sexab:C(ecr_avoidant)[T.0.056]     0.000000e+00
+sexab:C(ecr_avoidant)[T.0.074]    -4.881110e-01
+sexab:C(ecr_avoidant)[T.0.111]     0.000000e+00
+sexab:C(ecr_avoidant)[T.0.13]      0.000000e+00
+sexab:C(ecr_avoidant)[T.0.167]    -3.559445e+00
+sexab:C(ecr_avoidant)[T.0.185]     0.000000e+00
+sexab:C(ecr_avoidant)[T.0.204]    -1.298547e+00
+sexab:C(ecr_avoidant)[T.0.222]    -6.559445e+00
+sexab:C(ecr_avoidant)[T.0.278]    -2.000000e+00
+sexab:C(ecr_avoidant)[T.0.333]     2.494055e+01
+sexab:C(ecr_avoidant)[T.0.37]      0.000000e+00
+sexab:C(ecr_avoidant)[T.0.426]     0.000000e+00
+sexab:C(ecr_avoidant)[T.0.451]     0.000000e+00
+sexab:C(ecr_avoidant)[T.0.463]    -1.298547e+00
+sexab:C(ecr_avoidant)[T.0.519]    -4.881110e-01
+sexab:C(ecr_avoidant)[T.0.63]      0.000000e+00
+sexab:C(ecr_avoidant)[T.0.667]     0.000000e+00
+sexab:C(ecr_avoidant)[T.0.685]     5.440555e+00
+sexab:C(ecr_avoidant)[T.0.852]     0.000000e+00
+dtype: float64","Intercept                          0.005897
+C(ecr_avoidant)[T.-0.981]          0.223578
+C(ecr_avoidant)[T.-0.944]          0.233551
+C(ecr_avoidant)[T.-0.852]          0.233551
+C(ecr_avoidant)[T.-0.833]          0.146043
+C(ecr_avoidant)[T.-0.815]          0.233551
+C(ecr_avoidant)[T.-0.796]          0.233551
+C(ecr_avoidant)[T.-0.778]          0.233551
+C(ecr_avoidant)[T.-0.741]          0.233551
+C(ecr_avoidant)[T.-0.704]          0.223578
+C(ecr_avoidant)[T.-0.685]          0.233551
+C(ecr_avoidant)[T.-0.667]          0.000821
+C(ecr_avoidant)[T.-0.63]           0.066953
+C(ecr_avoidant)[T.-0.611]          0.233551
+C(ecr_avoidant)[T.-0.574]          0.223578
+C(ecr_avoidant)[T.-0.556]          0.233551
+C(ecr_avoidant)[T.-0.537]          0.112126
+C(ecr_avoidant)[T.-0.519]          0.000291
+C(ecr_avoidant)[T.-0.5]            0.226940
+C(ecr_avoidant)[T.-0.481]          0.001114
+C(ecr_avoidant)[T.-0.463]          0.005602
+C(ecr_avoidant)[T.-0.426]          0.233551
+C(ecr_avoidant)[T.-0.407]          0.005602
+C(ecr_avoidant)[T.-0.37]           0.000291
+C(ecr_avoidant)[T.-0.353]          0.000532
+C(ecr_avoidant)[T.-0.315]          0.005602
+C(ecr_avoidant)[T.-0.278]          0.233551
+C(ecr_avoidant)[T.-0.259]          0.233551
+C(ecr_avoidant)[T.-0.241]          0.305483
+C(ecr_avoidant)[T.-0.222]          0.226940
+C(ecr_avoidant)[T.-0.185]          0.138084
+C(ecr_avoidant)[T.-0.148]          0.004906
+C(ecr_avoidant)[T.-0.137]          0.233551
+C(ecr_avoidant)[T.-0.093]          0.075587
+C(ecr_avoidant)[T.-0.074]          0.146043
+C(ecr_avoidant)[T.-0.019]          0.233551
+C(ecr_avoidant)[T.0.0]             0.125587
+C(ecr_avoidant)[T.0.02]            0.000291
+C(ecr_avoidant)[T.0.056]           0.233551
+C(ecr_avoidant)[T.0.074]           0.005602
+C(ecr_avoidant)[T.0.111]           0.233551
+C(ecr_avoidant)[T.0.13]            0.233551
+C(ecr_avoidant)[T.0.167]           0.213261
+C(ecr_avoidant)[T.0.185]           0.233551
+C(ecr_avoidant)[T.0.204]           0.000821
+C(ecr_avoidant)[T.0.222]           0.004413
+C(ecr_avoidant)[T.0.278]           0.000291
+C(ecr_avoidant)[T.0.333]           0.805361
+C(ecr_avoidant)[T.0.37]            0.233551
+C(ecr_avoidant)[T.0.426]           0.146043
+C(ecr_avoidant)[T.0.451]           0.233551
+C(ecr_avoidant)[T.0.463]           0.000821
+C(ecr_avoidant)[T.0.519]           0.005602
+C(ecr_avoidant)[T.0.63]            0.004906
+C(ecr_avoidant)[T.0.667]           0.233551
+C(ecr_avoidant)[T.0.685]           0.213261
+C(ecr_avoidant)[T.0.852]           0.233551
+sexab                              0.000040
+sexab:C(ecr_avoidant)[T.-0.981]    0.003970
+sexab:C(ecr_avoidant)[T.-0.944]    0.001032
+sexab:C(ecr_avoidant)[T.-0.852]    0.312743
+sexab:C(ecr_avoidant)[T.-0.833]    0.466742
+sexab:C(ecr_avoidant)[T.-0.815]    0.655322
+sexab:C(ecr_avoidant)[T.-0.796]    0.494730
+sexab:C(ecr_avoidant)[T.-0.778]    0.156592
+sexab:C(ecr_avoidant)[T.-0.741]    0.491447
+sexab:C(ecr_avoidant)[T.-0.704]    0.003970
+sexab:C(ecr_avoidant)[T.-0.685]    0.020508
+sexab:C(ecr_avoidant)[T.-0.667]    0.000821
+sexab:C(ecr_avoidant)[T.-0.63]     0.029147
+sexab:C(ecr_avoidant)[T.-0.611]    0.967269
+sexab:C(ecr_avoidant)[T.-0.574]    0.003970
+sexab:C(ecr_avoidant)[T.-0.556]    0.417139
+sexab:C(ecr_avoidant)[T.-0.537]    0.028646
+sexab:C(ecr_avoidant)[T.-0.519]    0.000291
+sexab:C(ecr_avoidant)[T.-0.5]      0.004013
+sexab:C(ecr_avoidant)[T.-0.481]    0.001114
+sexab:C(ecr_avoidant)[T.-0.463]    0.005602
+sexab:C(ecr_avoidant)[T.-0.426]         NaN
+sexab:C(ecr_avoidant)[T.-0.407]    0.005602
+sexab:C(ecr_avoidant)[T.-0.37]     0.000291
+sexab:C(ecr_avoidant)[T.-0.353]         NaN
+sexab:C(ecr_avoidant)[T.-0.315]    0.005602
+sexab:C(ecr_avoidant)[T.-0.278]         NaN
+sexab:C(ecr_avoidant)[T.-0.259]         NaN
+sexab:C(ecr_avoidant)[T.-0.241]    0.003883
+sexab:C(ecr_avoidant)[T.-0.222]    0.028020
+sexab:C(ecr_avoidant)[T.-0.185]    0.000825
+sexab:C(ecr_avoidant)[T.-0.148]         NaN
+sexab:C(ecr_avoidant)[T.-0.137]         NaN
+sexab:C(ecr_avoidant)[T.-0.093]    0.075587
+sexab:C(ecr_avoidant)[T.-0.074]         NaN
+sexab:C(ecr_avoidant)[T.-0.019]         NaN
+sexab:C(ecr_avoidant)[T.0.0]            NaN
+sexab:C(ecr_avoidant)[T.0.02]      0.000291
+sexab:C(ecr_avoidant)[T.0.056]          NaN
+sexab:C(ecr_avoidant)[T.0.074]     0.005602
+sexab:C(ecr_avoidant)[T.0.111]          NaN
+sexab:C(ecr_avoidant)[T.0.13]           NaN
+sexab:C(ecr_avoidant)[T.0.167]     0.045158
+sexab:C(ecr_avoidant)[T.0.185]          NaN
+sexab:C(ecr_avoidant)[T.0.204]     0.000821
+sexab:C(ecr_avoidant)[T.0.222]     0.000135
+sexab:C(ecr_avoidant)[T.0.278]     0.000291
+sexab:C(ecr_avoidant)[T.0.333]     0.000004
+sexab:C(ecr_avoidant)[T.0.37]           NaN
+sexab:C(ecr_avoidant)[T.0.426]          NaN
+sexab:C(ecr_avoidant)[T.0.451]          NaN
+sexab:C(ecr_avoidant)[T.0.463]     0.000821
+sexab:C(ecr_avoidant)[T.0.519]     0.005602
+sexab:C(ecr_avoidant)[T.0.63]           NaN
+sexab:C(ecr_avoidant)[T.0.667]          NaN
+sexab:C(ecr_avoidant)[T.0.685]     0.009748
+sexab:C(ecr_avoidant)[T.0.852]          NaN
+dtype: float64",-21.79080534425293,137.1896860868348,nonrobust,"                        Results: Ordinary least squares
+================================================================================
+Model:                   OLS                   Adj. R-squared:          0.950   
+Dependent Variable:      n_attempts            AIC:                     -21.7908
+Date:                    2025-08-27 12:44      BIC:                     137.1897
+No. Observations:        74                    Log-Likelihood:          79.895  
+Df Model:                68                    F-statistic:             21.42   
+Df Residuals:            5                     Prob (F-statistic):      0.00135 
+R-squared:               0.997                 Scale:                   0.10000 
+--------------------------------------------------------------------------------
+                                 Coef.  Std.Err.    t     P>|t|   [0.025  0.975]
+--------------------------------------------------------------------------------
+Intercept                        0.4406   0.0960   4.5893 0.0059  0.1938  0.6873
+C(ecr_avoidant)[T.-0.981]       -0.4406   0.3172  -1.3888 0.2236 -1.2560  0.3749
+C(ecr_avoidant)[T.-0.944]       -0.4406   0.3252  -1.3546 0.2336 -1.2766  0.3955
+C(ecr_avoidant)[T.-0.852]       -0.4406   0.3252  -1.3546 0.2336 -1.2766  0.3955
+C(ecr_avoidant)[T.-0.833]        0.5594   0.3252   1.7201 0.1460 -0.2766  1.3955
+C(ecr_avoidant)[T.-0.815]       -0.4406   0.3252  -1.3546 0.2336 -1.2766  0.3955
+C(ecr_avoidant)[T.-0.796]       -0.4406   0.3252  -1.3546 0.2336 -1.2766  0.3955
+C(ecr_avoidant)[T.-0.778]       -0.4406   0.3252  -1.3546 0.2336 -1.2766  0.3955
+C(ecr_avoidant)[T.-0.741]       -0.4406   0.3252  -1.3546 0.2336 -1.2766  0.3955
+C(ecr_avoidant)[T.-0.704]       -0.4406   0.3172  -1.3888 0.2236 -1.2560  0.3749
+C(ecr_avoidant)[T.-0.685]       -0.4406   0.3252  -1.3546 0.2336 -1.2766  0.3955
+C(ecr_avoidant)[T.-0.667]       -1.9478   0.2717  -7.1693 0.0008 -2.6462 -1.2494
+C(ecr_avoidant)[T.-0.63]         0.5594   0.2398   2.3331 0.0670 -0.0569  1.1758
+C(ecr_avoidant)[T.-0.611]       -0.4406   0.3252  -1.3546 0.2336 -1.2766  0.3955
+C(ecr_avoidant)[T.-0.574]       -0.4406   0.3172  -1.3888 0.2236 -1.2560  0.3749
+C(ecr_avoidant)[T.-0.556]       -0.4406   0.3252  -1.3546 0.2336 -1.2766  0.3955
+C(ecr_avoidant)[T.-0.537]       -0.4406   0.2288  -1.9256 0.1121 -1.0287  0.1476
+C(ecr_avoidant)[T.-0.519]       -2.0000   0.2236  -8.9443 0.0003 -2.5748 -1.4252
+C(ecr_avoidant)[T.-0.5]         -0.4406   0.3199  -1.3771 0.2269 -1.2629  0.3818
+C(ecr_avoidant)[T.-0.481]       -1.5000   0.2236  -6.7082 0.0011 -2.0748 -0.9252
+C(ecr_avoidant)[T.-0.463]       -1.4643   0.3152  -4.6460 0.0056 -2.2745 -0.6541
+C(ecr_avoidant)[T.-0.426]       -0.4406   0.3252  -1.3546 0.2336 -1.2766  0.3955
+C(ecr_avoidant)[T.-0.407]       -1.4643   0.3152  -4.6460 0.0056 -2.2745 -0.6541
+C(ecr_avoidant)[T.-0.37]        -2.0000   0.2236  -8.9443 0.0003 -2.5748 -1.4252
+C(ecr_avoidant)[T.-0.353]        2.5594   0.3252   7.8694 0.0005  1.7234  3.3955
+C(ecr_avoidant)[T.-0.315]       -1.4643   0.3152  -4.6460 0.0056 -2.2745 -0.6541
+C(ecr_avoidant)[T.-0.278]       -0.4406   0.3252  -1.3546 0.2336 -1.2766  0.3955
+C(ecr_avoidant)[T.-0.259]       -0.4406   0.3252  -1.3546 0.2336 -1.2766  0.3955
+C(ecr_avoidant)[T.-0.241]        0.5594   0.4902   1.1412 0.3055 -0.7007  1.8196
+C(ecr_avoidant)[T.-0.222]       -0.4406   0.3199  -1.3771 0.2269 -1.2629  0.3818
+C(ecr_avoidant)[T.-0.185]        0.5594   0.3172   1.7636 0.1381 -0.2560  1.3749
+C(ecr_avoidant)[T.-0.148]        1.5594   0.3252   4.7948 0.0049  0.7234  2.3955
+C(ecr_avoidant)[T.-0.137]       -0.4406   0.3252  -1.3546 0.2336 -1.2766  0.3955
+C(ecr_avoidant)[T.-0.093]       -0.5000   0.2236  -2.2361 0.0756 -1.0748  0.0748
+C(ecr_avoidant)[T.-0.074]        0.5594   0.3252   1.7201 0.1460 -0.2766  1.3955
+C(ecr_avoidant)[T.-0.019]       -0.4406   0.3252  -1.3546 0.2336 -1.2766  0.3955
+C(ecr_avoidant)[T.0.0]          -0.4406   0.2398  -1.8373 0.1256 -1.0569  0.1758
+C(ecr_avoidant)[T.0.02]         -2.0000   0.2236  -8.9443 0.0003 -2.5748 -1.4252
+C(ecr_avoidant)[T.0.056]        -0.4406   0.3252  -1.3546 0.2336 -1.2766  0.3955
+C(ecr_avoidant)[T.0.074]        -1.4643   0.3152  -4.6460 0.0056 -2.2745 -0.6541
+C(ecr_avoidant)[T.0.111]        -0.4406   0.3252  -1.3546 0.2336 -1.2766  0.3955
+C(ecr_avoidant)[T.0.13]         -0.4406   0.3252  -1.3546 0.2336 -1.2766  0.3955
+C(ecr_avoidant)[T.0.167]        -0.4406   0.3090  -1.4258 0.2133 -1.2348  0.3537
+C(ecr_avoidant)[T.0.185]        -0.4406   0.3252  -1.3546 0.2336 -1.2766  0.3955
+C(ecr_avoidant)[T.0.204]        -1.9478   0.2717  -7.1693 0.0008 -2.6462 -1.2494
+C(ecr_avoidant)[T.0.222]         1.5594   0.3172   4.9160 0.0044  0.7440  2.3749
+C(ecr_avoidant)[T.0.278]        -2.0000   0.2236  -8.9443 0.0003 -2.5748 -1.4252
+C(ecr_avoidant)[T.0.333]         0.0594   0.2288   0.2598 0.8054 -0.5287  0.6476
+C(ecr_avoidant)[T.0.37]         -0.4406   0.3252  -1.3546 0.2336 -1.2766  0.3955
+C(ecr_avoidant)[T.0.426]         0.5594   0.3252   1.7201 0.1460 -0.2766  1.3955
+C(ecr_avoidant)[T.0.451]        -0.4406   0.3252  -1.3546 0.2336 -1.2766  0.3955
+C(ecr_avoidant)[T.0.463]        -1.9478   0.2717  -7.1693 0.0008 -2.6462 -1.2494
+C(ecr_avoidant)[T.0.519]        -1.4643   0.3152  -4.6460 0.0056 -2.2745 -0.6541
+C(ecr_avoidant)[T.0.63]          1.5594   0.3252   4.7948 0.0049  0.7234  2.3955
+C(ecr_avoidant)[T.0.667]        -0.4406   0.3252  -1.3546 0.2336 -1.2766  0.3955
+C(ecr_avoidant)[T.0.685]        -0.4406   0.3090  -1.4258 0.2133 -1.2348  0.3537
+C(ecr_avoidant)[T.0.852]        -0.4406   0.3252  -1.3546 0.2336 -1.2766  0.3955
+sexab                            3.5594   0.2638  13.4935 0.0000  2.8814  4.2375
+sexab:C(ecr_avoidant)[T.-0.981] -3.5594   0.7064  -5.0390 0.0040 -5.3753 -1.7436
+sexab:C(ecr_avoidant)[T.-0.944]  0.0000   0.0000   6.8221 0.0010  0.0000  0.0000
+sexab:C(ecr_avoidant)[T.-0.852]  0.0000   0.0000   1.1222 0.3127 -0.0000  0.0000
+sexab:C(ecr_avoidant)[T.-0.833]  0.0000   0.0000   0.7873 0.4667 -0.0000  0.0000
+sexab:C(ecr_avoidant)[T.-0.815] -0.0000   0.0000  -0.4742 0.6553 -0.0000  0.0000
+sexab:C(ecr_avoidant)[T.-0.796]  0.0000   0.0000   0.7361 0.4947 -0.0000  0.0000
+sexab:C(ecr_avoidant)[T.-0.778]  0.0000   0.0000   1.6660 0.1566 -0.0000  0.0000
+sexab:C(ecr_avoidant)[T.-0.741] -0.0000   0.0000  -0.7420 0.4914 -0.0000  0.0000
+sexab:C(ecr_avoidant)[T.-0.704] -3.5594   0.7064  -5.0390 0.0040 -5.3753 -1.7436
+sexab:C(ecr_avoidant)[T.-0.685]  0.0000   0.0000   3.3420 0.0205  0.0000  0.0000
+sexab:C(ecr_avoidant)[T.-0.667] -1.2985   0.1811  -7.1693 0.0008 -1.7641 -0.8329
+sexab:C(ecr_avoidant)[T.-0.63]   0.0000   0.0000   3.0280 0.0291  0.0000  0.0000
+sexab:C(ecr_avoidant)[T.-0.611] -0.0000   0.0000  -0.0431 0.9673 -0.0000  0.0000
+sexab:C(ecr_avoidant)[T.-0.574] -3.5594   0.7064  -5.0390 0.0040 -5.3753 -1.7436
+sexab:C(ecr_avoidant)[T.-0.556]  0.0000   0.0000   0.8841 0.4171 -0.0000  0.0000
+sexab:C(ecr_avoidant)[T.-0.537] -3.5594   1.1696  -3.0432 0.0286 -6.5661 -0.5528
+sexab:C(ecr_avoidant)[T.-0.519] -2.0000   0.2236  -8.9443 0.0003 -2.5748 -1.4252
+sexab:C(ecr_avoidant)[T.-0.5]   -2.5594   0.5092  -5.0264 0.0040 -3.8684 -1.2505
+sexab:C(ecr_avoidant)[T.-0.481] -1.5000   0.2236  -6.7082 0.0011 -2.0748 -0.9252
+sexab:C(ecr_avoidant)[T.-0.463] -0.4881   0.1051  -4.6460 0.0056 -0.7582 -0.2180
+sexab:C(ecr_avoidant)[T.-0.426]  0.0000   0.0000      nan    nan  0.0000  0.0000
+sexab:C(ecr_avoidant)[T.-0.407] -0.4881   0.1051  -4.6460 0.0056 -0.7582 -0.2180
+sexab:C(ecr_avoidant)[T.-0.37]  -2.0000   0.2236  -8.9443 0.0003 -2.5748 -1.4252
+sexab:C(ecr_avoidant)[T.-0.353]  0.0000   0.0000      nan    nan  0.0000  0.0000
+sexab:C(ecr_avoidant)[T.-0.315] -0.4881   0.1051  -4.6460 0.0056 -0.7582 -0.2180
+sexab:C(ecr_avoidant)[T.-0.278]  0.0000   0.0000      nan    nan  0.0000  0.0000
+sexab:C(ecr_avoidant)[T.-0.259]  0.0000   0.0000      nan    nan  0.0000  0.0000
+sexab:C(ecr_avoidant)[T.-0.241] -3.5594   0.7027  -5.0652 0.0039 -5.3659 -1.7530
+sexab:C(ecr_avoidant)[T.-0.222] -1.5594   0.5092  -3.0626 0.0280 -2.8684 -0.2505
+sexab:C(ecr_avoidant)[T.-0.185] -5.0594   0.7064  -7.1625 0.0008 -6.8753 -3.2436
+sexab:C(ecr_avoidant)[T.-0.148]  0.0000   0.0000      nan    nan  0.0000  0.0000
+sexab:C(ecr_avoidant)[T.-0.137]  0.0000   0.0000      nan    nan  0.0000  0.0000
+sexab:C(ecr_avoidant)[T.-0.093] -0.5000   0.2236  -2.2361 0.0756 -1.0748  0.0748
+sexab:C(ecr_avoidant)[T.-0.074]  0.0000   0.0000      nan    nan  0.0000  0.0000
+sexab:C(ecr_avoidant)[T.-0.019]  0.0000   0.0000      nan    nan  0.0000  0.0000
+sexab:C(ecr_avoidant)[T.0.0]     0.0000   0.0000      nan    nan  0.0000  0.0000
+sexab:C(ecr_avoidant)[T.0.02]   -2.0000   0.2236  -8.9443 0.0003 -2.5748 -1.4252
+sexab:C(ecr_avoidant)[T.0.056]   0.0000   0.0000      nan    nan  0.0000  0.0000
+sexab:C(ecr_avoidant)[T.0.074]  -0.4881   0.1051  -4.6460 0.0056 -0.7582 -0.2180
+sexab:C(ecr_avoidant)[T.0.111]   0.0000   0.0000      nan    nan  0.0000  0.0000
+sexab:C(ecr_avoidant)[T.0.13]    0.0000   0.0000      nan    nan  0.0000  0.0000
+sexab:C(ecr_avoidant)[T.0.167]  -3.5594   1.3407  -2.6549 0.0452 -7.0058 -0.1131
+sexab:C(ecr_avoidant)[T.0.185]   0.0000   0.0000      nan    nan  0.0000  0.0000
+sexab:C(ecr_avoidant)[T.0.204]  -1.2985   0.1811  -7.1693 0.0008 -1.7641 -0.8329
+sexab:C(ecr_avoidant)[T.0.222]  -6.5594   0.6248 -10.4989 0.0001 -8.1655 -4.9534
+sexab:C(ecr_avoidant)[T.0.278]  -2.0000   0.2236  -8.9443 0.0003 -2.5748 -1.4252
+sexab:C(ecr_avoidant)[T.0.333]  24.9406   1.1696  21.3232 0.0000 21.9339 27.9472
+sexab:C(ecr_avoidant)[T.0.37]    0.0000   0.0000      nan    nan  0.0000  0.0000
+sexab:C(ecr_avoidant)[T.0.426]   0.0000   0.0000      nan    nan  0.0000  0.0000
+sexab:C(ecr_avoidant)[T.0.451]   0.0000   0.0000      nan    nan  0.0000  0.0000
+sexab:C(ecr_avoidant)[T.0.463]  -1.2985   0.1811  -7.1693 0.0008 -1.7641 -0.8329
+sexab:C(ecr_avoidant)[T.0.519]  -0.4881   0.1051  -4.6460 0.0056 -0.7582 -0.2180
+sexab:C(ecr_avoidant)[T.0.63]    0.0000   0.0000      nan    nan  0.0000  0.0000
+sexab:C(ecr_avoidant)[T.0.667]   0.0000   0.0000      nan    nan  0.0000  0.0000
+sexab:C(ecr_avoidant)[T.0.685]   5.4406   1.3407   4.0580 0.0097  1.9942  8.8869
+sexab:C(ecr_avoidant)[T.0.852]   0.0000   0.0000      nan    nan  0.0000  0.0000
+--------------------------------------------------------------------------------
+Omnibus:               44.385        Durbin-Watson:           2.000             
+Prob(Omnibus):         0.000         Jarque-Bera (JB):        3564.333          
+Skew:                  0.000         Prob(JB):                0.000             
+Kurtosis:              37.000        Condition No.:           157134271870630080
+================================================================================
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly
+specified.
+[2] The input rank is higher than the number of observations.
+[3] The smallest eigenvalue is 3.3e-33. This might indicate that
+there are strong multicollinearity problems or that the design
+matrix is singular.",<statsmodels.regression.linear_model.RegressionResultsWrapper object at 0x000002E7ABF4B190>,0.03245068954729018

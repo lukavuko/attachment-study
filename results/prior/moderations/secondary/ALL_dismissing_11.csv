@@ -1,0 +1,683 @@
+x,y,mod,n,message,p,fvalue,params,pvalues,aic,bic,cov_type,summary,model,padj
+ceca_global,onset,dismissing,191,,4.1144551800330205e-05,3.6424390577949106,"Intercept                                          39.461991
+C(dismissing)[T.0.1666666666666666]               -19.871238
+C(dismissing)[T.0.3333333333333333]               -16.052866
+C(dismissing)[T.0.5]                               -6.898864
+C(dismissing)[T.0.6666666666666666]               -11.612902
+C(dismissing)[T.0.8333333333333334]               -12.910747
+C(dismissing)[T.1.0]                               -8.573742
+ceca_global                                       -37.353568
+ceca_global:C(dismissing)[T.0.1666666666666666]    39.212469
+ceca_global:C(dismissing)[T.0.3333333333333333]    31.161155
+ceca_global:C(dismissing)[T.0.5]                   -1.767509
+ceca_global:C(dismissing)[T.0.6666666666666666]    13.523867
+ceca_global:C(dismissing)[T.0.8333333333333334]     9.571201
+ceca_global:C(dismissing)[T.1.0]                   11.918368
+dtype: float64","Intercept                                          1.020131e-24
+C(dismissing)[T.0.1666666666666666]                1.598075e-04
+C(dismissing)[T.0.3333333333333333]                6.897401e-03
+C(dismissing)[T.0.5]                               2.608211e-01
+C(dismissing)[T.0.6666666666666666]                2.297889e-02
+C(dismissing)[T.0.8333333333333334]                8.492796e-03
+C(dismissing)[T.1.0]                               1.174177e-01
+ceca_global                                        1.613953e-03
+ceca_global:C(dismissing)[T.0.1666666666666666]    5.961786e-02
+ceca_global:C(dismissing)[T.0.3333333333333333]    1.760445e-01
+ceca_global:C(dismissing)[T.0.5]                   9.346374e-01
+ceca_global:C(dismissing)[T.0.6666666666666666]    4.402247e-01
+ceca_global:C(dismissing)[T.0.8333333333333334]    6.185193e-01
+ceca_global:C(dismissing)[T.1.0]                   4.663804e-01
+dtype: float64",1460.8924488990208,1506.4242768916736,nonrobust,"                                 Results: Ordinary least squares
+==================================================================================================
+Model:                          OLS                        Adj. R-squared:               0.153    
+Dependent Variable:             onset                      AIC:                          1460.8924
+Date:                           2025-08-27 12:44           BIC:                          1506.4243
+No. Observations:               191                        Log-Likelihood:               -716.45  
+Df Model:                       13                         F-statistic:                  3.642    
+Df Residuals:                   177                        Prob (F-statistic):           4.11e-05 
+R-squared:                      0.211                      Scale:                        114.47   
+--------------------------------------------------------------------------------------------------
+                                                 Coef.   Std.Err.    t    P>|t|   [0.025   0.975] 
+--------------------------------------------------------------------------------------------------
+Intercept                                        39.4620   3.2828 12.0207 0.0000  32.9834  45.9406
+C(dismissing)[T.0.1666666666666666]             -19.8712   5.1503 -3.8582 0.0002 -30.0352  -9.7073
+C(dismissing)[T.0.3333333333333333]             -16.0529   5.8720 -2.7338 0.0069 -27.6411  -4.4646
+C(dismissing)[T.0.5]                             -6.8989   6.1157 -1.1281 0.2608 -18.9679   5.1702
+C(dismissing)[T.0.6666666666666666]             -11.6129   5.0628 -2.2938 0.0230 -21.6041  -1.6217
+C(dismissing)[T.0.8333333333333334]             -12.9107   4.8507 -2.6616 0.0085 -22.4835  -3.3380
+C(dismissing)[T.1.0]                             -8.5737   5.4493 -1.5734 0.1174 -19.3276   2.1802
+ceca_global                                     -37.3536  11.6627 -3.2028 0.0016 -60.3695 -14.3376
+ceca_global:C(dismissing)[T.0.1666666666666666]  39.2125  20.6840  1.8958 0.0596  -1.6065  80.0315
+ceca_global:C(dismissing)[T.0.3333333333333333]  31.1612  22.9385  1.3585 0.1760 -14.1069  76.4293
+ceca_global:C(dismissing)[T.0.5]                 -1.7675  21.5213 -0.0821 0.9346 -44.2389  40.7039
+ceca_global:C(dismissing)[T.0.6666666666666666]  13.5239  17.4827  0.7736 0.4402 -20.9775  48.0252
+ceca_global:C(dismissing)[T.0.8333333333333334]   9.5712  19.1873  0.4988 0.6185 -28.2942  47.4366
+ceca_global:C(dismissing)[T.1.0]                 11.9184  16.3275  0.7300 0.4664 -20.3032  44.1399
+--------------------------------------------------------------------------------------------------
+Omnibus:                         31.970                  Durbin-Watson:                     2.166 
+Prob(Omnibus):                   0.000                   Jarque-Bera (JB):                  42.614
+Skew:                            1.043                   Prob(JB):                          0.000 
+Kurtosis:                        4.003                   Condition No.:                     50    
+==================================================================================================
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.",<statsmodels.regression.linear_model.RegressionResultsWrapper object at 0x000002E7A24F9A90>,0.00197493848641585
+pat_psychab,onset,dismissing,179,,0.00030278273565885743,3.1592092400926366,"Intercept                                          35.799902
+C(dismissing)[T.0.1666666666666666]               -17.308021
+C(dismissing)[T.0.3333333333333333]               -13.306080
+C(dismissing)[T.0.5]                              -10.617074
+C(dismissing)[T.0.6666666666666666]               -12.815183
+C(dismissing)[T.0.8333333333333334]               -11.159258
+C(dismissing)[T.1.0]                               -6.174488
+pat_psychab                                       -24.591711
+pat_psychab:C(dismissing)[T.0.1666666666666666]    36.401333
+pat_psychab:C(dismissing)[T.0.3333333333333333]    21.091850
+pat_psychab:C(dismissing)[T.0.5]                    7.635710
+pat_psychab:C(dismissing)[T.0.6666666666666666]    17.619906
+pat_psychab:C(dismissing)[T.0.8333333333333334]     5.448111
+pat_psychab:C(dismissing)[T.1.0]                   -1.215738
+dtype: float64","Intercept                                          3.304958e-28
+C(dismissing)[T.0.1666666666666666]                8.272541e-06
+C(dismissing)[T.0.3333333333333333]                4.608371e-03
+C(dismissing)[T.0.5]                               5.383502e-03
+C(dismissing)[T.0.6666666666666666]                6.133073e-04
+C(dismissing)[T.0.8333333333333334]                2.782036e-03
+C(dismissing)[T.1.0]                               2.009947e-01
+pat_psychab                                        1.613178e-02
+pat_psychab:C(dismissing)[T.0.1666666666666666]    1.099311e-02
+pat_psychab:C(dismissing)[T.0.3333333333333333]    4.369884e-01
+pat_psychab:C(dismissing)[T.0.5]                   6.100052e-01
+pat_psychab:C(dismissing)[T.0.6666666666666666]    1.861168e-01
+pat_psychab:C(dismissing)[T.0.8333333333333334]    6.965001e-01
+pat_psychab:C(dismissing)[T.1.0]                   9.320576e-01
+dtype: float64",1378.126487217698,1422.7498884994686,nonrobust,"                                 Results: Ordinary least squares
+=================================================================================================
+Model:                         OLS                        Adj. R-squared:               0.136    
+Dependent Variable:            onset                      AIC:                          1378.1265
+Date:                          2025-08-27 12:44           BIC:                          1422.7499
+No. Observations:              179                        Log-Likelihood:               -675.06  
+Df Model:                      13                         F-statistic:                  3.159    
+Df Residuals:                  165                        Prob (F-statistic):           0.000303 
+R-squared:                     0.199                      Scale:                        119.84   
+-------------------------------------------------------------------------------------------------
+                                                 Coef.   Std.Err.    t    P>|t|   [0.025   0.975]
+-------------------------------------------------------------------------------------------------
+Intercept                                        35.7999   2.6695 13.4109 0.0000  30.5292 41.0706
+C(dismissing)[T.0.1666666666666666]             -17.3080   3.7602 -4.6030 0.0000 -24.7323 -9.8838
+C(dismissing)[T.0.3333333333333333]             -13.3061   4.6323 -2.8725 0.0046 -22.4523 -4.1598
+C(dismissing)[T.0.5]                            -10.6171   3.7643 -2.8205 0.0054 -18.0494 -3.1847
+C(dismissing)[T.0.6666666666666666]             -12.8152   3.6689 -3.4929 0.0006 -20.0592 -5.5712
+C(dismissing)[T.0.8333333333333334]             -11.1593   3.6750 -3.0365 0.0028 -18.4153 -3.9032
+C(dismissing)[T.1.0]                             -6.1745   4.8094 -1.2838 0.2010 -15.6703  3.3213
+pat_psychab                                     -24.5917  10.1163 -2.4309 0.0161 -44.5657 -4.6177
+pat_psychab:C(dismissing)[T.0.1666666666666666]  36.4013  14.1530  2.5720 0.0110   8.4571 64.3456
+pat_psychab:C(dismissing)[T.0.3333333333333333]  21.0918  27.0692  0.7792 0.4370 -32.3548 74.5385
+pat_psychab:C(dismissing)[T.0.5]                  7.6357  14.9415  0.5110 0.6100 -21.8654 37.1368
+pat_psychab:C(dismissing)[T.0.6666666666666666]  17.6199  13.2712  1.3277 0.1861  -8.5833 43.8231
+pat_psychab:C(dismissing)[T.0.8333333333333334]   5.4481  13.9434  0.3907 0.6965 -22.0823 32.9786
+pat_psychab:C(dismissing)[T.1.0]                 -1.2157  14.2381 -0.0854 0.9321 -29.3280 26.8965
+-------------------------------------------------------------------------------------------------
+Omnibus:                        28.857                  Durbin-Watson:                     2.337 
+Prob(Omnibus):                  0.000                   Jarque-Bera (JB):                  37.113
+Skew:                           1.045                   Prob(JB):                          0.000 
+Kurtosis:                       3.778                   Condition No.:                     42    
+=================================================================================================
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.",<statsmodels.regression.linear_model.RegressionResultsWrapper object at 0x000002E7ABE52410>,0.007266785655812578
+pat_antipathy,onset,dismissing,187,,0.0006648321222473867,2.9470171565953485,"Intercept                                            36.882004
+C(dismissing)[T.0.1666666666666666]                 -19.469990
+C(dismissing)[T.0.3333333333333333]                 -12.861366
+C(dismissing)[T.0.5]                                 -5.646245
+C(dismissing)[T.0.6666666666666666]                 -12.484909
+C(dismissing)[T.0.8333333333333334]                 -13.392934
+C(dismissing)[T.1.0]                                -10.506037
+pat_antipathy                                       -16.993792
+pat_antipathy:C(dismissing)[T.0.1666666666666666]    25.238820
+pat_antipathy:C(dismissing)[T.0.3333333333333333]     9.499904
+pat_antipathy:C(dismissing)[T.0.5]                   -4.261481
+pat_antipathy:C(dismissing)[T.0.6666666666666666]     8.208968
+pat_antipathy:C(dismissing)[T.0.8333333333333334]     9.580577
+pat_antipathy:C(dismissing)[T.1.0]                    5.580309
+dtype: float64","Intercept                                            8.510643e-26
+C(dismissing)[T.0.1666666666666666]                  8.342495e-05
+C(dismissing)[T.0.3333333333333333]                  1.344009e-02
+C(dismissing)[T.0.5]                                 2.582954e-01
+C(dismissing)[T.0.6666666666666666]                  3.224982e-03
+C(dismissing)[T.0.8333333333333334]                  2.743340e-03
+C(dismissing)[T.1.0]                                 4.337182e-02
+pat_antipathy                                        8.066989e-03
+pat_antipathy:C(dismissing)[T.0.1666666666666666]    2.881839e-02
+pat_antipathy:C(dismissing)[T.0.3333333333333333]    5.093766e-01
+pat_antipathy:C(dismissing)[T.0.5]                   6.869106e-01
+pat_antipathy:C(dismissing)[T.0.6666666666666666]    3.879246e-01
+pat_antipathy:C(dismissing)[T.0.8333333333333334]    3.496481e-01
+pat_antipathy:C(dismissing)[T.1.0]                   6.019440e-01
+dtype: float64",1438.1648573209593,1483.4003779569234,nonrobust,"                                  Results: Ordinary least squares
+===================================================================================================
+Model:                         OLS                         Adj. R-squared:                0.120    
+Dependent Variable:            onset                       AIC:                           1438.1649
+Date:                          2025-08-27 12:44            BIC:                           1483.4004
+No. Observations:              187                         Log-Likelihood:                -705.08  
+Df Model:                      13                          F-statistic:                   2.947    
+Df Residuals:                  173                         Prob (F-statistic):            0.000665 
+R-squared:                     0.181                       Scale:                         119.21   
+---------------------------------------------------------------------------------------------------
+                                                   Coef.   Std.Err.    t    P>|t|   [0.025   0.975]
+---------------------------------------------------------------------------------------------------
+Intercept                                          36.8820   2.9641 12.4430 0.0000  31.0316 42.7324
+C(dismissing)[T.0.1666666666666666]               -19.4700   4.8312 -4.0300 0.0001 -29.0057 -9.9343
+C(dismissing)[T.0.3333333333333333]               -12.8614   5.1496 -2.4975 0.0134 -23.0255 -2.6972
+C(dismissing)[T.0.5]                               -5.6462   4.9783 -1.1342 0.2583 -15.4723  4.1799
+C(dismissing)[T.0.6666666666666666]               -12.4849   4.1795 -2.9872 0.0032 -20.7343 -4.2355
+C(dismissing)[T.0.8333333333333334]               -13.3929   4.4072 -3.0389 0.0027 -22.0918 -4.6941
+C(dismissing)[T.1.0]                              -10.5060   5.1625 -2.0351 0.0434 -20.6957 -0.3164
+pat_antipathy                                     -16.9938   6.3403 -2.6803 0.0081 -29.5081 -4.4795
+pat_antipathy:C(dismissing)[T.0.1666666666666666]  25.2388  11.4495  2.2044 0.0288   2.6402 47.8375
+pat_antipathy:C(dismissing)[T.0.3333333333333333]   9.4999  14.3681  0.6612 0.5094 -18.8595 37.8593
+pat_antipathy:C(dismissing)[T.0.5]                 -4.2615  10.5553 -0.4037 0.6869 -25.0952 16.5723
+pat_antipathy:C(dismissing)[T.0.6666666666666666]   8.2090   9.4839  0.8656 0.3879 -10.5101 26.9280
+pat_antipathy:C(dismissing)[T.0.8333333333333334]   9.5806  10.2159  0.9378 0.3496 -10.5832 29.7444
+pat_antipathy:C(dismissing)[T.1.0]                  5.5803  10.6786  0.5226 0.6019 -15.4969 26.6575
+---------------------------------------------------------------------------------------------------
+Omnibus:                          32.735                  Durbin-Watson:                     2.175 
+Prob(Omnibus):                    0.000                   Jarque-Bera (JB):                  44.014
+Skew:                             1.082                   Prob(JB):                          0.000 
+Kurtosis:                         3.984                   Condition No.:                     29    
+===================================================================================================
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.",<statsmodels.regression.linear_model.RegressionResultsWrapper object at 0x000002E7ABF075D0>,0.010637313955958187
+ceca_global,comorbid_dx,dismissing,196,,0.0020493981567256425,2.6482787197319135,"Intercept                                          1.039083
+C(dismissing)[T.0.1666666666666666]               -0.281550
+C(dismissing)[T.0.3333333333333333]               -1.323960
+C(dismissing)[T.0.5]                               0.282802
+C(dismissing)[T.0.6666666666666666]               -1.378888
+C(dismissing)[T.0.8333333333333334]                0.416429
+C(dismissing)[T.1.0]                               0.189609
+ceca_global                                        0.870592
+ceca_global:C(dismissing)[T.0.1666666666666666]    7.004196
+ceca_global:C(dismissing)[T.0.3333333333333333]    5.569660
+ceca_global:C(dismissing)[T.0.5]                   0.687650
+ceca_global:C(dismissing)[T.0.6666666666666666]    6.692677
+ceca_global:C(dismissing)[T.0.8333333333333334]    1.309808
+ceca_global:C(dismissing)[T.1.0]                   1.225081
+dtype: float64","Intercept                                          0.064132
+C(dismissing)[T.0.1666666666666666]                0.748057
+C(dismissing)[T.0.3333333333333333]                0.184871
+C(dismissing)[T.0.5]                               0.785841
+C(dismissing)[T.0.6666666666666666]                0.099575
+C(dismissing)[T.0.8333333333333334]                0.614040
+C(dismissing)[T.1.0]                               0.833881
+ceca_global                                        0.660987
+ceca_global:C(dismissing)[T.0.1666666666666666]    0.047789
+ceca_global:C(dismissing)[T.0.3333333333333333]    0.144678
+ceca_global:C(dismissing)[T.0.5]                   0.851066
+ceca_global:C(dismissing)[T.0.6666666666666666]    0.022751
+ceca_global:C(dismissing)[T.0.8333333333333334]    0.688370
+ceca_global:C(dismissing)[T.1.0]                   0.654887
+dtype: float64",804.0399574794345,849.9335627086617,nonrobust,"                                Results: Ordinary least squares
+===============================================================================================
+Model:                        OLS                        Adj. R-squared:               0.099   
+Dependent Variable:           comorbid_dx                AIC:                          804.0400
+Date:                         2025-08-27 12:44           BIC:                          849.9336
+No. Observations:             196                        Log-Likelihood:               -388.02 
+Df Model:                     13                         F-statistic:                  2.648   
+Df Residuals:                 182                        Prob (F-statistic):           0.00205 
+R-squared:                    0.159                      Scale:                        3.3056  
+-----------------------------------------------------------------------------------------------
+                                                 Coef.  Std.Err.    t    P>|t|   [0.025  0.975]
+-----------------------------------------------------------------------------------------------
+Intercept                                        1.0391   0.5579  1.8626 0.0641 -0.0616  2.1398
+C(dismissing)[T.0.1666666666666666]             -0.2816   0.8752 -0.3217 0.7481 -2.0084  1.4453
+C(dismissing)[T.0.3333333333333333]             -1.3240   0.9947 -1.3309 0.1849 -3.2867  0.6388
+C(dismissing)[T.0.5]                             0.2828   1.0393  0.2721 0.7858 -1.7678  2.3334
+C(dismissing)[T.0.6666666666666666]             -1.3789   0.8330 -1.6554 0.0996 -3.0224  0.2647
+C(dismissing)[T.0.8333333333333334]              0.4164   0.8243  0.5052 0.6140 -1.2100  2.0429
+C(dismissing)[T.1.0]                             0.1896   0.9028  0.2100 0.8339 -1.5917  1.9709
+ceca_global                                      0.8706   1.9819  0.4393 0.6610 -3.0399  4.7811
+ceca_global:C(dismissing)[T.0.1666666666666666]  7.0042   3.5149  1.9927 0.0478  0.0689 13.9394
+ceca_global:C(dismissing)[T.0.3333333333333333]  5.5697   3.8021  1.4649 0.1447 -1.9322 13.0716
+ceca_global:C(dismissing)[T.0.5]                 0.6876   3.6572  0.1880 0.8511 -6.5283  7.9036
+ceca_global:C(dismissing)[T.0.6666666666666666]  6.6927   2.9135  2.2971 0.0228  0.9440 12.4413
+ceca_global:C(dismissing)[T.0.8333333333333334]  1.3098   3.2606  0.4017 0.6884 -5.1236  7.7432
+ceca_global:C(dismissing)[T.1.0]                 1.2251   2.7363  0.4477 0.6549 -4.1738  6.6240
+-----------------------------------------------------------------------------------------------
+Omnibus:                        21.529                 Durbin-Watson:                    1.806 
+Prob(Omnibus):                  0.000                  Jarque-Bera (JB):                 25.259
+Skew:                           0.799                  Prob(JB):                         0.000 
+Kurtosis:                       3.733                  Condition No.:                    50    
+===============================================================================================
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.",<statsmodels.regression.linear_model.RegressionResultsWrapper object at 0x000002E7ABDE3550>,0.018879663944878902
+mat_antipathy,comorbid_dx,dismissing,195,,0.0023599579931098628,2.6125188623222204,"Intercept                                            1.184252
+C(dismissing)[T.0.1666666666666666]                 -0.100874
+C(dismissing)[T.0.3333333333333333]                 -1.290676
+C(dismissing)[T.0.5]                                 0.733774
+C(dismissing)[T.0.6666666666666666]                 -0.466069
+C(dismissing)[T.0.8333333333333334]                  0.370330
+C(dismissing)[T.1.0]                                 0.000498
+mat_antipathy                                        0.136782
+mat_antipathy:C(dismissing)[T.0.1666666666666666]    4.811882
+mat_antipathy:C(dismissing)[T.0.3333333333333333]    4.045923
+mat_antipathy:C(dismissing)[T.0.5]                  -0.777200
+mat_antipathy:C(dismissing)[T.0.6666666666666666]    2.708948
+mat_antipathy:C(dismissing)[T.0.8333333333333334]    1.129241
+mat_antipathy:C(dismissing)[T.1.0]                   1.582128
+dtype: float64","Intercept                                            0.032167
+C(dismissing)[T.0.1666666666666666]                  0.895620
+C(dismissing)[T.0.3333333333333333]                  0.126402
+C(dismissing)[T.0.5]                                 0.317393
+C(dismissing)[T.0.6666666666666666]                  0.513564
+C(dismissing)[T.0.8333333333333334]                  0.633786
+C(dismissing)[T.1.0]                                 0.999516
+mat_antipathy                                        0.910865
+mat_antipathy:C(dismissing)[T.0.1666666666666666]    0.020077
+mat_antipathy:C(dismissing)[T.0.3333333333333333]    0.047275
+mat_antipathy:C(dismissing)[T.0.5]                   0.653253
+mat_antipathy:C(dismissing)[T.0.6666666666666666]    0.097203
+mat_antipathy:C(dismissing)[T.0.8333333333333334]    0.587552
+mat_antipathy:C(dismissing)[T.1.0]                   0.343312
+dtype: float64",800.5259858619554,846.3479796818478,nonrobust,"                                Results: Ordinary least squares
+================================================================================================
+Model:                         OLS                        Adj. R-squared:               0.098   
+Dependent Variable:            comorbid_dx                AIC:                          800.5260
+Date:                          2025-08-27 12:44           BIC:                          846.3480
+No. Observations:              195                        Log-Likelihood:               -386.26 
+Df Model:                      13                         F-statistic:                  2.613   
+Df Residuals:                  181                        Prob (F-statistic):           0.00236 
+R-squared:                     0.158                      Scale:                        3.3145  
+------------------------------------------------------------------------------------------------
+                                                   Coef.  Std.Err.    t    P>|t|   [0.025 0.975]
+------------------------------------------------------------------------------------------------
+Intercept                                          1.1843   0.5485  2.1590 0.0322  0.1019 2.2666
+C(dismissing)[T.0.1666666666666666]               -0.1009   0.7678 -0.1314 0.8956 -1.6159 1.4141
+C(dismissing)[T.0.3333333333333333]               -1.2907   0.8405 -1.5355 0.1264 -2.9492 0.3679
+C(dismissing)[T.0.5]                               0.7338   0.7319  1.0026 0.3174 -0.7103 2.1779
+C(dismissing)[T.0.6666666666666666]               -0.4661   0.7120 -0.6546 0.5136 -1.8710 0.9388
+C(dismissing)[T.0.8333333333333334]                0.3703   0.7760  0.4772 0.6338 -1.1609 1.9015
+C(dismissing)[T.1.0]                               0.0005   0.8208  0.0006 0.9995 -1.6190 1.6200
+mat_antipathy                                      0.1368   1.2201  0.1121 0.9109 -2.2707 2.5443
+mat_antipathy:C(dismissing)[T.0.1666666666666666]  4.8119   2.0514  2.3457 0.0201  0.7641 8.8596
+mat_antipathy:C(dismissing)[T.0.3333333333333333]  4.0459   2.0256  1.9974 0.0473  0.0492 8.0427
+mat_antipathy:C(dismissing)[T.0.5]                -0.7772   1.7271 -0.4500 0.6533 -4.1851 2.6307
+mat_antipathy:C(dismissing)[T.0.6666666666666666]  2.7089   1.6248  1.6672 0.0972 -0.4971 5.9150
+mat_antipathy:C(dismissing)[T.0.8333333333333334]  1.1292   2.0783  0.5434 0.5876 -2.9715 5.2300
+mat_antipathy:C(dismissing)[T.1.0]                 1.5821   1.6652  0.9501 0.3433 -1.7035 4.8678
+------------------------------------------------------------------------------------------------
+Omnibus:                         25.066                 Durbin-Watson:                    1.818 
+Prob(Omnibus):                   0.000                  Jarque-Bera (JB):                 30.410
+Skew:                            0.922                  Prob(JB):                         0.000 
+Kurtosis:                        3.584                  Condition No.:                    32    
+================================================================================================
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.",<statsmodels.regression.linear_model.RegressionResultsWrapper object at 0x000002E7ABE8B150>,0.018879663944878902
+pat_neglect,onset,dismissing,187,,0.004353145150804989,2.4581668897299376,"Intercept                                          37.295141
+C(dismissing)[T.0.1666666666666666]               -15.950089
+C(dismissing)[T.0.3333333333333333]               -16.967446
+C(dismissing)[T.0.5]                               -8.478851
+C(dismissing)[T.0.6666666666666666]               -12.533553
+C(dismissing)[T.0.8333333333333334]               -14.633638
+C(dismissing)[T.1.0]                              -12.599731
+pat_neglect                                       -21.576560
+pat_neglect:C(dismissing)[T.0.1666666666666666]    18.136783
+pat_neglect:C(dismissing)[T.0.3333333333333333]    29.366432
+pat_neglect:C(dismissing)[T.0.5]                    5.705023
+pat_neglect:C(dismissing)[T.0.6666666666666666]    10.285363
+pat_neglect:C(dismissing)[T.0.8333333333333334]    15.674817
+pat_neglect:C(dismissing)[T.1.0]                   14.388799
+dtype: float64","Intercept                                          9.226976e-24
+C(dismissing)[T.0.1666666666666666]                5.590013e-04
+C(dismissing)[T.0.3333333333333333]                1.988691e-03
+C(dismissing)[T.0.5]                               9.970081e-02
+C(dismissing)[T.0.6666666666666666]                6.107384e-03
+C(dismissing)[T.0.8333333333333334]                8.381956e-04
+C(dismissing)[T.1.0]                               2.183206e-02
+pat_neglect                                        1.136583e-02
+pat_neglect:C(dismissing)[T.0.1666666666666666]    1.108123e-01
+pat_neglect:C(dismissing)[T.0.3333333333333333]    8.959036e-02
+pat_neglect:C(dismissing)[T.0.5]                   6.391145e-01
+pat_neglect:C(dismissing)[T.0.6666666666666666]    4.080500e-01
+pat_neglect:C(dismissing)[T.0.8333333333333334]    1.757750e-01
+pat_neglect:C(dismissing)[T.1.0]                   2.548651e-01
+dtype: float64",1443.8750684051565,1489.1105890411206,nonrobust,"                                 Results: Ordinary least squares
+=================================================================================================
+Model:                         OLS                        Adj. R-squared:               0.092    
+Dependent Variable:            onset                      AIC:                          1443.8751
+Date:                          2025-08-27 12:44           BIC:                          1489.1106
+No. Observations:              187                        Log-Likelihood:               -707.94  
+Df Model:                      13                         F-statistic:                  2.458    
+Df Residuals:                  173                        Prob (F-statistic):           0.00435  
+R-squared:                     0.156                      Scale:                        122.91   
+-------------------------------------------------------------------------------------------------
+                                                 Coef.   Std.Err.    t    P>|t|   [0.025   0.975]
+-------------------------------------------------------------------------------------------------
+Intercept                                        37.2951   3.1788 11.7326 0.0000  31.0210 43.5693
+C(dismissing)[T.0.1666666666666666]             -15.9501   4.5361 -3.5162 0.0006 -24.9034 -6.9968
+C(dismissing)[T.0.3333333333333333]             -16.9674   5.4040 -3.1398 0.0020 -27.6338 -6.3011
+C(dismissing)[T.0.5]                             -8.4789   5.1226 -1.6552 0.0997 -18.5897  1.6320
+C(dismissing)[T.0.6666666666666666]             -12.5336   4.5148 -2.7761 0.0061 -21.4447 -3.6224
+C(dismissing)[T.0.8333333333333334]             -14.6336   4.3047 -3.3995 0.0008 -23.1301 -6.1372
+C(dismissing)[T.1.0]                            -12.5997   5.4445 -2.3142 0.0218 -23.3460 -1.8535
+pat_neglect                                     -21.5766   8.4329 -2.5586 0.0114 -38.2212 -4.9319
+pat_neglect:C(dismissing)[T.0.1666666666666666]  18.1368  11.3160  1.6028 0.1108  -4.1984 40.4719
+pat_neglect:C(dismissing)[T.0.3333333333333333]  29.3664  17.2021  1.7071 0.0896  -4.5867 63.3195
+pat_neglect:C(dismissing)[T.0.5]                  5.7050  12.1444  0.4698 0.6391 -18.2653 29.6753
+pat_neglect:C(dismissing)[T.0.6666666666666666]  10.2854  12.4017  0.8293 0.4080 -14.1928 34.7636
+pat_neglect:C(dismissing)[T.0.8333333333333334]  15.6748  11.5303  1.3594 0.1758  -7.0834 38.4330
+pat_neglect:C(dismissing)[T.1.0]                 14.3888  12.5952  1.1424 0.2549 -10.4713 39.2488
+-------------------------------------------------------------------------------------------------
+Omnibus:                        33.681                  Durbin-Watson:                     2.211 
+Prob(Omnibus):                  0.000                   Jarque-Bera (JB):                  45.953
+Skew:                           1.094                   Prob(JB):                          0.000 
+Kurtosis:                       4.052                   Condition No.:                     35    
+=================================================================================================
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.",<statsmodels.regression.linear_model.RegressionResultsWrapper object at 0x000002E7ABEA0650>,0.02779252464149063
+sexab,onset,dismissing,191,,0.005370367667829091,2.3993464853652404,"Intercept                                    34.067971
+C(dismissing)[T.0.1666666666666666]         -13.381608
+C(dismissing)[T.0.3333333333333333]         -12.225275
+C(dismissing)[T.0.5]                        -10.873775
+C(dismissing)[T.0.6666666666666666]         -12.061279
+C(dismissing)[T.0.8333333333333334]         -11.022517
+C(dismissing)[T.1.0]                         -8.415340
+sexab                                       -14.277034
+sexab:C(dismissing)[T.0.1666666666666666]     7.799761
+sexab:C(dismissing)[T.0.3333333333333333]    15.153438
+sexab:C(dismissing)[T.0.5]                   10.346230
+sexab:C(dismissing)[T.0.6666666666666666]    12.659443
+sexab:C(dismissing)[T.0.8333333333333334]     5.522489
+sexab:C(dismissing)[T.1.0]                    4.045455
+dtype: float64","Intercept                                    3.497819e-31
+C(dismissing)[T.0.1666666666666666]          6.832622e-05
+C(dismissing)[T.0.3333333333333333]          4.655627e-03
+C(dismissing)[T.0.5]                         2.028565e-03
+C(dismissing)[T.0.6666666666666666]          2.742009e-04
+C(dismissing)[T.0.8333333333333334]          1.268732e-03
+C(dismissing)[T.1.0]                         3.741416e-02
+sexab                                        1.250616e-02
+sexab:C(dismissing)[T.0.1666666666666666]    4.533206e-01
+sexab:C(dismissing)[T.0.3333333333333333]    1.020858e-01
+sexab:C(dismissing)[T.0.5]                   2.151909e-01
+sexab:C(dismissing)[T.0.6666666666666666]    8.141477e-02
+sexab:C(dismissing)[T.0.8333333333333334]    4.850242e-01
+sexab:C(dismissing)[T.1.0]                   6.606013e-01
+dtype: float64",1475.1709584427026,1520.7027864353554,nonrobust,"                              Results: Ordinary least squares
+===========================================================================================
+Model:                       OLS                      Adj. R-squared:             0.087    
+Dependent Variable:          onset                    AIC:                        1475.1710
+Date:                        2025-08-27 12:44         BIC:                        1520.7028
+No. Observations:            191                      Log-Likelihood:             -723.59  
+Df Model:                    13                       F-statistic:                2.399    
+Df Residuals:                177                      Prob (F-statistic):         0.00537  
+R-squared:                   0.150                    Scale:                      123.35   
+-------------------------------------------------------------------------------------------
+                                           Coef.   Std.Err.    t    P>|t|   [0.025   0.975]
+-------------------------------------------------------------------------------------------
+Intercept                                  34.0680   2.3910 14.2486 0.0000  29.3495 38.7864
+C(dismissing)[T.0.1666666666666666]       -13.3816   3.2807 -4.0789 0.0001 -19.8559 -6.9073
+C(dismissing)[T.0.3333333333333333]       -12.2253   4.2651 -2.8664 0.0047 -20.6422 -3.8084
+C(dismissing)[T.0.5]                      -10.8738   3.4713 -3.1325 0.0020 -17.7241 -4.0234
+C(dismissing)[T.0.6666666666666666]       -12.0613   3.2484 -3.7130 0.0003 -18.4718 -5.6508
+C(dismissing)[T.0.8333333333333334]       -11.0225   3.3651 -3.2756 0.0013 -17.6633 -4.3817
+C(dismissing)[T.1.0]                       -8.4153   4.0130 -2.0970 0.0374 -16.3349 -0.4958
+sexab                                     -14.2770   5.6581 -2.5233 0.0125 -25.4430 -3.1111
+sexab:C(dismissing)[T.0.1666666666666666]   7.7998  10.3782  0.7515 0.4533 -12.6813 28.2808
+sexab:C(dismissing)[T.0.3333333333333333]  15.1534   9.2211  1.6433 0.1021  -3.0439 33.3508
+sexab:C(dismissing)[T.0.5]                 10.3462   8.3178  1.2439 0.2152  -6.0685 26.7610
+sexab:C(dismissing)[T.0.6666666666666666]  12.6594   7.2235  1.7525 0.0814  -1.5959 26.9148
+sexab:C(dismissing)[T.0.8333333333333334]   5.5225   7.8925  0.6997 0.4850 -10.0530 21.0980
+sexab:C(dismissing)[T.1.0]                  4.0455   9.1979  0.4398 0.6606 -14.1062 22.1971
+-------------------------------------------------------------------------------------------
+Omnibus:                      38.486                Durbin-Watson:                   2.190 
+Prob(Omnibus):                0.000                 Jarque-Bera (JB):                56.060
+Skew:                         1.158                 Prob(JB):                        0.000 
+Kurtosis:                     4.296                 Condition No.:                   23    
+===========================================================================================
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.",<statsmodels.regression.linear_model.RegressionResultsWrapper object at 0x000002E7A46C4710>,0.02779252464149063
+rolerev,onset,dismissing,159,,0.005790109300310548,2.4063587827051633,"Intercept                                      34.926546
+C(dismissing)[T.0.1666666666666666]           -12.820463
+C(dismissing)[T.0.3333333333333333]            -6.475122
+C(dismissing)[T.0.5]                           -2.625177
+C(dismissing)[T.0.6666666666666666]           -11.933741
+C(dismissing)[T.0.8333333333333334]            -8.767361
+C(dismissing)[T.1.0]                           -4.580748
+rolerev                                       -22.586756
+rolerev:C(dismissing)[T.0.1666666666666666]    21.500375
+rolerev:C(dismissing)[T.0.3333333333333333]     4.071379
+rolerev:C(dismissing)[T.0.5]                   -4.949916
+rolerev:C(dismissing)[T.0.6666666666666666]    15.937074
+rolerev:C(dismissing)[T.0.8333333333333334]     1.470595
+rolerev:C(dismissing)[T.1.0]                    2.553117
+dtype: float64","Intercept                                      5.314681e-16
+C(dismissing)[T.0.1666666666666666]            3.219087e-02
+C(dismissing)[T.0.3333333333333333]            2.875425e-01
+C(dismissing)[T.0.5]                           6.741013e-01
+C(dismissing)[T.0.6666666666666666]            2.906876e-02
+C(dismissing)[T.0.8333333333333334]            1.019156e-01
+C(dismissing)[T.1.0]                           4.469249e-01
+rolerev                                        2.694556e-02
+rolerev:C(dismissing)[T.0.1666666666666666]    1.523547e-01
+rolerev:C(dismissing)[T.0.3333333333333333]    7.863684e-01
+rolerev:C(dismissing)[T.0.5]                   7.514360e-01
+rolerev:C(dismissing)[T.0.6666666666666666]    2.565039e-01
+rolerev:C(dismissing)[T.0.8333333333333334]    9.188368e-01
+rolerev:C(dismissing)[T.1.0]                   8.559893e-01
+dtype: float64",1196.4943621119833,1239.4590209430664,nonrobust,"                               Results: Ordinary least squares
+=============================================================================================
+Model:                       OLS                       Adj. R-squared:              0.104    
+Dependent Variable:          onset                     AIC:                         1196.4944
+Date:                        2025-08-27 12:44          BIC:                         1239.4590
+No. Observations:            159                       Log-Likelihood:              -584.25  
+Df Model:                    13                        F-statistic:                 2.406    
+Df Residuals:                145                       Prob (F-statistic):          0.00579  
+R-squared:                   0.177                     Scale:                       99.815   
+---------------------------------------------------------------------------------------------
+                                             Coef.   Std.Err.    t    P>|t|   [0.025   0.975]
+---------------------------------------------------------------------------------------------
+Intercept                                    34.9265   3.8241  9.1333 0.0000  27.3684 42.4847
+C(dismissing)[T.0.1666666666666666]         -12.8205   5.9275 -2.1629 0.0322 -24.5360 -1.1049
+C(dismissing)[T.0.3333333333333333]          -6.4751   6.0660 -1.0675 0.2875 -18.4643  5.5140
+C(dismissing)[T.0.5]                         -2.6252   6.2299 -0.4214 0.6741 -14.9384  9.6881
+C(dismissing)[T.0.6666666666666666]         -11.9337   5.4135 -2.2045 0.0291 -22.6333 -1.2342
+C(dismissing)[T.0.8333333333333334]          -8.7674   5.3262 -1.6461 0.1019 -19.2945  1.7597
+C(dismissing)[T.1.0]                         -4.5807   6.0065 -0.7626 0.4469 -16.4524  7.2909
+rolerev                                     -22.5868  10.1059 -2.2350 0.0269 -42.5606 -2.6129
+rolerev:C(dismissing)[T.0.1666666666666666]  21.5004  14.9430  1.4388 0.1524  -8.0338 51.0346
+rolerev:C(dismissing)[T.0.3333333333333333]   4.0714  14.9941  0.2715 0.7864 -25.5639 33.7067
+rolerev:C(dismissing)[T.0.5]                 -4.9499  15.5978 -0.3173 0.7514 -35.7782 25.8784
+rolerev:C(dismissing)[T.0.6666666666666666]  15.9371  13.9899  1.1392 0.2565 -11.7133 43.5875
+rolerev:C(dismissing)[T.0.8333333333333334]   1.4706  14.4068  0.1021 0.9188 -27.0038 29.9450
+rolerev:C(dismissing)[T.1.0]                  2.5531  14.0431  0.1818 0.8560 -25.2025 30.3088
+---------------------------------------------------------------------------------------------
+Omnibus:                        31.369                Durbin-Watson:                   2.103 
+Prob(Omnibus):                  0.000                 Jarque-Bera (JB):                43.009
+Skew:                           1.145                 Prob(JB):                        0.000 
+Kurtosis:                       4.115                 Condition No.:                   43    
+=============================================================================================
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.",<statsmodels.regression.linear_model.RegressionResultsWrapper object at 0x000002E7A8324810>,0.02779252464149063
+n_adversity,onset,dismissing,191,,0.007859047563899968,2.297296207437016,"Intercept                                          35.034454
+C(dismissing)[T.0.1666666666666666]               -14.687279
+C(dismissing)[T.0.3333333333333333]               -12.118637
+C(dismissing)[T.0.5]                              -10.228331
+C(dismissing)[T.0.6666666666666666]               -10.048152
+C(dismissing)[T.0.8333333333333334]               -12.432543
+C(dismissing)[T.1.0]                               -7.141597
+n_adversity                                        -2.570588
+n_adversity:C(dismissing)[T.0.1666666666666666]     2.292168
+n_adversity:C(dismissing)[T.0.3333333333333333]     2.068037
+n_adversity:C(dismissing)[T.0.5]                    1.325690
+n_adversity:C(dismissing)[T.0.6666666666666666]     0.897775
+n_adversity:C(dismissing)[T.0.8333333333333334]     1.318996
+n_adversity:C(dismissing)[T.1.0]                    0.568965
+dtype: float64","Intercept                                          2.007360e-26
+C(dismissing)[T.0.1666666666666666]                4.048599e-04
+C(dismissing)[T.0.3333333333333333]                1.025942e-02
+C(dismissing)[T.0.5]                               2.082129e-02
+C(dismissing)[T.0.6666666666666666]                1.352230e-02
+C(dismissing)[T.0.8333333333333334]                1.417807e-03
+C(dismissing)[T.1.0]                               1.586797e-01
+n_adversity                                        3.480124e-02
+n_adversity:C(dismissing)[T.0.1666666666666666]    2.530608e-01
+n_adversity:C(dismissing)[T.0.3333333333333333]    3.115578e-01
+n_adversity:C(dismissing)[T.0.5]                   4.587803e-01
+n_adversity:C(dismissing)[T.0.6666666666666666]    5.857288e-01
+n_adversity:C(dismissing)[T.0.8333333333333334]    4.777557e-01
+n_adversity:C(dismissing)[T.1.0]                   7.535649e-01
+dtype: float64",1476.3919574707375,1521.9237854633902,nonrobust,"                                 Results: Ordinary least squares
+=================================================================================================
+Model:                         OLS                        Adj. R-squared:               0.082    
+Dependent Variable:            onset                      AIC:                          1476.3920
+Date:                          2025-08-27 12:44           BIC:                          1521.9238
+No. Observations:              191                        Log-Likelihood:               -724.20  
+Df Model:                      13                         F-statistic:                  2.297    
+Df Residuals:                  177                        Prob (F-statistic):           0.00786  
+R-squared:                     0.144                      Scale:                        124.15   
+-------------------------------------------------------------------------------------------------
+                                                 Coef.   Std.Err.    t    P>|t|   [0.025   0.975]
+-------------------------------------------------------------------------------------------------
+Intercept                                        35.0345   2.7785 12.6092 0.0000  29.5512 40.5177
+C(dismissing)[T.0.1666666666666666]             -14.6873   4.0735 -3.6056 0.0004 -22.7262 -6.6484
+C(dismissing)[T.0.3333333333333333]             -12.1186   4.6704 -2.5948 0.0103 -21.3355 -2.9017
+C(dismissing)[T.0.5]                            -10.2283   4.3859 -2.3321 0.0208 -18.8837 -1.5729
+C(dismissing)[T.0.6666666666666666]             -10.0482   4.0278 -2.4947 0.0135 -17.9968 -2.0995
+C(dismissing)[T.0.8333333333333334]             -12.4325   3.8347 -3.2421 0.0014 -20.0001 -4.8650
+C(dismissing)[T.1.0]                             -7.1416   5.0453 -1.4155 0.1587 -17.0983  2.8151
+n_adversity                                      -2.5706   1.2085 -2.1270 0.0348  -4.9556 -0.1856
+n_adversity:C(dismissing)[T.0.1666666666666666]   2.2922   1.9990  1.1467 0.2531  -1.6527  6.2370
+n_adversity:C(dismissing)[T.0.3333333333333333]   2.0680   2.0378  1.0149 0.3116  -1.9534  6.0895
+n_adversity:C(dismissing)[T.0.5]                  1.3257   1.7855  0.7425 0.4588  -2.1979  4.8493
+n_adversity:C(dismissing)[T.0.6666666666666666]   0.8978   1.6442  0.5460 0.5857  -2.3469  4.1425
+n_adversity:C(dismissing)[T.0.8333333333333334]   1.3190   1.8540  0.7114 0.4778  -2.3398  4.9778
+n_adversity:C(dismissing)[T.1.0]                  0.5690   1.8095  0.3144 0.7536  -3.0020  4.1400
+-------------------------------------------------------------------------------------------------
+Omnibus:                        33.657                  Durbin-Watson:                     2.148 
+Prob(Omnibus):                  0.000                   Jarque-Bera (JB):                  45.529
+Skew:                           1.089                   Prob(JB):                          0.000 
+Kurtosis:                       3.988                   Condition No.:                     28    
+=================================================================================================
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.",<statsmodels.regression.linear_model.RegressionResultsWrapper object at 0x000002E7ABF4A0D0>,0.03429402573338168
+pat_psychab,n_attempts,dismissing,182,,0.011578709960072982,2.1973331307274946,"Intercept                                         -0.116055
+C(dismissing)[T.0.1666666666666666]                0.375406
+C(dismissing)[T.0.3333333333333333]                0.703794
+C(dismissing)[T.0.5]                               0.619034
+C(dismissing)[T.0.6666666666666666]                0.682763
+C(dismissing)[T.0.8333333333333334]                0.884832
+C(dismissing)[T.1.0]                               0.079650
+pat_psychab                                        2.773145
+pat_psychab:C(dismissing)[T.0.1666666666666666]   -1.118442
+pat_psychab:C(dismissing)[T.0.3333333333333333]   -4.099362
+pat_psychab:C(dismissing)[T.0.5]                  -2.459013
+pat_psychab:C(dismissing)[T.0.6666666666666666]   -3.546886
+pat_psychab:C(dismissing)[T.0.8333333333333334]   -0.532280
+pat_psychab:C(dismissing)[T.1.0]                  -1.987838
+dtype: float64","Intercept                                          0.662777
+C(dismissing)[T.0.1666666666666666]                0.317202
+C(dismissing)[T.0.3333333333333333]                0.125897
+C(dismissing)[T.0.5]                               0.100309
+C(dismissing)[T.0.6666666666666666]                0.060538
+C(dismissing)[T.0.8333333333333334]                0.016614
+C(dismissing)[T.1.0]                               0.866988
+pat_psychab                                        0.006525
+pat_psychab:C(dismissing)[T.0.1666666666666666]    0.428270
+pat_psychab:C(dismissing)[T.0.3333333333333333]    0.129872
+pat_psychab:C(dismissing)[T.0.5]                   0.100049
+pat_psychab:C(dismissing)[T.0.6666666666666666]    0.007752
+pat_psychab:C(dismissing)[T.0.8333333333333334]    0.701766
+pat_psychab:C(dismissing)[T.1.0]                   0.162355
+dtype: float64",561.1096880948182,605.9657817138934,nonrobust,"                                Results: Ordinary least squares
+===============================================================================================
+Model:                        OLS                        Adj. R-squared:               0.079   
+Dependent Variable:           n_attempts                 AIC:                          561.1097
+Date:                         2025-08-27 12:44           BIC:                          605.9658
+No. Observations:             182                        Log-Likelihood:               -266.55 
+Df Model:                     13                         F-statistic:                  2.197   
+Df Residuals:                 168                        Prob (F-statistic):           0.0116  
+R-squared:                    0.145                      Scale:                        1.1869  
+-----------------------------------------------------------------------------------------------
+                                                 Coef.  Std.Err.    t    P>|t|   [0.025  0.975]
+-----------------------------------------------------------------------------------------------
+Intercept                                       -0.1161   0.2657 -0.4369 0.6628 -0.6405  0.4084
+C(dismissing)[T.0.1666666666666666]              0.3754   0.3742  1.0032 0.3172 -0.3633  1.1142
+C(dismissing)[T.0.3333333333333333]              0.7038   0.4576  1.5381 0.1259 -0.1995  1.6071
+C(dismissing)[T.0.5]                             0.6190   0.3746  1.6525 0.1003 -0.1205  1.3586
+C(dismissing)[T.0.6666666666666666]              0.6828   0.3613  1.8896 0.0605 -0.0306  1.3961
+C(dismissing)[T.0.8333333333333334]              0.8848   0.3657  2.4194 0.0166  0.1628  1.6068
+C(dismissing)[T.1.0]                             0.0796   0.4748  0.1677 0.8670 -0.8578  1.0171
+pat_psychab                                      2.7731   1.0068  2.7545 0.0065  0.7856  4.7607
+pat_psychab:C(dismissing)[T.0.1666666666666666] -1.1184   1.4085 -0.7941 0.4283 -3.8990  1.6622
+pat_psychab:C(dismissing)[T.0.3333333333333333] -4.0994   2.6933 -1.5221 0.1299 -9.4164  1.2177
+pat_psychab:C(dismissing)[T.0.5]                -2.4590   1.4869 -1.6537 0.1000 -5.3945  0.4765
+pat_psychab:C(dismissing)[T.0.6666666666666666] -3.5469   1.3161 -2.6951 0.0078 -6.1450 -0.9488
+pat_psychab:C(dismissing)[T.0.8333333333333334] -0.5323   1.3876 -0.3836 0.7018 -3.2717  2.2071
+pat_psychab:C(dismissing)[T.1.0]                -1.9878   1.4165 -1.4034 0.1624 -4.7842  0.8086
+-----------------------------------------------------------------------------------------------
+Omnibus:                       131.678                Durbin-Watson:                   1.986   
+Prob(Omnibus):                 0.000                  Jarque-Bera (JB):                1111.455
+Skew:                          2.734                  Prob(JB):                        0.000   
+Kurtosis:                      13.801                 Condition No.:                   42      
+===============================================================================================
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.",<statsmodels.regression.linear_model.RegressionResultsWrapper object at 0x000002E7B018F550>,0.041146312889028765
+physab,onset,dismissing,191,,0.03525641489286499,1.8786547776710851,"Intercept                                     34.347222
+C(dismissing)[T.0.1666666666666666]          -14.787180
+C(dismissing)[T.0.3333333333333333]          -13.409857
+C(dismissing)[T.0.5]                         -12.059861
+C(dismissing)[T.0.6666666666666666]          -11.511135
+C(dismissing)[T.0.8333333333333334]          -13.261909
+C(dismissing)[T.1.0]                         -12.080420
+physab                                       -17.744444
+physab:C(dismissing)[T.0.1666666666666666]    25.251352
+physab:C(dismissing)[T.0.3333333333333333]    25.770362
+physab:C(dismissing)[T.0.5]                   17.326165
+physab:C(dismissing)[T.0.6666666666666666]    11.017366
+physab:C(dismissing)[T.0.8333333333333334]    17.848116
+physab:C(dismissing)[T.1.0]                   21.043833
+dtype: float64","Intercept                                     2.769579e-27
+C(dismissing)[T.0.1666666666666666]           3.429669e-05
+C(dismissing)[T.0.3333333333333333]           1.759581e-03
+C(dismissing)[T.0.5]                          1.011690e-03
+C(dismissing)[T.0.6666666666666666]           1.053492e-03
+C(dismissing)[T.0.8333333333333334]           2.602168e-04
+C(dismissing)[T.1.0]                          4.766907e-03
+physab                                        4.788509e-02
+physab:C(dismissing)[T.0.1666666666666666]    1.722682e-01
+physab:C(dismissing)[T.0.3333333333333333]    9.042820e-02
+physab:C(dismissing)[T.0.5]                   1.983856e-01
+physab:C(dismissing)[T.0.6666666666666666]    3.172249e-01
+physab:C(dismissing)[T.0.8333333333333334]    1.406386e-01
+physab:C(dismissing)[T.1.0]                   9.181358e-02
+dtype: float64",1481.4841956186747,1527.0160236113275,nonrobust,"                              Results: Ordinary least squares
+============================================================================================
+Model:                        OLS                      Adj. R-squared:             0.057    
+Dependent Variable:           onset                    AIC:                        1481.4842
+Date:                         2025-08-27 12:44         BIC:                        1527.0160
+No. Observations:             191                      Log-Likelihood:             -726.74  
+Df Model:                     13                       F-statistic:                1.879    
+Df Residuals:                 177                      Prob (F-statistic):         0.0353   
+R-squared:                    0.121                    Scale:                      127.50   
+--------------------------------------------------------------------------------------------
+                                            Coef.   Std.Err.    t    P>|t|   [0.025   0.975]
+--------------------------------------------------------------------------------------------
+Intercept                                   34.3472   2.6614 12.9055 0.0000  29.0950 39.5995
+C(dismissing)[T.0.1666666666666666]        -14.7872   3.4780 -4.2516 0.0000 -21.6509 -7.9235
+C(dismissing)[T.0.3333333333333333]        -13.4099   4.2217 -3.1764 0.0018 -21.7413 -5.0785
+C(dismissing)[T.0.5]                       -12.0599   3.6076 -3.3429 0.0010 -19.1793 -4.9404
+C(dismissing)[T.0.6666666666666666]        -11.5111   3.4558 -3.3309 0.0011 -18.3310 -4.6912
+C(dismissing)[T.0.8333333333333334]        -13.2619   3.5580 -3.7273 0.0003 -20.2836 -6.2403
+C(dismissing)[T.1.0]                       -12.0804   4.2261 -2.8585 0.0048 -20.4204 -3.7404
+physab                                     -17.7444   8.9069 -1.9922 0.0479 -35.3218 -0.1670
+physab:C(dismissing)[T.0.1666666666666666]  25.2514  18.4250  1.3705 0.1723 -11.1096 61.6123
+physab:C(dismissing)[T.0.3333333333333333]  25.7704  15.1373  1.7024 0.0904  -4.1025 55.6432
+physab:C(dismissing)[T.0.5]                 17.3262  13.4207  1.2910 0.1984  -9.1590 43.8113
+physab:C(dismissing)[T.0.6666666666666666]  11.0174  10.9843  1.0030 0.3172 -10.6597 32.6944
+physab:C(dismissing)[T.0.8333333333333334]  17.8481  12.0592  1.4800 0.1406  -5.9501 41.6464
+physab:C(dismissing)[T.1.0]                 21.0438  12.4145  1.6951 0.0918  -3.4556 45.5432
+--------------------------------------------------------------------------------------------
+Omnibus:                       32.770                Durbin-Watson:                   2.127 
+Prob(Omnibus):                 0.000                 Jarque-Bera (JB):                43.756
+Skew:                          1.078                 Prob(JB):                        0.000 
+Kurtosis:                      3.924                 Condition No.:                   35    
+============================================================================================
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.",<statsmodels.regression.linear_model.RegressionResultsWrapper object at 0x000002E7ABECA0D0>,0.09954752440338349

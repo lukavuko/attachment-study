@@ -1,0 +1,13 @@
+group,x,y,n,r,ci_lo,ci_hi,p,p_fdr,sig,reject,mcmc_samples,ci_samples
+ALL,comorbid_dx,rq_insecure_all,198,0.28,0.28,0.29,4.988873004488733e-05,0.000598664760538648,***,True,n/a,n/a
+ALL,onset,rq_insecure_all,193,-0.27,-0.27,-0.26,0.00015400396333408963,0.0009240237800045378,***,True,n/a,n/a
+ALL,comorbid_dx,rq_insecure,164,0.27,0.27,0.28,0.00038046101644796524,0.001521844065791861,**,True,n/a,n/a
+ALL,comorbid_dx,ecr_insecure,204,0.23,0.22,0.23,0.001169658910479908,0.003508976731439724,**,True,n/a,n/a
+ALL,onset,rq_insecure,160,-0.24,-0.25,-0.24,0.002049364387148285,0.004918474529155884,**,True,n/a,n/a
+ALL,n_attempts,ecr_insecure,204,0.14,0.14,0.15,0.04349668015733857,0.08699336031467714,,False,n/a,n/a
+ALL,onset,ecr_insecure,199,-0.13,-0.14,-0.13,0.06575191554711342,0.11271756950933728,,False,n/a,n/a
+ALL,hosp,rq_insecure,164,-0.12,-0.13,-0.12,0.11993970586686083,0.17990955880029125,,False,n/a,n/a
+ALL,n_attempts,rq_insecure_all,198,0.09,0.08,0.09,0.22567987377035958,0.27492165816178005,,False,n/a,n/a
+ALL,hosp,rq_insecure_all,198,-0.09,-0.09,-0.08,0.2291013818014834,0.27492165816178005,,False,n/a,n/a
+ALL,hosp,ecr_insecure,204,-0.05,-0.06,-0.05,0.46649527979126415,0.50890394159047,,False,n/a,n/a
+ALL,n_attempts,rq_insecure,164,0.04,0.04,0.05,0.5884247440628133,0.5884247440628133,,False,n/a,n/a

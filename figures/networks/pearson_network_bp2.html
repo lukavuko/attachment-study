@@ -1,0 +1,187 @@
+<html>
+    <head>
+        <meta charset="utf-8">
+        
+            <script src="lib/bindings/utils.js"></script>
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/dist/vis-network.min.css" integrity="sha512-WgxfT5LWjfszlPHXRmBWHkV2eceiWTOBvrKCNbdgDYTHrT2AeLCGbF4sZlZw3UMN3WtL0tGUoIAKsu8mllg/XA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/vis-network.min.js" integrity="sha512-LnvoEWDFrqGHlHmDD2101OrLcbsfkrzoSpvtSQtxK3RMnRV0eOkhhBN2dXHKRrUU8p2DGRTk35n4O8nWSVe1mQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+            
+        
+<center>
+<h1></h1>
+</center>
+
+<!-- <link rel="stylesheet" href="../node_modules/vis/dist/vis.min.css" type="text/css" />
+<script type="text/javascript" src="../node_modules/vis/dist/vis.js"> </script>-->
+        <link
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-eOJMYsd53ii+scO/bJGFsiCZc+5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6"
+          crossorigin="anonymous"
+        />
+        <script
+          src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-JEW9xMcG8R+pH31jmWH6WWP0WintQrMb4s7ZOdauHnUtxwoG2vI5DkLtS3qm9Ekf"
+          crossorigin="anonymous"
+        ></script>
+
+
+        <center>
+          <h1></h1>
+        </center>
+        <style type="text/css">
+
+             #mynetwork {
+                 width: 100%;
+                 height: 900px;
+                 background-color: #ffffff;
+                 border: 1px solid lightgray;
+                 position: relative;
+                 float: left;
+             }
+
+             
+
+             
+             #config {
+                 float: left;
+                 width: 400px;
+                 height: 600px;
+             }
+             
+
+             
+        </style>
+    </head>
+
+
+    <body>
+        <div class="card" style="width: 100%">
+            
+            
+            <div id="mynetwork" class="card-body"></div>
+        </div>
+
+        
+        
+            <div id="config"></div>
+        
+
+        <script type="text/javascript">
+
+              // initialize global variables.
+              var edges;
+              var nodes;
+              var allNodes;
+              var allEdges;
+              var nodeColors;
+              var originalNodes;
+              var network;
+              var container;
+              var options, data;
+              var filter = {
+                  item : '',
+                  property : '',
+                  value : []
+              };
+
+              
+
+              
+
+              // This method is responsible for drawing the graph, returns the drawn network
+              function drawGraph() {
+                  var container = document.getElementById('mynetwork');
+
+                  
+
+                  // parsing and collecting nodes and edges from the python
+                  nodes = new vis.DataSet([{"group": "ecr", "id": "RQ_dismissing", "label": "Rq Dismissing", "shape": "dot", "title": "RQ_dismissing"}, {"group": "ecr", "id": "RQ_fearful", "label": "Rq Fearful", "shape": "dot", "title": "RQ_fearful"}, {"group": "ecr", "id": "RQ_preoccupied", "label": "Rq Preoccupied", "shape": "dot", "title": "RQ_preoccupied"}, {"group": "ecr", "id": "RQ_secure", "label": "Rq Secure", "shape": "dot", "title": "RQ_secure"}, {"group": "scid", "id": "admissions_hr", "label": "Admissions Hr", "shape": "dot", "title": "admissions_hr"}, {"group": "ceca", "id": "antipathy", "label": "Antipathy", "shape": "dot", "title": "antipathy"}, {"group": "ecr", "id": "anxiety", "label": "Anxiety", "shape": "dot", "title": "anxiety"}, {"group": "ecr", "id": "avoidance", "label": "Avoidance", "shape": "dot", "title": "avoidance"}, {"group": "ceca", "id": "ceca_global_imp", "label": "Ceca Global ", "shape": "dot", "title": "ceca_global_imp"}, {"group": "scid", "id": "comorbid_dx", "label": "Comorbid Dx", "shape": "dot", "title": "comorbid_dx"}, {"group": "scid", "id": "episodes_total", "label": "Episodes Total", "shape": "dot", "title": "episodes_total"}, {"group": "scid", "id": "n_attempts", "label": "N Attempts", "shape": "dot", "title": "n_attempts"}, {"group": "ceca", "id": "neglect", "label": "Neglect", "shape": "dot", "title": "neglect"}, {"group": "scid", "id": "onset", "label": "Onset", "shape": "dot", "title": "onset"}, {"group": "ceca", "id": "physab", "label": "Physab", "shape": "dot", "title": "physab"}, {"group": "ceca", "id": "psychab", "label": "Psychab", "shape": "dot", "title": "psychab"}, {"group": "ceca", "id": "role_reversal", "label": "Role Reversal", "shape": "dot", "title": "role_reversal"}, {"group": "ecr", "id": "self_esteem", "label": "Self Esteem", "shape": "dot", "title": "self_esteem"}, {"group": "ceca", "id": "sexab", "label": "Sexab", "shape": "dot", "title": "sexab"}]);
+                  edges = new vis.DataSet([{"color": "#f8bb9e", "from": "RQ_dismissing", "label": "0.32*", "title": "0.32*", "to": "ceca_global_imp", "value": 0.316}, {"color": "#a0cce2", "from": "RQ_dismissing", "label": "-0.35*", "title": "-0.35*", "to": "onset", "value": 0.354}, {"color": "#fbccb4", "from": "RQ_fearful", "label": "0.26*", "title": "0.26*", "to": "antipathy", "value": 0.255}, {"color": "#fbceb7", "from": "RQ_fearful", "label": "0.25*", "title": "0.25*", "to": "ceca_global_imp", "value": 0.248}, {"color": "#aed3e6", "from": "RQ_secure", "label": "-0.31*", "title": "-0.31*", "to": "comorbid_dx", "value": 0.309}, {"color": "#fbceb7", "from": "antipathy", "label": "0.24*", "title": "0.24*", "to": "comorbid_dx", "value": 0.244}, {"color": "#b3d6e8", "from": "anxiety", "label": "-0.30*", "title": "-0.30*", "to": "n_attempts", "value": 0.296}, {"color": "#facab1", "from": "avoidance", "label": "0.26*", "title": "0.26*", "to": "ceca_global_imp", "value": 0.264}, {"color": "#facab1", "from": "avoidance", "label": "0.26*", "title": "0.26*", "to": "physab", "value": 0.258}, {"color": "#bddbea", "from": "comorbid_dx", "label": "-0.26*", "title": "-0.26*", "to": "self_esteem", "value": 0.264}, {"color": "#bddbea", "from": "episodes_total", "label": "-0.26*", "title": "-0.26*", "to": "self_esteem", "value": 0.263}, {"color": "#b6d7e8", "from": "psychab", "label": "-0.28*", "title": "-0.28*", "to": "self_esteem", "value": 0.284}]);
+
+                  nodeColors = {};
+                  allNodes = nodes.get({ returnType: "Object" });
+                  for (nodeId in allNodes) {
+                    nodeColors[nodeId] = allNodes[nodeId].color;
+                  }
+                  allEdges = edges.get({ returnType: "Object" });
+                  // adding nodes and edges to the graph
+                  data = {nodes: nodes, edges: edges};
+
+                  var options = {
+    "configure": {
+        "enabled": true,
+        "filter": [
+            "physics"
+        ]
+    },
+    "edges": {
+        "color": {
+            "inherit": true
+        },
+        "smooth": {
+            "enabled": true,
+            "type": "dynamic"
+        }
+    },
+    "interaction": {
+        "dragNodes": true,
+        "hideEdgesOnDrag": false,
+        "hideNodesOnDrag": false
+    },
+    "physics": {
+        "barnesHut": {
+            "avoidOverlap": 0,
+            "centralGravity": 0.3,
+            "damping": 0.09,
+            "gravitationalConstant": -80000,
+            "springConstant": 0.001,
+            "springLength": 250
+        },
+        "enabled": true,
+        "forceAtlas2Based": {
+            "avoidOverlap": 0,
+            "centralGravity": 0.01,
+            "damping": 0.4,
+            "gravitationalConstant": -50,
+            "springConstant": 0.08,
+            "springLength": 100
+        },
+        "solver": "forceAtlas2Based",
+        "stabilization": {
+            "enabled": true,
+            "fit": true,
+            "iterations": 1000,
+            "onlyDynamicEdges": false,
+            "updateInterval": 50
+        }
+    }
+};
+
+                  
+
+
+                  
+                  // if this network requires displaying the configure window,
+                  // put it in its div
+                  options.configure["container"] = document.getElementById("config");
+                  
+
+                  network = new vis.Network(container, data, options);
+
+                  
+
+                  
+
+                  
+
+
+                  
+
+                  return network;
+
+              }
+              drawGraph();
+        </script>
+    </body>
+</html>

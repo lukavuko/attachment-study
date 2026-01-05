@@ -1,0 +1,2130 @@
+---
+title: 'CECA Study - Mediation & Moderation Analysis'
+author: "Luka Vukovic"
+output:
+  html_document:
+    theme: cerulean
+    highlight: textmate
+    fontsize: 8pt
+    toc: true
+    number_sections: true
+    code_download: true
+    toc_float:
+      collapsed: false
+---
+
+Library imports
+```{r, Libraries, message=FALSE, include=TRUE}
+knitr::opts_chunk$set(echo = TRUE)
+
+library(dplyr)  # For data manipulation
+library(tidyr)  # For reshaping data
+library(purrr)  # For mapping over multiple variables
+library(glue)
+
+library(psych)
+library(mediation) # Mediation package 
+library(multilevel) # Sobel Test
+library(gvlma) # Testing Model Assumptions 
+library(stargazer) # Handy regression tables
+library(rockchalk) # Graphing simple slopes; moderation
+library(caret)
+library(pROC)
+
+library(ggplot2) # Visualization
+# library(mice) # Data imputation
+```
+
+
+```{r, Data Preparation, message=FALSE, include=TRUE}
+# Data preparation
+df <- read.csv("../data/final_n215_apr2025.csv", tryLogical=TRUE, stringsAsFactors=TRUE)
+
+# Keep only correctly identified data
+df <- filter(df, !is.na(moodgroup))
+df <- filter(df, !is.na(pid))
+df <- filter(df, !is.na(age))
+
+
+# Factor variables
+df$moodgroup <- factor(df$moodgroup, levels = c("MDD", "BP1", "BP2"))
+df <- df %>% mutate(sex = ifelse(sex == 0, "female", "male"))
+df$sex <- factor(df$sex, levels = c('female', 'male'))
+df$occupation <- factor(df$occupation, levels = unique(df$occupation))
+df$living_with <- factor(df$living_with, levels = unique(df$living_with))
+df$marital <- factor(df$marital, levels = unique(df$marital))
+
+# Variable lists
+demographic <- c('sex', 'age', 'marital', 'children', 'living_with', 'parental_loss')
+
+scid <- c(
+  "onset", 'episodes_dep', 'episodes_man', 'episodes_hypo', # 'episodes_mix', 
+  'admissions_dep','admissions_man', # 'admissions_mix', 
+  'md_symptoms_raw', 'bp_symptoms_raw', 'comorbid_dx', 'comorbid_sx',
+  
+  # [0-1 scaled/grouped variables]
+  #'scaled_symptoms',
+  #'scaled_comorbid_sx',
+  'grouped_episodes',
+  'grouped_admissions',
+  'grouped_attempts'
+  
+  # [standardized (Z)]
+  # 'standardized_symptoms',
+  # 'standardized_comorbid_sx', 
+  # 'standardized_episodes', 
+  # 'standardized_admissions',
+  # 'standardized_attempts', 
+)
+
+attachment <- c(
+  'secure_vs_fearful', 'dismissing_vs_preoccupied', 'fearful_vs_all',
+  "secure","fearful","preoccupied","dismissing","distrustful")
+
+ceca <- c(
+  'mat_antipathy', 'pat_antipathy', 
+  'mat_neglect', 'pat_neglect',
+  'mat_psychab', 'pat_psychab',
+  'mat_physab', 'pat_physab', 
+  'rolerev', 'sexab', 'physab',
+  # combined higher variables
+  'pat_adv', 'mat_adv', 'global_adv'
+)
+
+
+# Create MD specific datasets
+mdd <- df[df$moodgroup=='MDD',]
+bp1 <- df[df$moodgroup=='BP1',]
+bp2 <- df[df$moodgroup=='BP2',]
+
+datasets = list(mdd=mdd, bp1=bp1, bp2=bp2, global=df)
+
+df
+```
+
+
+### **Visualizing Prevalence of Continuous CECA & SCID Variables**
+
+
+```{r}
+
+# Pivot dataset to long format
+df_long <- df[, c('moodgroup', 'sex', ceca)] %>%
+  pivot_longer(cols = ceca, names_to = "vars", values_to = "vals")
+
+# Compute quantiles
+quantiles_df <- df_long %>%
+  group_by(moodgroup, vars) %>% 
+  dplyr::summarise(q = list(quantile(vals, probs=c(0.25, 0.5, 0.75), na.rm=T))) %>%
+  unnest_wider(q, names_repair = ~paste0('q', sub('%', '', .)))
+
+names(quantiles_df) <- c("moodgroup", "vars", "q25", "q50", "q75")
+df_long <- df_long %>% left_join(quantiles_df, by = c("moodgroup", "vars"))
+
+# Reorder the variables
+levels = c(
+  "rolerev", 
+  "mat_antipathy", "pat_antipathy", # has cutoff
+  "mat_neglect", "pat_neglect", # has cutoff
+  "mat_psychab", "pat_psychab",
+  "mat_physab", "pat_physab", 
+  "physab", "sexab"
+)
+# Rename the variables
+levels_new = c(
+  "RoleReversal", 
+  "Mat.Antipathy", "Pat.Antipathy", # has cutoff
+  "Mat.Neglect", "Pat.Neglect", # has cutoff
+  "Mat.PsychAbuse", "Pat.PsychAbuse",
+  "Mat.PhysicalAbuse", "Pat.PhysicalAbuse",
+  "PhysicalAbuse", "SexualAbuse"
+)
+lookup <- setNames(levels_new, levels)
+df_long$vars <- lookup[df_long$vars]
+df_long$vars <- factor(df_long$vars, levels=levels_new)
+# remove variables we wont visualize
+df_long <- df_long %>% filter(!(vars %in% c("Mat.PhysicalAbuse", "Pat.PhysicalAbuse")))
+df_long <- na.omit(df_long)
+
+# Add cutoff values for applicable scores, where N is total points (N=8*5=40)
+# *0.2 and *0.8 come from the scores range (8/40 and 32/40 respectively)
+# antipathy maternal = ((28 / 40) - 0.2) / 0.8 --> 0.625
+# antipathy paternal = ((30 / 40) - 0.2) / 0.8 --> 0.6875
+# neglect mat = ((25 / 40) - 0.2) / 0.8 --> 0.53125
+# neglect pat = ((26 / 40) - 0.2) / 0.8 --> 0.5625
+cutoff_df <- data.frame(
+  vars = levels_new,
+  cutoff = c(
+     NA, 0.625, 0.6875, 0.53125,  0.5625,
+     NA, NA, NA, NA, NA, NA)
+)
+df_long <- df_long %>%
+  left_join(cutoff_df, by = c("vars"))
+
+ 
+# Create the faceted forest plot
+g <- ggplot(df_long, aes(x=vars, y=(vals), fill=sex)) +
+  
+  facet_grid(rows=vars(moodgroup), switch="y") + 
+  
+  # geom_pointrange(
+  #   aes(ymin = vals - 0.1, ymax = vals + 0.1, color = sex),
+  #   position = position_jitter(width = 0.1), size=0.02, alpha = 0.15) +
+
+  geom_violin(
+    trim=TRUE, draw_quantiles=c(0.5), bw=0.085, alpha=0.7, scale='area', #'count', 
+    position=position_dodge(width=0.8), width=1, linewidth = 0.4, color='black'
+  ) +
+  geom_linerange(aes(x=vars, ymin=q25, ymax=q75), linewidth=0.4, col='black') + 
+  geom_point(aes(x=vars, y = q50), shape=18, size=2, col="blue") +
+  geom_point(aes(x=vars, y = cutoff), shape='_', color = "darkgray", size = 4, alpha=1) +
+
+  scale_y_continuous(breaks = c(0, 0.25, 0.50, 0.75, 1), labels = c('0.00', '0.25', '0.50','0.75', '1.00')) + 
+  scale_fill_brewer(palette="Pastel1") +
+
+  theme_minimal() +
+  labs(title="\n\n", x=NULL, y="    ") +
+  theme(
+    axis.text.y=element_text(size=8),
+    strip.placement="outside",
+    strip.text.y=element_text(size=13, face="bold", color='black'),
+    axis.text.x=element_text(size=11, angle=40, hjust=1, vjust=1.04,face='bold'),
+    panel.grid.major.x = element_blank(),
+    panel.grid.minor.y = element_blank(),
+    panel.grid.major.y = element_line(size=.3),
+    panel.spacing = unit(0.7, "lines"),
+    legend.title = element_blank(),
+    legend.position="none",
+  )
+g
+
+
+ggsave('../Distribution of CECA Scores across Mood Groups.png', g, dpi=500, width=10.5, height=5.5)
+
+
+# ceca_pure <-  setdiff(ceca, c( "mat_adv", "pat_adv", "global_adv"))
+# 
+# df_long <- df[, c('moodgroup', 'sex', ceca_pure)] %>% 
+#   pivot_longer(
+#     # cols=c(attachment, ceca[1:5]),
+#     cols=ceca_pure,
+#     names_to="vars",
+#     values_to="score") 
+# 
+# df_long$vars <- factor(df_long$vars, levels = ceca_pure)
+# 
+# cutoff_df <- data.frame(
+#   vars = ceca_pure,
+#  #  > ceca_pure
+#  # [1] "mat_antipathy" "pat_antipathy" "mat_neglect"   "pat_neglect"  
+#  # [5] "mat_psychab"   "pat_psychab"   "mat_physab"    "pat_physab"   
+#  # [9] "rolerev"       "sexab"         "physab" 
+#   cutoff = c(0.625, 0.6875, 0.53125, 0.5625,
+#               NA, NA, NA, NA, NA, NA, NA)
+# )
+# df_long <- df_long %>%
+#   left_join(cutoff_df, by = c("vars"))
+# 
+# 
+# options(repr.plot.width=18, repr.plot.height=8)
+# #require(ungeviz)
+# 
+# violin_plot<- df_long%>%
+#   ggplot(aes(x=vars, y=score, fill=sex)) +
+#   facet_grid(rows=vars(moodgroup), switch="y") + 
+#   geom_violin(trim=TRUE, draw_quantiles=c(0.5), scale='count', bw=0.08,
+#               position=position_dodge(width=0.4), width=1.5, linewidth = 0.4) +
+#   
+#   # cutoffs
+#   geom_point(aes(x=vars, y=cutoff), shape='⎯', color = "black", size = 5, alpha=0.9) + 
+#   # geom_segment(aes(x='mat_antipathy', xend='mat_antipathy', y=0.625, yend=0.625),
+#   #              color = "red", size = 0.5, linetype = 1, alpha=0.8) +
+# 
+#   scale_fill_brewer(palette="Pastel1") +
+#   labs(title="\n\n", x=NULL, y="    ") +
+#  #  scale_x_discrete(position = "top") +
+#   theme_minimal() +
+#   theme(
+#     axis.text.y=element_text(size=8),
+#     strip.placement="outside",
+#     strip.text.y=element_text(angle=0, size=9, face="bold", color='black'),
+#     axis.text.x=element_text(angle=40, hjust=1, vjust=1,face='bold'),
+#     panel.grid.major.x = element_blank(),
+#     panel.grid.minor.y = element_blank(),
+#     panel.grid.major.y = element_line(size=.25),
+#     panel.spacing = unit(0.7, "lines"),
+#     legend.title = element_blank(),
+#     legend.position="none"
+#   ) 
+# 
+# violin_plot
+
+#ggsave('CECA Violin Distribution.png', violin_plot,dpi = 550, width=7.5, height=4.5)
+
+```
+
+
+```{r}
+
+# Attachment 
+att <- c("secure","fearful","preoccupied","dismissing")
+
+# Exponentiate attachment dims so all values less than unsure are considered as
+# 'not', and every level from neutral to strong agreement is spread on even,
+# linear breaks (0.25, 0.5, 0.75, 1.00)
+tmp <- (df)
+tmp[att] <- round(tmp[att] ** 2, 3)
+tmp[which(tmp$secure==0.444), 'secure'] <- 0.5
+tmp[which(tmp$fearful == 0.444), 'fearful'] <- 0.5
+tmp[which(tmp$preoccupied == 0.444), 'preoccupied'] <- 0.5
+tmp[which(tmp$dismissing == 0.444), 'dismissing'] <- 0.5
+tmp[which(tmp$secure == 0.694), 'secure'] <- 0.75
+tmp[which(tmp$fearful == 0.694), 'fearful'] <- 0.75
+tmp[which(tmp$preoccupied == 0.694), 'preoccupied'] <- 0.75
+tmp[which(tmp$dismissing == 0.694), 'dismissing'] <- 0.75
+
+
+df_long <- tmp[c('moodgroup', 'sex', att)] %>%
+    pivot_longer(cols = att, names_to = "vars", values_to = "vals")
+
+# Compute quantiles
+quantiles_df <- df_long %>%
+  group_by(moodgroup, vars) %>% 
+  dplyr::summarise(q = list(quantile(vals, probs=c(0.25, 0.5, 0.75), na.rm=T))) %>%
+  unnest_wider(q, names_repair = ~paste0('q', sub('%', '', .)))
+names(quantiles_df) <- c("moodgroup", "vars", "q25", "q50", "q75")
+df_long <- df_long %>% left_join(quantiles_df, by = c("moodgroup", "vars"))
+
+# Reorder the variables
+levels = c(
+  #"secure_vs_fearful", "dismissing_vs_preoccupied", "fearful_vs_all",
+  "secure", "fearful", "preoccupied", "dismissing" #, "distrustful"
+)
+levels_new = c(
+  #"Secure - Fearful", "Dismissing - Preoccupied", "Fearful - All",
+  "Secure", "Fearful", "Preoccupied", "Dismissing" #, "Distrustful"
+)
+
+lookup <- setNames(levels_new, levels)
+df_long$vars <- lookup[df_long$vars]
+df_long$vars <- factor(df_long$vars, levels=levels_new)
+# remove variables we wont visualize
+# df_long <- df_long %>% filter(!(vars %in% c("Mat.PhysicalAbuse", "Pat.PhysicalAbuse")))
+# df_long <- na.omit(df_long)
+
+
+g <- ggplot(df_long, aes(x=vars, y=(vals), fill=sex)) +
+  facet_grid(rows=vars(moodgroup), switch="y") + 
+  geom_hline(yintercept = 0.25, linewidth=0.2, color = "black", linetype = "dashed") +
+  geom_violin(
+    trim=TRUE, draw_quantiles=c(0.5), bw=0.09, alpha=0.7, scale='area',  
+    position=position_dodge(width=0.9), width=0.9, linewidth = 0.4, color='black'
+  ) +
+  geom_linerange(aes(x=vars, ymin=q25, ymax=q75), linewidth=0.5, col='black') + 
+  geom_point(aes(x=vars, y = q50), shape=18, size=2, col="blue") +
+  
+  scale_y_continuous(
+    breaks = c(0, 0.25, 0.5, 0.75, 1.00),  #  0.00 0.028 0.11 | 0.25 | 0.44 0.69 1.00
+    labels = c('-3', '0', '+1', '+2', '+3')) +
+  theme_minimal() +
+  scale_fill_brewer(palette="Pastel1") +
+  labs(title="\n\n", x=NULL, y="    ") +
+  theme(
+    axis.text.y=element_text(size=8),
+    strip.placement="outside",
+    strip.text.y=element_text(size=11, face="bold", color='black'),
+    axis.text.x=element_text(size=9, angle=40, hjust=1, vjust=1.04,face='bold'),
+    panel.grid.major.x = element_blank(),
+    panel.grid.minor.y = element_blank(),
+    panel.grid.major.y = element_line(size=.3),
+    panel.spacing = unit(0.7, "lines"),
+    legend.title = element_blank(),
+    legend.position="none",
+    aspect.ratio = 0.26
+  )
+g
+
+ggsave('../Attachment Distributions.png', g, dpi = 550, width=5.5, height=4.5)
+
+```
+
+
+```{r}
+# options(repr.plot.width=12, repr.plot.height=12)
+# 
+# # Calculate counts
+# n_below <- sum(df$mat_antipathy < 0.75, na.rm=TRUE)
+# n_above <- sum(df$mat_antipathy >= 0.75, na.rm=TRUE)
+# n <- n_below + n_above
+# 
+# bw <- 0.05
+
+# # Create density plot
+# ggplot(df, aes(x = mat_antipathy)) +
+#   geom_histogram(aes(y = ..count..), binwidth=bw, boundary = 0, alpha = 0.5) +
+#   geom_density(aes(y = ..count.. * bw), size=0.5, fill = "lightblue", alpha = 0.2, color = "black", ) +  # Density curve
+#   # geom_density(aes(y = ..density.. * n * bw), size=1, fill = "lightblue", alpha = 0.2, color = "black", ) +  # Density curve
+#   geom_vline(xintercept = 0.75, linetype = "dashed", color = "blue", alpha=0.8, size = 0.5) + # Vertical cutoff line
+#   xlim(0, 1) +
+#   annotate("text", x = 0.4, y = 3, label = paste0("n = ", n_below), size = 5, hjust = 1) + # Label for below
+#   annotate("text", x = 0.85, y = 3, label = paste0("n = ", n_above), size = 5, hjust = 0) + # Label for above
+#   labs(x = "Maternal Antipathy Score", y = "Density") +  # Axis labels
+#   theme_classic(base_size = 14) +  # Clean academic styling
+#   theme(axis.title = element_text(face = "bold"),  # Bold axis titles
+#         axis.text = element_text(size = 12))  # Adjust text size
+
+# plot_hist_density_facet <- function(data, vars, cutoffs = NULL, binwidth = 0.05) {
+#
+#   # Convert data to long format for faceting
+#   df_long <- data[, vars] %>%
+#     pivot_longer(cols = everything(), names_to = "variable", values_to = "value")
+#
+#   # Compute counts for annotations (above/below cutoff)
+#   cutoff_counter <- function(var, cutoff) {
+#     hist_counts <- hist(data[[var]], breaks = seq(0, 1, binwidth), plot = FALSE)$counts
+#     max_count <- max(hist_counts, na.rm = TRUE)
+#
+#     tibble(
+#       variable = var,
+#       n_below = sum(data[[var]] < cutoff,na.rm = TRUE),
+#       n_above = sum(data[[var]] >= cutoff, na.rm = TRUE),
+#       cutoff = cutoff,
+#       max_count = max_count
+#     )
+#   }
+#
+#   if (!is.null(cutoffs)) {
+#     cutoff_df <- map2_dfr(vars, cutoffs, cutoff_counter)
+#   } else {
+#     cutoff_df <- NULL
+#   }
+#
+#   p <- ggplot(df_long, aes(x = value)) +
+#     geom_histogram(aes(y = ..count..),
+#                    binwidth = binwidth,
+#                    boundary = 0,
+#                    fill = "gray70",
+#                    color = "black",
+#                    alpha = 0.5) +
+#     geom_density(aes(y = ..density.. * nrow(data) * binwidth),
+#                  size=0.5,
+#                  fill = "lightblue",
+#                  alpha = 0.2,
+#                  color = "black") +
+#     facet_wrap(~variable,
+#                nrow = NULL,
+#                ncol = 2,
+#                scales = "free_y",
+#                shrink = F,
+#                dir = "v",
+#                strip.position = "top",
+#                axes = "margins") +
+#     labs(x = "", y = "") +
+#     xlim(0, 1)
+#
+#
+#   # Add vertical lines and labels if cutoffs exist
+#   if (!is.null(cutoffs)) {
+#     p <- p + geom_vline(data = cutoff_df,
+#                  aes(xintercept = cutoff),
+#                  linetype = 3,
+#                  color = "red",
+#                  size = 1,
+#                  alpha=0.5)
+#
+#      p <- p + geom_text(data = cutoff_df,
+#                 aes(x = cutoff - 0.15, y = max_count * 0.8, label = paste0("n = ", n_below)),
+#                 size = 3,
+#                 hjust = 1,
+#                 color = "black",
+#                 fontface = "bold")
+#
+#      p <- p + geom_text(data = cutoff_df,
+#                 aes(x = cutoff + 0.15, y = max_count * 0.8, label = paste0("n = ", n_above)),
+#                 size = 3,
+#                 hjust = 0,
+#                 color = "black",
+#                 fontface = "bold")
+#   }
+#
+#   p <- p + theme_classic(base_size = 14) +
+#     theme(
+#       axis.title = element_text(face = "bold"),
+#       axis.text = element_text(size = 10),
+#       strip.background = element_blank(),  # Remove facet box
+#       strip.text = element_text(size = 10, face = "bold"),  # Adjust font
+#       panel.spacing = unit(1, "lines")  # Space out facets
+#     )
+#
+#   return(p)
+# }
+#
+# # cutoffs for antipathy are 28 and 30 for maternal and paternal respectively
+# # questions = [1, 4, 6, 8, 9, 10, 11, 16]
+# # N = len(questions)
+# # mat_cutoff = ((28 / N) - 1) / (5 - 1) --> 0.625
+# # pat_cutoff = ((30 / N) - 1) / (5 - 1) --> 0.6875
+#
+# # cutoffs for neglect are 25 and 26 for maternal and paternal respectively
+# # questions = [2, 3, 5, 7, 12, 13, 14, 15]
+# # N = len(questions)
+# # mat_cutoff = ((25 / N) - 1) / (5 - 1) --> 0.53125
+# # pat_cutoff = ((26 / N) - 1) / (5 - 1) --> 0.5625
+#
+#
+# vars <- c("mat_antipathy", "mat_neglect", "mat_psychab", "mat_physab",
+#           "pat_antipathy", "pat_neglect", "pat_psychab",  "pat_physab")
+# cutoffs <- c(0.53125, 0.5625, NULL, NULL, 0.625, 0.6875, NULL, NULL)
+#
+# vars2 <- c("rolerev","physab", "sexab")
+# cutoffs2 <- c(10, 0.06, 0.06)
+#
+#
+# plot_hist_density_facet(df,vars=vars, cutoffs=cutoffs)
+# plot_hist_density_facet(df,vars=vars2, cutoffs=cutoffs2)
+
+```
+
+### **VisualizingPrevalence of Dichotomous CECA Variables**
+
+```{r}
+
+# Select the dichotomous variables and convert to boolean
+maternal <- c("mat_antipathy_di", "mat_neglect_di", "mat_physab_di")
+paternal <- c("pat_antipathy_di", "pat_neglect_di", "pat_physab_di")
+general <- c("sexab_di", "physab_di")
+
+ceca_di <- c(maternal, paternal, general)
+df[ceca_di] <- lapply(df[ceca_di], as.logical)
+
+df$neglect_di <- df$mat_neglect_di | df$pat_neglect_di
+df$antipathy_di <- df$mat_antipathy_di | df$pat_antipathy_di
+general <- c("neglect_di", "antipathy_di", "sexab_di", "physab_di")
+# non dichotomous: role reversal, psychological abuse
+
+
+# Function to recode binary columns into categorical variable
+convert_to_category <- function(df) {
+  df_ <- df %>%
+   # mutate(across(everything(), as.logical)) %>%  # Convert factors to boolean
+    mutate(
+      maternal_category = case_when(
+        !mat_antipathy_di & !mat_neglect_di & !mat_physab_di ~ "None",
+        (mat_antipathy_di | mat_neglect_di) & !mat_physab_di ~ "Neglect and/or Antipathy",
+        !mat_antipathy_di & !mat_neglect_di & mat_physab_di ~ "Physical abuse",
+        (mat_antipathy_di | mat_neglect_di) & mat_physab_di ~ "Physical abuse & others"
+      ),
+      paternal_category = case_when(
+        !pat_antipathy_di & !pat_neglect_di & !pat_physab_di ~ "None",
+        (pat_antipathy_di | pat_neglect_di) & !pat_physab_di ~ "Neglect and/or Antipathy",
+        !pat_antipathy_di & !pat_neglect_di & pat_physab_di ~ "Physical abuse",
+        (pat_antipathy_di | pat_neglect_di) & pat_physab_di ~ "Physical abuse & others"
+      ),
+      general_category = case_when(
+        !antipathy_di & !neglect_di & !(sexab_di | physab_di) ~ "None",
+        !antipathy_di & neglect_di & !(sexab_di | physab_di) ~ "Neglect",
+        antipathy_di & !neglect_di & !(sexab_di | physab_di) ~ "Antipathy",
+        antipathy_di & neglect_di & !(sexab_di | physab_di) ~  "Neglect & Antipathy",
+        !(antipathy_di | neglect_di) & (sexab_di | physab_di) ~ "Abuse",
+        (antipathy_di | neglect_di) & (sexab_di | physab_di) ~ "Abuse & Others",
+      )
+    )
+    
+  levels <- c("None", "Neglect and/or Antipathy", "Physical abuse", "Physical abuse & others")
+  df_$maternal_category <- factor(df_$maternal_category, levels=levels)
+  df_$paternal_category <- factor(df_$paternal_category, levels=levels)
+  
+  levels_gen <- c("None", "Neglect", "Antipathy", "Neglect & Antipathy", "Abuse", "Abuse & Others")
+  df_$general_category <- factor(df_$general_category, levels=levels_gen)
+  
+  df_$moodgroup <- df$moodgroup
+
+  return(df_[, c('moodgroup', 'maternal_category','paternal_category','general_category')])
+}
+
+tmp  <- convert_to_category(df)
+
+library(viridis)
+library(hrbrthemes)
+
+# Plot the prevalence of each category by mood group
+tmp_ <- tmp[!is.na(tmp$maternal_category),]
+
+f1 <- ggplot(tmp_, aes(y = moodgroup, fill = forcats::fct_rev(maternal_category))) +
+  geom_bar(position="fill", color = "black") +
+  scale_fill_viridis(discrete = T) +
+  guides(fill = guide_legend(title = "")) +
+  scale_x_continuous(breaks = c(0, 0.25, 0.50, 0.75, 1), 
+                     labels = scales::percent(c(0, 0.25, 0.50, 0.75, 1))) +
+  xlab("") + 
+  ylab("")  +
+  theme_classic() +
+  theme_ipsum() +
+  theme(plot.title = element_text(size = 12, face = "bold")) +
+  ggtitle("Prevalence of Maternal CECA Dichotomous Variables by Mood Group")
+
+tmp_ <- tmp[!is.na(tmp$paternal_category),]
+
+f2 <- ggplot(tmp_, aes(y = moodgroup, fill = forcats::fct_rev(paternal_category))) +
+  geom_bar(position="fill", color = "black") +
+  scale_fill_viridis(discrete = T) +
+  guides(fill = guide_legend(title = "")) +
+  scale_x_continuous(breaks = c(0, 0.25, 0.50, 0.75, 1), 
+                     labels = scales::percent(c(0, 0.25, 0.50, 0.75, 1))) +
+  xlab("") + 
+  ylab("")  +
+  theme_classic() +
+  theme_ipsum() +
+  theme(plot.title = element_text(size = 12, face = "bold")) +
+  ggtitle("Prevalence of Paternal CECA Dichotomous Variables by Mood Group")
+
+tmp_ <- tmp[!is.na(tmp$general_category),]
+
+f3 <- ggplot(tmp_, aes(y = moodgroup, fill = forcats::fct_rev(general_category))) +
+  geom_bar(position="fill", color = "black") +
+  scale_fill_viridis(discrete = T) +
+  guides(fill = guide_legend(title = "")) +
+  scale_x_continuous(breaks = c(0, 0.25, 0.50, 0.75, 1), 
+                     labels = scales::percent(c(0, 0.25, 0.50, 0.75, 1))) +
+  xlab("") + 
+  ylab("")  +
+  theme_classic() +
+  theme_ipsum() +
+  theme(plot.title = element_text(size = 12, face = "bold")) +
+  ggtitle("Prevalence of CECA Dichotomous Variables by Mood Group")
+  
+print(f1)
+print(f2)
+print(f3)
+
+ggsave('../Prevalence of Maternal CECA Dichotomous Variables across Mood Groups.png', f1, dpi=500, width=7.5, height=5.5)
+ggsave('../Prevalence of Paternal CECA Dichotomous Variables across Mood Groups.png', f2, dpi=500, width=7.5, height=5.5)
+ggsave('../Prevalence of CECA Dichotomous Variables across Mood Groups.png', f3, dpi=500, width=7.5, height=5.5)
+
+```
+
+
+### **Correlational Analysis**
+
+
+```{r Corr Functions}
+# Formats a correlation output object into a long format plottable dataframe
+get_corr_long <- function(corr) {
+    
+    vars <- c("x", "y")
+    r <- reshape2::melt(corr$r, varnames=vars, value.name='r')
+    p <- reshape2::melt(corr$p, varnames=vars, value.name='p')
+    corr_long <- merge(r, p, by=vars, all.x = TRUE, all.y = TRUE)
+    
+    # if p.adj is available add it
+    if ('p.adj' %in% names(corr)) {
+      p.adj <- reshape2::melt(corr$p.adj, varnames=vars, value.name='p.adj')
+      corr_long <- merge(corr_long, p.adj, by=vars, all.x = TRUE, all.y = TRUE)
+    } 
+    
+    # if n is available, add it
+    n <- corr$n
+    if (is.data.frame(n) || is.matrix(n)) {
+        n <- reshape2::melt(n, varnames=vars, value.name='n')
+        corr_long <- merge(corr_long, n, by=vars, all.x = TRUE, all.y = TRUE)
+    } else if (!is.null(n)) {
+        corr_long$n <- n
+    } 
+    
+    # Create a column to mask diagonal elements where x == y
+    # rpn <- rpn[as.character(rpn$x) != as.character(rpn$y), ]
+    corr_long$mask <- as.character(corr_long$x) == as.character(corr_long$y)
+
+    # Fill missing p values
+    corr_long[is.na(corr_long$p) | corr_long$mask, 'p'] <- 1.0
+    
+    return(corr_long)
+}
+
+is_binary <- function(x) {
+  unique_vals <- unique(na.omit(x))  # Remove NA values and find unique values
+  length(unique_vals) == 2           # Check if there are exactly two unique values
+}
+```
+
+
+```{r Corr Functions}
+corr_eval <- function(mat, xvars, yvars, keepbin=FALSE, manual=FALSE) {
+    
+    if (!keepbin) {
+      mat <- mat[, !unlist(lapply(mat, is_binary))]
+    }
+    xvars <- xvars[xvars %in% colnames(mat)]
+    yvars <- yvars[yvars %in% colnames(mat)]
+    
+    nX <- length(xvars)
+    nY <- length(yvars)
+    
+    pmat <- matrix(NA, nrow=nX, ncol=nY)
+    rownames(pmat) <- xvars
+    colnames(pmat) <- yvars
+    
+    nmat <- matrix(NA, nrow=nX, ncol=nY)
+    rownames(nmat) <- xvars
+    colnames(nmat) <- yvars
+      
+    for (x in xvars) {
+        for (y in yvars) {
+            nmat[x, y] <- sum(complete.cases(mat[, x], mat[, y]))
+        }
+    }
+    
+    # main cor test on only nmat > 5
+    xtest <- rownames(nmat)[(rowSums(nmat) > 5)]
+    ytest <- colnames(nmat)[(colSums(nmat) > 5)]
+    
+    if (manual==TRUE) {
+        
+        # n and p values
+        for (x in xvars) {
+            for (y in yvars) {
+                pmat[x, y] <- ifelse(
+                    nmat[x, y] <= 5, 
+                    NA, 
+                    cor.test(
+                        mat[, x], 
+                        mat[, y], 
+                        method="pearson", 
+                        continuity = FALSE, 
+                        exact = FALSE, 
+                        na.action=1
+                    )$p.value
+                )
+            }
+        }
+        
+        cormat <- cor(x=mat[, xtest], y=mat[, ytest],  method="spearman", use="pairwise.complete.obs")
+        out <- list(r=cormat, p=pmat, n=nmat)
+        
+    } else {
+      
+        # Compute correlations via psych with holm-adjusted p values
+        out <- psych::corr.test(
+            x=mat[, xtest], y=mat[, ytest], 
+            method="pearson", use = "pairwise", adjust="fdr", # fdr, holm, BH, BY
+            alpha=.05, ci=FALSE, minlength=5, normal=FALSE
+        )
+    }
+    
+    return(get_corr_long(out))
+}
+
+
+# Corr Visualization
+gen_corrmap <- function(corr_data, title, x_order, y_order, show_n=FALSE) {
+
+  # Keep only variables in the var order and sort them as factors
+  cd <- corr_data[corr_data$x %in% x_order & corr_data$y %in% y_order, ]
+  cd$x <- factor(cd$x, levels = x_order)
+  cd$y <- factor(cd$y, levels = y_order)
+  
+  # Create display labels
+  cd$pstar <- ifelse(
+    cd$p.adj < 0.001, "***", ifelse(
+    cd$p.adj < 0.01, "**", ifelse(
+    cd$p.adj < 0.05, "*", ifelse(
+    cd$p.adj < 1, "", "")))
+  )
+  
+  cd$show <- (cd$p < 0.1) # show these values
+  cd$sig <- (cd$p.adj < 0.05) # bold these values
+  cd$sig_almost <-(cd$p.adj >= 0.05) & (cd$p < 0.05)  
+
+  cd$label <- ifelse(
+    cd$show,
+    paste0(round(cd$r, 2), cd$pstar, ifelse(show_n, paste0("\nn=", cd$n), "")),
+    ""
+  )
+
+  corrplot <- cd %>%
+    ggplot(aes(x=y, y=x, fill=r)) + 
+    geom_tile(color = "white", lwd = 1.2, linetype = 1) +
+    xlim(y_order) +
+    ylim(rev(x_order)) +
+    
+    # Colors
+    scale_fill_gradient2(
+      low="#075AFF", high="#b02e2e", mid="#FFFFCC", na.value="#FFFFCC",
+      midpoint=0, limit=c(-0.70, 0.70), name=""
+    ) +
+    
+    # Labels
+    labs(title=title, x = "", y = "") +
+    geom_text(aes(label=ifelse(sig, label, ""), fontface = "bold"), color="black", size=4) +
+    geom_text(aes(label=ifelse(sig_almost, label, "")), color="black", size=4) +
+  
+  
+    # Aesthetics 
+    theme_minimal() + 
+    theme(
+        axis.text.x = element_text(size=14, angle = 40, face ='bold',  color="black", vjust = 1.05, hjust = 1),
+        axis.text.y = element_text(size=14, face ='bold', color="black", hjust = 1),
+        panel.grid.major = element_blank(),
+        panel.grid.minor = element_blank() 
+    ) +
+    guides(fill=F) + # guide_colorbar(label=F, ticks.colour=NA, barwidth = 0.6, barheight = 10)) +
+    coord_fixed(ratio=1)
+  
+  return(corrplot)
+  
+}
+
+corr <- list()
+
+
+labels = c(
+  "mat_antipathy"='Mat.Antipathy',
+  "mat_neglect"='Mat.Neglect',
+  "mat_psychab"='Mat.PsychAbuse',
+  "mat_physab"='Mat.PhysicalAbuse',
+  "mat_adv"="Maternal.Adversity",
+  
+  "pat_antipathy"='Pat.Antipathy',
+  "pat_neglect"='Pat.Neglect',
+  "pat_psychab"='Pat.PsychAbuse',
+  "pat_physab"="Pat.PhysicalAbuse",
+  "pat_adv"="Paternal.Adversity",
+
+  "rolerev"="Role.Reversal",
+  "physab"="Physical.Abuse",
+  "sexab"="Sexual.Abuse",
+  "global_adv"="Global.Adversity",
+  
+  'onset'='Age.of.Onset',
+  'comorbid_sx'='Comorbid.Sx',
+  'comorbid_dx'='Comorbid.Dx',
+  'sev_grouped'='Severity',
+  'sev'='Severity.Standardized',
+  
+  "scaled_symptoms"="Symptoms",
+  "grouped_attempts"="Sc.Attempts",
+  "admissions_dep"="Depressive.Admissions",
+  "admissions_man"="Mania.Admissions",
+  "episodes_dep"="Depressive.Episodes",
+  
+  'secure'='Secure',
+  "fearful"='Fearful',
+  "preoccupied"="Preoccupied", 
+  "dismissing"="Dismissing",
+  "distrustful"="Distrustful"
+)
+```
+
+
+```{r, MDD Correlation}
+# Compute Correlations by Mood Group
+mdd <- df[df$moodgroup=='MDD',]
+mdd <- mdd %>% rename_with(~ labels[.x], .cols = names(mdd)[names(mdd) %in% names(labels)])
+
+subset_mdd <- data.frame(lapply(mdd[ , sapply(mdd, is.numeric)], as.numeric))
+# mice_out <- mice::mice(subset_mdd, seed=42, printFlag=FALSE)
+# subset_mdd <- complete(mice_out)
+print(glue("{nrow(na.omit(subset))} --> {nrow(subset_imp)}"))
+
+attachment <- c("Secure", "Fearful", "Preoccupied", "Distrustful") # "Dismissing", 
+
+ceca_mdd <- c(
+  "Mat.Antipathy","Mat.Neglect", "Mat.PsychAbuse", # "Mat.PhysicalAbuse",
+  "Pat.Antipathy",  "Pat.Neglect", "Pat.PsychAbuse",# "Pat.PhysicalAbuse",
+  #"Role.Reversal", 
+  "Physical.Abuse"
+  #"Sexual.Abuse"
+)
+scid_mdd <- c('Severity', 'Comorbid.Sx', 'Age.of.Onset')
+
+corr$mdd <- rbind(
+  corr_eval(subset_mdd, ceca_mdd, scid_mdd),
+  corr_eval(subset_mdd, ceca_mdd, attachment),
+  corr_eval(subset_mdd, scid_mdd, attachment)
+  #corr_eval(mdd, scid_mdd, scid_mdd)
+)
+fig_mdd <- gen_corrmap(
+  corr$mdd, title='', 
+  x_order=c(ceca_mdd, ' ', scid_mdd), 
+  y_order=c((scid_mdd), ' ', attachment)
+) 
+
+print(fig_mdd)
+
+ggsave('../Correlations - MDD.png', fig_mdd, dpi=500, width=8.5, height=8.5)
+```
+
+
+```{r, BP1 Correlation}
+# Compute Correlations by Mood Group
+bp1 <- df[df$moodgroup=='BP1',]
+bp1 <- bp1 %>% rename_with(~ labels[.x], .cols = names(bp1)[names(bp1) %in% names(labels)])
+
+subset_bp1 <- data.frame(lapply(bp1[ , sapply(bp1, is.numeric)], as.numeric))
+# mice_out <- mice::mice(subset_bp1, seed=42, printFlag=FALSE)
+# subset_bp1 <- complete(mice_out)
+print(glue("{nrow(na.omit(subset))} --> {nrow(subset_imp)}"))
+
+attachment <- c("Secure", "Fearful", "Preoccupied", "Distrustful") # "Dismissing", 
+
+ceca_bp1 <- c(
+  "Mat.Antipathy", # "Mat.Neglect", 
+  "Mat.PsychAbuse", 
+  "Mat.PhysicalAbuse",
+  #"Pat.Antipathy",  "Pat.Neglect", 
+  "Pat.PsychAbuse",
+  "Pat.PhysicalAbuse",
+  "Role.Reversal",  "Sexual.Abuse" # "Physical.Abuse",
+)
+
+scid_bp1 <- c('Severity', 'Comorbid.Sx', 'Age.of.Onset')
+
+corr$bp1 <- rbind(
+  corr_eval(subset_bp1, ceca_bp1, scid_bp1),
+  corr_eval(subset_bp1, ceca_bp1, attachment),
+  corr_eval(subset_bp1, scid_bp1, attachment)
+)
+fig_bp1 <- gen_corrmap(
+  corr$bp1, title='', 
+  x_order=c(ceca_bp1, '', scid_bp1), 
+  y_order=c(scid_bp1, '', attachment)
+)
+
+print(fig_bp1)
+
+ggsave('../Correlations - BP1.png', fig_bp1, dpi=500, width=8.5, height=8.5)
+```
+
+```{r}
+
+ggplot(subset_bp1, aes(x = Role.Reversal, y = Comorbid.Sx)) +
+  geom_point(alpha = 0.7, color = "steelblue") +
+  geom_smooth(method = "lm", se = TRUE, color = "darkred") +
+  theme_minimal() + theme(aspect=1) +
+
+  ggplot(complete(mice_out), aes(x = Role.Reversal, y = Comorbid.Sx, color=is.na(subset_bp1$Role.Reversal))) +
+  geom_point(alpha = 0.7) +
+  geom_smooth(method = "lm", se = TRUE, color = "purple") +
+  theme_minimal() + theme(aspect=1, legend=element_blank(), legend.title = element_blank(), #  element_text(face = "bold", size=10),
+      legend.text = element_blank())
+```
+
+
+```{r, BP2 Correlation}
+bp2 <- df[df$moodgroup=='BP2',]
+bp2 <- bp2 %>% rename_with(~ labels[.x], .cols = names(bp2)[names(bp2) %in% names(labels)])
+
+subset_bp2 <- data.frame(lapply(bp2[ , sapply(bp2, is.numeric)], as.numeric))
+# mice_out <- mice::mice(subset_bp2, seed=42, printFlag=FALSE)
+# subset_bp2 <- complete(mice_out)
+print(glue("{nrow(na.omit(subset))} --> {nrow(subset_imp)}"))
+
+attachment <- c("Secure", "Fearful", "Preoccupied", "Distrustful") # "Dismissing", 
+
+ceca_bp2 <- c(
+  "Mat.Antipathy", # "Mat.Neglect", 
+  "Mat.PsychAbuse", 
+  #"Mat.PhysicalAbuse",
+  "Pat.Antipathy",  #"Pat.Neglect", 
+  "Pat.PsychAbuse",
+  #"Pat.PhysicalAbuse",
+  "Role.Reversal",  
+  "Physical.Abuse",
+  "Sexual.Abuse" # 
+)
+
+scid_bp2 <- c('Severity', 'Comorbid.Sx', 'Age.of.Onset')
+
+
+corr$bp2 <- rbind(
+  corr_eval(subset_bp2, ceca_bp2, scid_bp2),
+  corr_eval(subset_bp2, ceca_bp2, attachment),
+  corr_eval(subset_bp2, scid_bp2, attachment)
+)
+fig_bp2 <- gen_corrmap(
+  corr$bp2, title='', 
+  x_order=c(ceca_bp2, '', scid_bp2), 
+  y_order=c(scid_bp2, '', attachment)
+)
+
+print(fig_bp2)
+
+# scid_bp2 <- c(
+#   'sev', 'oonset',
+#   'comorbid_sx', # 'standardized_comorbid_sx', 'comorbid_dx', 
+#   "scaled_symptoms", # 'standardized_symptoms', 
+#   "grouped_attempts", # "standardized_attempts", 
+#   "admissions_dep", # "standardized_admissions", "grouped_admissions",
+#   "episodes_dep" #"episodes_hypo" # "episodes_man", "standardized_episodes", "grouped_episodes", 
+# )
+
+
+ggsave('../Correlations - BP2.png', fig_bp2, dpi=500, width=8.5, height=8.5)
+
+```
+
+
+
+### **Mediation & Moderation Analysis**
+
+Check for parametric assumptions 
+
+The use of parametric tests for numerical variable comparison (such as Students t test) is ubiquitous and in many cases robust. Assumptions underly the use of these tests. They can be tedious to check, so much so that some researchers ignore them. It is important to be aware of these, though, and to test them before the final decision to use parametric tests is made.
+What are these assumptions, then? Below follows a short description of the four important assumptions.
+
+Assumptions:
+- Normal distribution of data. The p value for parametric tests depends upon a normal sampling distribution. If the sample size is large enough and the actual sample data point value are approximately normally distributed, then the central limit theorem ensures a normally distributed sampling distribution.
+In regression analysis and in general linear models, it is the errors that need to be normally distributed.
+
+- Homogeneity of variance. This refers to the need for a similarity in the variance throughout the data. This means that the variable in the populations from which the samples were taken have a similar variance in these populations.
+In the case of regression, the variance of one variable should be the same as all the other variables.
+
+- Independence. Data point values for variables for different groups should be independent of each other. In regression analysis, the errors should likewise be independent.
+
+```{r, BP1 Mediation Tests}
+# Mediation Effect Confirmation on Selected Hypothetical Associations
+
+## BP1
+# Psychological Abuse (2) -> comorbid Sx, Dx, Dep Episodes, Sev
+
+# Confirmed: Role.Reversal
+xvars <- c("Role.Reversal") # Global.Adversity Paternal.Adversity Maternal.Adversity
+yvars <- c("Comorbid.Sx", "Comorbid.Dx")
+m <- "Fearful" 
+# c("fearful", "fearful", "secure_vs_fearful", "fearful", "fearful")[ix] # "preoccupied", fearful", "dismissing",
+
+subset <- bp1[, c(xvars, m, yvars)]
+mice_out <- mice::mice(subset, seed=42, printFlag=FALSE)
+subset_imp <- complete(mice_out)
+print(glue("{nrow(na.omit(subset))} --> {nrow(subset_imp)}"))
+
+for (x in xvars) {
+  for (y in yvars) {
+  
+  # Normality Assumption: The Shapiro-Wilk test can be used.
+  # A p value of less than 0.05 indicates a high likelihood that the assumption for normality is NOT met.
+  # print(shapiro.test(subset_imp[,x_])$p)
+  # print(shapiro.test(subset_imp[,m])$p)
+  # print(shapiro.test(subset_imp[,y])$p)
+  
+  # Model fits
+  # # XY <- as.formula(glue("{y} ~ {x}"))
+  XM <- as.formula(glue("{m} ~ {x}"))
+  XMY <- as.formula(glue("{y} ~ {x} + {m}")) # effect of x on y given m
+  # direct.model <- lm(XY, data=subset_imp)
+  med.model <- lm(XM, data=subset_imp)
+  full.model <- lm(XMY, data=subset_imp)
+  # round(summary(direct.model)$coefficients, 3)
+  print(round(summary(med.model)$coefficients, 3))
+  print(round(summary(full.model)$coefficients, 3))
+
+  result <- mediation::mediate(
+    model.m=med.model,
+    model.y=full.model, 
+    treat=x, 
+    mediator=m, 
+    conf.level = 0.95,
+    boot=TRUE, 
+    sims=500
+  )
+  
+  # require(flexplot)
+  # mediate_plot(XMY, data=subset_imp)
+  # visualize(med.model)
+  print(XMY)
+  print(summary(result))
+  }
+}
+
+
+```
+
+```{r, MDD Mediation Tests}
+## MDD
+
+ix <- 5
+x <- c("Pat.Antipathy", "Pat.Neglect", "Pat.PsychAbuse", "Pat.PhysicalAbuse", "Global.Adversity")[ix]
+m <- c("Preoccupied", "Secure", "Distrustful", "Distrustful", "Preoccupied")[ix]
+y <- c("Comorbid.Dx", "Comorbid.Dx", "Comorbid.Sx", "Comorbid.Sx", "Comorbid.Dx")[ix]
+
+
+subset <- mdd[, c(x, m, y)]
+# mice_out <- mice::mice(subset, seed=42, printFlag=FALSE)
+# subset_imp <- complete(mice_out)
+# print(glue("{nrow(na.omit(subset))} --> {nrow(subset_imp)}"))
+
+# Normality Assumption: The Shapiro-Wilk test can be used.
+# A p value of less than 0.05 indicates a high likelihood that the assumption for normality is NOT met.
+# print(shapiro.test(mdd[,x])$p)
+# print(shapiro.test(mdd[,m])$p)
+# print(shapiro.test(mdd[,y])$p)
+
+
+# Model fits
+# XY <- as.formula(glue("{y} ~ {x}"))
+# MY <-as.formula(glue("{y} ~ {m}"))
+XM <- as.formula(glue("{m} ~ {x}"))
+XMY <- as.formula(glue("{y} ~ {x} + {m}")) # effect of x on y given m
+# direct.model <- lm(XY, data=subset)
+med.model <- lm(XM, data=subset)
+full.model <- lm(XMY, data=subset)
+# round(summary(direct.model)$coefficients, 3)
+# round(summary(b.model)$coefficients, 3)
+round(summary(med.model)$coefficients, 3)
+round(summary(full.model)$coefficients, 3)
+
+#require(flexplot)
+# visualize(direct.model)
+# visualize(b.model)
+# visualize(med.model)
+# visualize(full.model)
+
+result <- mediation::mediate(
+  model.m=med.model,
+  model.y=full.model, 
+  treat=x, 
+  mediator=m, 
+  conf.level = 0.95,
+  boot=TRUE, 
+  sims=501
+)
+
+require(flexplot)
+# in flexplot mediate_plot, we must specify the m variable before the x variable
+mediate_plot(as.formula(glue("{y} ~ {m} + {x}")), data=subset_imp) + aesthetics
+
+print(XMY)
+summary(result)
+```
+
+```{r, BP2 Mediation Tests}
+## BP2
+
+
+# Confirmed: Role.Reversal
+xvars <- c("Paternal.Adversity")#, "Paternal.Adversity")#  Maternal.Adversity
+yvars <- c("Comorbid.Sx")
+m <- 'secure_vs_fearful' # "secure_vs_fearful"  #Fearful" 
+
+subset <- bp2[, c(xvars, m, yvars)]
+# mice_out <- mice::mice(subset, seed=42, printFlag=FALSE)
+# subset_imp <- complete(mice_out)
+#print(glue("{nrow(na.omit(subset))} --> {nrow(subset_imp)}"))
+
+for (x in xvars) {
+  for (y in yvars) {
+    
+  # Normality Assumption: The Shapiro-Wilk test can be used.
+  # A p value of less than 0.05 indicates a high likelihood that the assumption for normality is NOT met.
+  # print(shapiro.test(subset_imp[,x])$p)
+  # print(shapiro.test(subset_imp[,m])$p)
+  # print(shapiro.test(subset_imp[,y])$p)
+
+  # Model fits
+  # # XY <- as.formula(glue("{y} ~ {x}"))
+  XM <- as.formula(glue("{m} ~ {x}"))
+  XMY <- as.formula(glue("{y} ~ {x} + {m}")) # effect of x on y given m
+  # direct.model <- lm(XY, data=subset_imp)
+  med.model <- lm(XM, data=subset_imp)
+  full.model <- lm(XMY, data=subset_imp)
+  # round(summary(direct.model)$coefficients, 3)
+  print(round(summary(med.model)$coefficients, 3))
+  print(round(summary(full.model)$coefficients, 3))
+  
+  result <- mediation::mediate(
+    model.m=med.model,
+    model.y=full.model, 
+    treat=x, 
+    mediator=m, 
+    conf.level = 0.95,
+    boot=TRUE, 
+    sims=500
+  )
+  
+  # require(flexplot)
+  mediate_plot(XMY, data=subset_imp)
+  print(visualize(full.model))
+
+  print(XMY)
+  print(summary(result))
+  }
+}
+
+```
+
+
+```{r}
+# View results
+
+view_mediator <- function(data, x, m, y, thresh=2/6 + 0.02, breaks=NULL, labels=NULL) {
+  # require(stringr)
+  # x_ <- str_to_title(str_replace(x, '_', ' '))
+  # m_ <- str_to_title(str_replace(m, '_', ' '))
+  # y_ <- str_to_title(str_replace(y, '_', ' '))
+
+  subset <- data[, c(x, m, y)]
+  mice_out <- mice::mice(subset, seed=42, printFlag=FALSE)
+  subset_imp <- as.data.frame(lapply(complete(mice_out), as.numeric))
+
+  # attachment binning 
+  # subset_imp[, m] <-  ifelse(subset_imp[, m] > 0, T, F)
+  subset_imp$Attachment <- ifelse(subset_imp[, m] < thresh, glue('Not {m}'), m)
+  subset_imp$Attachment <- factor(subset_imp$Attachment, levels=c(m, glue('Not {m}')))
+  
+  aesthetics <- list(
+    theme_minimal(),
+    theme(
+      scale_fill_brewer(palette="Pastel2", direction=1),
+      legend.title = element_blank(), #  element_text(face = "bold", size=10),
+      legend.text = element_text(size = 10), #, face='bold'), 
+      legend.key.size = unit(1, "lines"),
+    
+      axis.text.y=element_text(face='bold', size=10),
+      axis.text.x=element_text(face='bold', size=10),
+      axis.title.y=element_text(face='bold', size=12, margin = margin(t = 0, r = 10, b = 0, l = 0)),
+      axis.title.x=element_text(face='bold', size=12, margin = margin(t = 10, r = 0, b = 0, l = 0)),
+      # strip.text = element_text(face='bold', size=10),
+  
+      panel.border = element_rect(color = "black", fill = NA, size = 1), # Border around facets
+      panel.spacing = unit(0.7, "lines"),
+      panel.grid.major.x = element_line(size=.25),
+      panel.grid.major.y = element_line(size=.25),
+      panel.grid.minor.x = element_line(size=.1),
+      panel.grid.minor.y = element_line(size=.1),
+      aspect.ratio = 1
+    )
+  )
+
+  g <- flexplot(
+    data=subset_imp, 
+    formula=as.formula(glue("{y} ~ {x} + Attachment")),
+    method="rlm",  # "lm", "polynomial", "rlm", "glm"
+    spread='quartiles', #c("quartiles", "stdev", "sterr"),
+    se=F,
+    jitter=c(0.08, 0.08),
+    bins=2, 
+    labels=labels,
+    alpha=0.8
+  ) + aesthetics
+  # + xlim(-0.02, 1.02) 
+  return(g)
+}
+```
+
+
+```{r}
+input <- list(
+  x='Paternal.Adversity', # 'Paternal.Adversity', Global.Adversity
+  m='secure_vs_fearful', #'Fearful', # 'Fearful' Preoccupied Secure Distrustful
+  y='Comorbid.Sx',
+  data=bp2,
+  thresh=0.5
+  #breaks=list(Fearful=c(0.25)),
+)
+g <- do.call(view_mediator, input)# + xlim(-0.02, 1.02) 
+
+#ggsave(glue('../Flexplot - BP1 - {input$y} ~ {input$x} + {input$m}.png'), g, dpi=500, width=5., height=5.)
+
+g
+```
+
+
+
+
+
+```{r}
+# library(ggplot2)
+# library(ggpubr)
+# library(cowplot)
+
+# df_ranked <- bp2 %>%
+#   mutate(a_rank = rank(mat_psychab),
+#          b_rank = rank(sev))
+# 
+# # Base ggplot for Pearson (original data)
+# pearson_plot <- ggplot(bp2, aes(x = mat_psychab, y = sev)) +
+#   geom_point() +
+#   geom_smooth(method = "lm", se = FALSE, color = "blue") +
+#   stat_cor(method = "pearson", # label.x = 100, label.y = 30,
+#            aes(label = paste(..r.label.., ..p.label.., sep = "~`,`~"))) +
+#   theme_minimal() +
+#   ggtitle("Pearson Correlation")
+# 
+# # Base ggplot for Spearman (ranked data)
+# spearman_plot <- ggplot(df_ranked, aes(x = a_rank, y = b_rank)) +
+#   geom_point() +
+#   geom_smooth(method = "lm", se = FALSE, color = "darkgreen") +
+#   stat_cor(method = "pearson",  # still Pearson on ranked values == Spearman
+#            label.x = 10, label.y = 30,
+#            aes(label = paste(..r.label.., ..p.label.., sep = "~`,`~"))) +
+#   theme_minimal() +
+#   ggtitle("Spearman Correlation (on ranks)")
+# 
+# plot_grid(pearson_plot, spearman_plot, labels = c("A", "B"))
+
+# results <- data.frame(
+#   md=character(),
+#   sig=logical(),
+#   x=character(),
+#   # mod=character(),
+#   med=character(),
+#   y=character(),
+#   acme=numeric(),
+#   ade=numeric(),
+#   total=numeric(),
+#   prop_mediated=numeric(),
+#   n=numeric(),
+#   parametric=logical(),
+#   samples=numeric(),
+#   formula=character()
+# )
+# 
+# nonparametric = FALSE # F: quasi-Bayesian approximation, T:bootstrap 
+# samples = 1000
+# 
+# p <- function(v) { paste(v, collapse="+") }
+# 
+# Xvars <- ceca_ # 12 vars
+# meds <- c(attachment[1:5]) #  5 vars
+# Yvars <- c(
+#   'sev', 'sev_grouped',
+#   'standardized_comorbid_sx', "comorbidities_dx", "comorbidities_sx",
+#   'standardized_symptoms', "scaled_symptoms", 
+#   "standardized_attempts", "grouped_attempts",
+#   "standardized_admissions", "grouped_admissions", "admissions_dep", "admissions_man",
+#   "standardized_episodes", "grouped_episodes", "episodes_dep", "episodes_man", "episodes_hypo",  
+# )
+#   
+# 
+# # moderator <- sex, family history, parental loss
+# 
+# total <- length(Xvars) * length(Yvars) * length(meds) * length(datasets)
+# 
+# i = length(results)
+# 
+# for (md_group in names(datasets)[2:4]) { 
+#   dset <- datasets[[md_group]]
+#   for (y in Yvars) {
+#     for (mediator in meds) {
+#       for (x in Xvars) {
+#       
+#         # Mediator only
+#         XM <- glue("{mediator} ~ {x}")
+#         XMY <- glue("{y} ~ {x} + {mediator}")
+#         full <- glue("[{md_group}] {XMY}")
+#         # With moderator
+#         # XM <- glue("{mediator} ~ {x}*{moderator}")
+#         # XMY <- glue("{y} ~ {x}*{moderator} + {mediator}")
+#         
+#         if (full %in% results$formula) next
+#         
+#         tryCatch({
+#           subset <- na.omit(dset[, c(x, mediator, y)])
+#           medmodel <- lm(as.formula(XM), data=subset)
+#           fullmodel <- lm(as.formula(XMY), data=subset)
+#           res <- mediation::mediate(medmodel, fullmodel, treat=x, mediator=mediator, boot=nonparametric, sims=samples)
+#           
+#           tmp <- data.frame(
+#             md=md_group,
+#             sig=(res$d.avg.p<0.05),
+#             x=x,
+#             med=mediator, # mod=moderator,
+#             y=y,
+#             # these are all ptest values
+#             acme=res$d.avg.p,
+#             ade=res$z.avg.p,
+#             total=res$tau.p,
+#             prop_mediated=res$n.avg.p,
+#             # other metrics
+#             n=nrow(subset),
+#             parametric=!nonparametric,
+#             samples=samples,
+#             formula=full
+#           )
+#           results <- rbind(results, tmp)
+#   
+#           if (res$d.avg.p < 0.05) {
+#             print(glue("{md_group} \t{XMY}"))
+#             print(summary(res))
+#           }
+#         
+#         }, error = function(e) {
+#           message(paste("Error at iteration", XMY, ":", e$message))
+#           return(NA)  # Return NA or any default value to keep results consistent
+#         })
+#       
+#         i = i + 1
+#         print(glue("Progrss: {md_group} \t{XMY} \t({round(i/total*100, 2)}%)"))
+#       }
+#     }
+#   }
+# }
+# 
+# # Save results
+# write.csv(results, "../mediations-parametric-n218.csv", row.names = F)
+# 
+# # Isolate those that had significant or near significant results for further analysis
+# target_mediations <- results[results$acme<0.1 & results$total<0.1,] # results$y=='Age.of.Onset' & 
+# write.csv(target_mediations, "../target-mediations-parametric-n218.csv", row.names = F)
+
+
+```
+
+
+
+
+```{r}
+# Refined search using 1000 samples and non parametric bootstrapping
+# since the above cell confirms that for most variables, the normality
+# assumption doesn't hold and for some the homogeneity of variance assumption
+# also does not hold.
+# samples = 5000
+# nonparametric = TRUE # F: quasi-Bayesian approximation, T:bootstrap 
+# moderator <- ''
+# 
+# for (i in 1:nrow(target_mediations)) { 
+#   row <- target_mediations[i,]
+#   dset <- datasets[[row$md]]
+#   
+#   x <- row$x
+#   y <- row$y
+#   mediator <- row$med
+#   
+#   # XM <- glue("{mediator} ~ {x}*{moderator}")
+#   # XMY <- glue("{y} ~ {x}*{moderator} + {mediator}")
+#   XM <- glue("{mediator} ~ {x}")
+#   XMY <- glue("{y} ~ {x} + {mediator}")
+#   print(glue('({row$md}) \t{XMY}'))
+#   
+#   medmodel <- lm(as.formula(XM), data=dset)
+#   fullmodel <- lm(as.formula(XMY), data=dset)
+#   res <- mediation::mediate(medmodel, fullmodel, treat=x, mediator=mediator,
+#                             boot=nonparametric, sims=samples)
+#        
+#   print(summary(res))
+#   # plot(res, effect.type = c("indirect", "direct", "total"), title=XMY)
+# }
+
+```
+
+
+```{r}
+# Mediations to show in poster
+# 
+#   (mdd) 	Age.of.Onset ~ Paternal.Adversity + Preoccupied             *
+#   (mdd) 	Age.of.Onset ~ Sexual.Abuse + Preoccupied                   . 
+#   (mdd) 	Age.of.Onset ~ Paternal.Psychological.Abuse + Preoccupied   .
+#   
+#   (bp1) 	Age.of.Onset ~ Paternal.Psychological.Abuse + Secure        *
+#   (bp1) 	Age.of.Onset ~ Role.Reversal + Secure                       * partial
+#   (bp1) 	Age.of.Onset ~ Paternal.Adversity + Secure                  . 
+#   
+
+poster_mediations <- target_mediations[(
+  target_mediations$y=='Age.of.Onset' & 
+  target_mediations$med %in% c('Preoccupied', 'Secure') & 
+  target_mediations$x %in% c('Paternal.Adversity', 'Paternal.Psychological.Abuse', 'Role.Reversal') &
+  target_mediations$acme<0.06 & 
+  target_mediations$md %in% c('mdd', 'bp1')
+),]
+
+
+for (i in 1:nrow(poster_mediations)) { 
+  row <- poster_mediations[i,]
+  dset <- datasets[[row$md]]
+  
+  x <- row$x
+  y <- row$y
+  mediator <- row$med
+  
+  # XM <- glue("{mediator} ~ {x}*{moderator}")
+  # XMY <- glue("{y} ~ {x}*{moderator} + {mediator}")
+  XM <- glue("{mediator} ~ {x}")
+  XMY <- glue("{y} ~ {x} + {mediator}")
+  print(glue('({row$md}) \t{XMY}'))
+  
+  # medmodel <- lm(as.formula(XM), data=dset)
+  # fullmodel <- lm(as.formula(XMY), data=dset)
+  # res <- mediation::mediate(medmodel, fullmodel, treat=x, mediator=mediator,
+  #                           boot=nonparametric, sims=samples)
+
+  # attachment binning 
+  if (mediator == 'Secure') {
+    dset$Attachment <- ifelse(dset[, mediator] <= 0, 'Insecure (x<0)', 'Secure(x>=0)')
+  } else if (mediator == 'Preoccupied') {
+    dset$Attachment <- ifelse(dset[, mediator] <= 0, 'Dismissive (x<0)', 'Preoccupied (x>=0)')
+  }
+  
+  # flexplot visualization
+  aesthetics <- list(
+    # facet_wrap(~ Sex, labeller = as_labeller(c("Male"="Male", "Female"="Female"))),
+    labs(title=XMY, x=x, y=y),
+    scale_fill_brewer(palette="Pastel1"),
+    theme_minimal(),
+    theme(
+      legend.title = element_blank(), #  element_text(face = "bold", size=10),
+      legend.text = element_text(size = 10), #, face='bold'), 
+      legend.key.size = unit(2, "lines"),
+  
+      axis.text.y=element_text(face='bold', size=9),
+      axis.text.x=element_text(face='bold', size=9),
+      strip.text = element_text(face='bold', size=10),
+
+      panel.border = element_rect(color = "black", fill = NA, size = 1), # Border around facets
+      panel.spacing = unit(0.7, "lines"),
+      panel.grid.major.x = element_line(size=.25),
+      panel.grid.major.y = element_line(size=.25),
+      panel.grid.minor.x = element_line(size=.1),
+      panel.grid.minor.y = element_line(size=.1),
+      aspect.ratio = 1
+    ) 
+  )
+  flex <- flexplot(
+    data=dset, 
+    formula=as.formula(glue("{y} ~  {x} + Attachment ")),
+    method="rlm",  # "lm", logistic", "polynomial", "cubic", "rlm", "glm"
+    spread='quartiles', #c("quartiles", "stdev", "sterr"),
+    se=FALSE,
+    jitter=FALSE,
+    ghost.line='black',
+    bins=2, 
+    alpha=0.8,
+  ) + aesthetics
+  
+  print(flex)
+
+}
+
+
+```
+
+
+
+
+```{r}
+# Mediations to show in poster
+# ==============================================================================
+# (mdd) 	Age.of.Onset ~ Paternal.Adversity + Preoccupied             *
+# (mdd) 	Age.of.Onset ~ Sexual.Abuse + Preoccupied                   . 
+# (mdd) 	Age.of.Onset ~ Paternal.Psychological.Abuse + Preoccupied   .
+#   
+# md <- 'mdd'
+# x <- 'Paternal.Adversity'
+# y <- 'Age.of.Onset'
+# mediator <- 'Preoccupied'
+# 
+# Causal Mediation Analysis (nonparametric bootstrap, n=5000)
+# Nonparametric Bootstrap Confidence Intervals with the Percentile Method
+# 
+#                Estimate 95% CI Lower 95% CI Upper p-value  
+# ACME            -4.7018     -10.9878        -0.22   0.036 *
+# ADE            -16.0002     -33.4029         2.40   0.088 .
+# Total Effect   -20.7020     -37.2966        -2.78   0.028 *
+# Prop. Mediated   0.2271      -0.0154         1.10   0.063 .
+
+#---
+# Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+# 
+# Sample Size Used: 70 
+#===============================================================================
+# (bp1) 	Age.of.Onset ~ Paternal.Psychological.Abuse + Secure        **
+#   
+# Causal Mediation Analysis (nonparametric bootstrap, n=5000)
+# Nonparametric Bootstrap Confidence Intervals with the Percentile Method
+# 
+#                Estimate 95% CI Lower 95% CI Upper p-value   
+# ACME             -5.381      -10.574        -1.26  0.0084 **
+# ADE              -5.321      -14.151         2.23  0.1796   
+# Total Effect    -10.701      -18.940        -2.71  0.0116 * 
+# Prop. Mediated    0.503        0.110         1.49  0.0184 * 
+# ---
+# Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+# 
+# Sample Size Used: 70 
+#===============================================================================
+# (bp1) 	Age.of.Onset ~ Role.Reversal + Secure                       * partial
+# 
+# Causal Mediation Analysis (nonparametric bootstrap, n=5000)
+# Nonparametric Bootstrap Confidence Intervals with the Percentile Method
+# 
+#                Estimate 95% CI Lower 95% CI Upper p-value    
+# ACME            -3.4316      -7.0952        -0.31   3e-02 *  
+# ADE            -17.0863     -26.3679        -9.07   4e-04 ***
+# Total Effect   -20.5178     -29.0272       -12.70  <2e-16 ***
+# Prop. Mediated   0.1672       0.0156         0.39   3e-02 *  
+# ---
+# Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+# 
+# Sample Size Used: 70 
+#===============================================================================
+md <- 'mdd'
+x <- 'Paternal.Adversity' # 'Role.Reversal' # 'Paternal.Psychological.Abuse'
+y <- 'Age.of.Onset'
+mediator <- 'Preoccupied' # 'Dismissing.Distrustful'  'Fearful.vs.Secure'  'Preoccupied.Fearful'
+dset <- datasets[[md]]
+
+# Mediation test
+# XM <- glue("{mediator} ~ {x}")
+# XMY <- glue("{y} ~ {x} + {mediator}")
+# print(glue('({md})  {XMY}'))
+# medmodel <- lm(as.formula(XM), data=dset)
+# fullmodel <- lm(as.formula(XMY), data=dset)
+# res <- mediation::mediate(medmodel, fullmodel, treat=x, mediator=mediator, boot=T, sims=5000)
+# print(summary(res))
+
+# Attachment binning 
+bin_labels <- c(glue("{mediator}"), glue("Not {mediator}"))
+dset$Attachment <- ifelse(dset[, mediator] >= 0, bin_labels[1], bin_labels[2])
+dset$Attachment <- factor(dset$Attachment, levels=bin_labels)
+formula <- glue("{y} ~ {x} + Attachment")
+
+# Visualization
+aesthetics <- list(
+  labs(title=glue('({md})   {formula}'), x=x, y=y),
+  scale_fill_brewer(palette="Pastel1"),
+  theme_minimal(),
+  theme(
+    legend.title = element_blank(), #  element_text(face = "bold", size=10),
+    legend.text = element_text(size = 12), #, face='bold'), 
+    legend.key.size = unit(2, "lines"),
+
+    axis.text.y=element_text(face='bold', size=10),
+    axis.text.x=element_text(face='bold', size=10),
+    axis.title.y=element_text(face='bold', size=12),
+    axis.title.x=element_text(face='bold', size=12),
+    # strip.text = element_text(face='bold', size=10),
+
+    panel.border = element_rect(color = "black", fill = NA, size = 1), # Border around facets
+    panel.spacing = unit(0.7, "lines"),
+    panel.grid.major.x = element_line(size=.25),
+    panel.grid.major.y = element_line(size=.25),
+    panel.grid.minor.x = element_line(size=.1),
+    panel.grid.minor.y = element_line(size=.1),
+    aspect.ratio = 1
+  ) 
+)
+flex <- flexplot(
+  data=dset, 
+  formula=as.formula(formula),
+  method="rlm", 
+  se=FALSE,
+  bins=2, 
+  alpha=1,
+  jitter=0.04,
+  ghost.line='black'
+) + aesthetics  
+
+print(flex)
+
+ggsave(glue('Flexplot ({md}) - {formula}.png'), flex, width=6, height=4, dpi=500)
+
+```
+
+
+
+--------------------------------------------------------------
+ARCHIVED CODE BELOW ↓
+--------------------------------------------------------------
+
+
+```{r Distribution of CECA by MD and sex}
+
+ceca_pure <-  setdiff(ceca, c( "Maternal.Adversity", "Paternal.Adversity"))
+
+df_long <- df_subset[, c('Mood.Group', 'Sex', ceca_pure)] %>% 
+  pivot_longer(
+    # cols=c(attachment, ceca[1:5]),
+    cols=ceca_pure,
+    names_to="vars",
+    values_to="score") 
+
+df_long$vars <- factor(df_long$vars, levels = ceca_pure)
+
+
+options(repr.plot.width=18, repr.plot.height=8)
+
+violin_plot<- df_long%>%
+  ggplot(aes(x=vars, y=score, fill=Sex)) +
+  facet_grid(rows=vars(Mood.Group), switch="y") + 
+  geom_violin(trim=TRUE, draw_quantiles=c(0.5), scale='count', bw=0.08,
+              position=position_dodge(width=0.6), width=1.5, linewidth = 0.4) +
+  scale_fill_brewer(palette="Pastel1") +
+  labs(title="\n\n", x=NULL, y="    ") +
+ #  scale_x_discrete(position = "top") +
+  theme_minimal() +
+  theme(
+    axis.text.y=element_text(size=8),
+    strip.placement="outside",
+    strip.text.y=element_text(angle=0, size=9, face="bold", color='black'),
+    axis.text.x=element_text(angle=40, hjust=1, vjust=1,face='bold'),
+    panel.grid.major.x = element_blank(),
+    panel.grid.minor.y = element_blank(),
+    panel.grid.major.y = element_line(size=.25),
+    panel.spacing = unit(0.7, "lines"),
+    legend.title = element_blank(),
+    legend.position="none"
+  ) 
+
+violin_plot
+
+# ggsave('CECA Violin Distribution.png', violin_plot,dpi = 550, width=7.5, height=4.5)
+```
+
+
+```{r}
+
+# Visualiza the distribution of anxious/avoidant attachment
+df %>%
+  ggplot(aes(y=ecr_avoidant, x=ecr_anxious, color=sex))+
+  facet_grid(rows=vars(moodgroup), cols=vars(sex), ) + 
+  geom_point() +
+  geom_density_2d() +
+  geom_vline(xintercept = 0, linetype = "solid") +
+  geom_hline(yintercept = 0, linetype = "solid") +
+  labs(title="\n\n", x='Anxious', y="Avoidant") +
+  xlim(c(-1, 1)) +
+  theme_minimal() +
+  theme(
+    axis.text.y=element_text(size=8),
+    strip.text.y=element_text(angle=0, size=9, face="bold"),
+    strip.placement="outside",
+    axis.text.x=element_text(angle=40, hjust=1, vjust=1, colour='black'),
+    panel.grid.major.x = element_blank(),
+    panel.grid.minor.y = element_blank(),
+    panel.grid.major.y = element_line( size=.25),
+    panel.spacing = unit(0.7, "lines"),
+    legend.title = element_blank(),
+  ) +
+  coord_fixed() 
+```
+
+
+```{r Custom Correlations by Mood Group and Sex}
+df_mdd_f <- df_mdd[df_mdd$Sex=='Female', ]
+df_mdd_m <- df_mdd[df_mdd$Sex=='Male', ]
+df_bp1_f <- df_bp1[df_bp1$Sex=='Female', ]
+df_bp1_m <- df_bp1[df_bp1$Sex=='Male', ]
+df_bp2_f <- df_bp2[df_bp2$Sex=='Female', ]
+df_bp2_m <- df_bp2[df_bp2$Sex=='Male', ]
+
+
+# corr$mdd <- rbind(
+#   corr_eval(df_mdd_f, ceca_, outcomes_),
+#   corr_eval(df_mdd, ceca_, c(')),
+#   corr_eval(df_mdd, outcomes_, attachmnt_),
+#   corr_eval(df_mdd, outcomes_, outcomes_)
+# )
+# 
+# df_bp1 <- df_subset[df_subset$Mood.Group=='BP1',]  # n=70
+# corr$bp1 <- rbind(
+#   corr_eval(df_bp1, ceca_, outcomes_),
+#   corr_eval(df_bp1, ceca_, attachmnt_),
+#   corr_eval(df_bp1, outcomes_, attachmnt_),
+#   corr_eval(df_bp1, outcomes_, outcomes_)
+# )
+# 
+# df_bp2 <- df_subset[df_subset$Mood.Group=='BP2',]  # n=52
+# corr$bp2 <- rbind(
+#   corr_eval(df_bp2, ceca_, outcomes_),
+#   corr_eval(df_bp2, ceca_, attachmnt_),
+#   corr_eval(df_bp2, outcomes_, attachmnt_),
+#   corr_eval(df_bp2, outcomes_, outcomes_)
+# ) 
+
+```
+
+
+
+
+
+```{r}
+plot(dset$Age.of.Onset, dset$Secure)
+plot(lm(Age.of.Onset ~ Secure, data=dset))
+# plot(dset[, c(attachment, attachment_fa[3])])
+```
+
+
+
+
+
+## **Attachment Dimensional Reduction**
+
+Visualize the 5 attachment variables, assess multi-collinearity, and reduce
+to a smaller set of dimensions when factoring in PCA rotation.
+
+The extracted 3 dimensions:
+- PC1: all insecure types verses negatively loaded secure
+- PC2: secure (low avoidant, low anxious) versus fearful (high avoidant, high anxious)
+- PC3: preoccupied (high anxious, low avoidant) versus dismissing (low anxious, high avoidant)
+
+https://cdn.psychologytoday.com/sites/default/files/styles/article-inline-half-caption/public/field_blog_entry_images/2019-11/attachment.jpg?itok=kfBH8Tju
+
+```{r}
+# attachment subset frame
+tmp <- df[, c('moodgroup', attachment)]
+tmp[is.na(tmp)] <- 0
+
+# Principal component analysis
+# The calculation is done by a singular value decomposition of the (centered and possibly scaled) data matrix, not by using eigen on the covariance matrix. This is generally the preferred method for numerical accuracy. The print method for these objects prints the results in a nice format and the plot method produces a scree plot.
+pc <- prcomp(tmp[,-1], center = TRUE, scale. = TRUE, rank. = 3)
+
+print(pc)
+summary(pc)
+
+
+pairs.panels(tmp[,-1], gap = 0, bg = c("red", "yellow", "blue")[tmp$moodgroup], pch=21)
+pairs.panels(pc$x, gap = 0, bg = c("red", "yellow", "blue")[tmp$moodgroup], pch=21)
+
+# library(devtools)
+# install_github("vqv/ggbiplot")
+library(ggbiplot)
+
+g12 <- ggbiplot(pc,
+              obs.scale = 1,
+              var.scale = 1,
+              choices = 1:2,
+              groups = tmp$moodgroup,
+              ellipse = TRUE,
+              circle = TRUE,
+              ellipse.prob = 0.68) +
+  scale_color_discrete(name = '')
+
+g23 <- ggbiplot(pc,
+              obs.scale = 1,
+              var.scale = 1,
+              choices = 2:3,
+              groups = tmp$moodgroup,
+              ellipse = TRUE,
+              circle = TRUE,
+              ellipse.prob = 0.68) +
+  scale_color_discrete(name = '')
+
+print(g12)
+print(g23)
+
+
+# Add the rotated components to the dataframe
+df$pc1_insecure <- pc$x[,1]
+df$pc2_secure_feaful <- pc$x[,2]
+df$pc3_preocc_dismiss <- pc$x[,3]
+
+```
+
+
+### More Mediations
+
+
+```{r}
+md_group <- 'bp1'
+data <- datasets[[md_group]]
+  
+y <- 'Age.of.Onset'
+med <- 'Secure'
+x <- 'Paternal.Psychological.Abuse'
+  
+f1_ <- glue("{med} ~ {x}")
+f2_ <- glue("{y} ~ {x} + {med}")
+
+f1 <- as.formula(f1_)
+f2 <- as.formula(f2_)
+
+print(f1)
+print(f2)
+
+medmodel <- lm(f1, data=data)
+fullmodel <- lm(f2, data=data)
+res <- mediation::mediate(medmodel, fullmodel, treat=x, mediator=med, boot=F, sims=1000)
+
+print(summary(medmodel))
+print(summary(fullmodel))
+print(summary(res))
+
+plot(res, effect.type = c("indirect", "direct", "total"), title=glue('{f1_} \n {f2_}'))
+
+        
+# graphical example
+# f_psych <- as.formula(glue("{y} ~ {x}*{moderator} + ({med})"))
+# res2 <- psych::mediate(y=f_psych, data=dset, n.iter=500)
+# plotSlopes(medmodel, plotx=x, modx=moderator, xlab=x, ylab=med, modxVals = "std.dev")
+# plotSlopes(fullmodel, plotx=x, modx=moderator, xlab=x, ylab=y, modxVals = "std.dev")
+
+dset$Attachment <- ifelse(dset[, med] <= 0, 'Insecure (x<0)', 'Secure(x>=0)')
+ 
+# if (med == 'Secure') {
+#   dset$Attachment <- ifelse(dset[, med] <= 0, 'Insecure (x<0)', 'Secure(x>=0)')
+# } else if (med == 'Preoccupied') {
+#   dset$Attachment <- ifelse(dset[, med] <= 0, 'Dismissive (x<0)', 'Preoccupied (x>=0)')
+# }
+
+aesthetics <- list(
+  # facet_wrap(~ Sex, labeller = as_labeller(c("Male"="Male", "Female"="Female"))),
+  labs(title=f2_, x=x, y=y),
+
+  scale_fill_brewer(palette="Pastel1"),
+  theme_minimal(),
+  theme(
+    # legend.title = element_text(face = "bold", size=10),
+    legend.title = element_blank(),
+    legend.text = element_text(size = 10),#, face='bold'),           # Increase text size
+    legend.key.size = unit(2, "lines"),
+
+    axis.text.y=element_text(face='bold', size=8),
+    axis.text.x=element_text(face='bold', size=8),
+    strip.text = element_text(size=10, face='bold'),
+
+    panel.border = element_rect(color = "black", fill = NA, size = 1),   # Border around facets
+    panel.spacing = unit(0.7, "lines"),
+    panel.grid.major.x = element_line(size=.25),
+    panel.grid.major.y = element_line(size=.25),
+    panel.grid.minor.x = element_line(size=.1),
+    panel.grid.minor.y = element_line(size=.1),
+    aspect.ratio = 1
+  ) 
+)
+flex <- flexplot(formula=as.formula(glue("{y} ~  {x} | Attachment ")), data=dset, method="lm", se=F, bins=2, jitter=0.02) + aesthetics
+print(flex)
+```
+
+
+```{r}
+# Causal Mediation Analysis
+# Nonparametric Bootstrap Confidence Intervals with the Percentile Method
+# ACME = Average Causal Mediation Effect
+# ADE = Average Direct Effect
+# Total Effect= ACME + ADE
+# 
+# Columns:        Estimate     95%Lower     95%Upper  p-value
+# ==========================================================================
+# 
+# Results for MDD ~ Preoccupied
+# --> Severity / Age.of.Onset
+# --> as function of [Paternal.Adversity, Paternal.Antipathy, Paternal.Psych.Abuse]
+# --> is very slightly mediated by [preoccupied attachment]
+# --> when including sex as a moderator of the x variables
+# 
+# LM: Severity.Score ~ Paternal.Adversity*Sex + (Preoccupied)
+# ACME            0.04663      0.00353         0.13    0.02 *
+# ADE             0.15673     -0.01621         0.43    0.08 .
+# Total Effect    0.20336      0.05442         0.47  <2e-16 ***
+# Prop. Mediated  0.22929      0.01671         1.29    0.02 *
+# 
+# LM: Age.of.Onset ~ Paternal.Psychological.Abuse*Sex + (Preoccupied)
+# ACME            -4.6997     -10.7059        -0.58    0.02 *
+# ADE             -8.4406     -25.6906         2.91    0.18
+# Total Effect   -13.1403     -28.4789        -1.06    0.02 *
+# Prop. Mediated   0.3577       0.0206         3.54    0.04 *
+# 
+# GLM: Age.of.Onset ~ Paternal.Antipathy * Sex_ + (Preoccupied)
+# ACME            -4.31442     -9.88122        -0.24    0.04 *
+# ADE            -17.63841    -31.30996        -3.01    0.03 *
+# Total Effect   -21.95283    -35.30682        -8.93  <2e-16 ***
+# Prop. Mediated   0.19653      0.00998         0.62    0.04 *
+# 
+# GLM: Age.of.Onset ~ Paternal.Adversity * Sex_ + (Preoccupied)
+# ACME            -5.2801     -11.0685        -0.45    0.02 *
+# ADE            -15.5401     -32.5662         1.44    0.09 .
+# Total Effect   -20.8202     -39.3808        -3.84    0.02 *
+# Prop. Mediated   0.2536       0.0146         1.05    0.04 *
+# 
+# 
+# =========================================================================
+# 
+# Results for BP1 ~ Secure
+# 
+# Severity.Score ~ Paternal.Adversity*Sex + (Secure)
+# ACME            0.04229      0.00278         0.10    0.03 *
+# ADE             0.08847     -0.01258         0.25    0.09 .
+# Total Effect    0.13075      0.02346         0.29    0.03 *
+# Prop. Mediated  0.32341     -0.00364         1.05    0.06 .
+# 
+# Severity.Score ~ Role.Reversal*Sex + (Secure)
+# ACME           0.042838     0.000493         0.11    0.05 *
+# ADE            0.162501     0.031137         0.29    0.01 **
+# Total Effect   0.205339     0.084968         0.34  <2e-16 ***
+# Prop. Mediated 0.208620     0.002761         0.74    0.05 *
+# 
+# (when repeated with a glm)
+# ACME            0.042838    -0.000968         0.11    0.07 .
+# ADE             0.162501     0.025268         0.28    0.02 *
+# Total Effect    0.205339     0.055811         0.33    0.01 **
+# Prop. Mediated  0.208620    -0.021860         0.62    0.08 .
+# 
+# Age.of.Onset ~ Role.Reversal*Sex + (Secure)
+# ACME            -3.4390      -7.2355        -0.45    0.04 *
+# ADE            -17.7971     -28.1069        -8.13  <2e-16 ***
+# Total Effect   -21.2362     -29.7891       -12.44  <2e-16 ***
+# Prop. Mediated   0.1619       0.0182         0.45    0.04 *
+# 
+# Age.of.Onset ~ Paternal.Psychological.Abuse*Sex_ + (Secure)
+# ACME            -5.0580      -9.8591        -1.03    0.02 *
+# ADE             -5.2122     -14.3541         2.34    0.15
+# Total Effect   -10.2702     -18.5649        -1.05    0.01 **
+# Prop. Mediated   0.4925       0.0568         1.74    0.03 *
+  
+```
+
+
+```{r}
+dset = df_mdd
+mediator <- "Preoccupied"
+moderator <- 'Sex_'
+x <- "Paternal.Adversity"
+y <- "Age.of.Onset" 
+
+# f1 <- as.formula(glue("{mediator} ~ {x}*{moderator}"))
+# f2 <- as.formula(glue("{y} ~ {x}*{moderator} + {mediator}"))
+f1 <- as.formula(glue("{mediator} ~ {x}"))
+f2 <- as.formula(glue("{y} ~ {x} + {mediator}"))
+
+medmodel <- glm(f1, data=dset)
+fullmodel <- glm(f2, data=dset)
+result <- mediation::mediate(medmodel, fullmodel, treat=x, mediator=mediator, boot=TRUE, sims=500)
+
+print(summary(medmodel))
+print(summary(fullmodel))
+print(summary(result))
+plot(result, effect.type = c("indirect", "direct", "total"))
+
+f_psych <- as.formula(glue("{y} ~ {x} + ({mediator})"))
+result2 <- psych::mediate(f_psych, data=dset, n.iter=500)
+
+# plotSlopes(medmodel, plotx=x, modx=moderator, xlab=x, ylab=mediator, modxVals = "std.dev")
+# plotSlopes(fullmodel, plotx=x, modx=moderator, xlab=x, ylab=y, modxVals = "std.dev")
+
+```
+
+
+
+```{r}
+dset = df_subset
+moderator <- 'Sex_'
+
+x <- p(c(
+  # "Maternal.Neglect",
+  # "Maternal.Antipathy",
+  # "Maternal.Physical.Abuse",
+  # "Maternal.Psychological.Abuse",
+  "Maternal.Adversity",
+  
+  # "Paternal.Neglect",
+  # "Paternal.Antipathy",
+  # "Paternal.Psychological.Abuse",
+  # "Paternal.Physical.Abuse",
+  "Paternal.Adversity",
+  
+  "Role.Reversal",
+  "Sexual.Abuse"
+))
+y <- "Scd.Attempts" 
+  # "Severity.Score",
+  # "Age.of.Onset",
+  # "Impairment",
+  # "Symptoms"
+  # "Episodes",
+  # "Admissions",
+  # "Scd.Attempts"
+
+# "Secure"  "Fearful"  "Preoccupied"  "Dismissing"  "Distrustful"
+mediator <- "Preoccupied"
+
+f1 <- as.formula(glue("{mediator} ~ {x}*{moderator}"))
+f2 <- as.formula(glue("{y} ~ {x}*{moderator} + {mediator}"))
+medmodel <- glm(f1, data=dset)
+fullmodel <- glm(f2, data=dset)
+result <- mediation::mediate(medmodel, fullmodel, treat='Paternal.Adversity', mediator=mediator, boot=TRUE, sims=100)
+
+print(summary(medmodel))
+print(summary(fullmodel))
+print(summary(result))
+plot(result, effect.type = c("indirect", "direct", "total"))
+
+f_psych <- as.formula(glue("{y} ~ {x} + ({mediator})"))
+result2 <- psych::mediate(f_psych, data=dset, n.iter=500)
+
+# plotSlopes(medmodel, plotx=x, modx=moderator, xlab=x, ylab=mediator, modxVals = "std.dev")
+# plotSlopes(fullmodel, plotx=x, modx=moderator, xlab=x, ylab=y, modxVals = "std.dev")
+
+```
+
+
+
+
+```{r}
+
+run_mediation <- function(data, formula1, formula2, data) {
+  
+  # Linear model for mediator(s)
+  if (is.null(covariates)) {
+    model_m <- lm(as.formula(paste(M, "~", X)), data = data)
+  } else {
+    model_m <- lm(as.formula(paste(M, "~", X, "+", paste(covariates, collapse = "+"))), data = data)
+  }
+  
+  # Linear model for the dependent variable, including the mediator(s)
+  if (is.null(covariates)) {
+    model_Y <- lm(as.formula(paste(Y, "~", X, "+", M)), data = data)
+  } else {
+    model_Y <- lm(as.formula(paste(Y, "~", X, "+", M, "+", paste(covariates, collapse = "+"))), data = data)
+  }
+  
+  # Conduct mediation analysis
+  med_out <- mediate(model_m, model_Y, treat = X, mediator = M, boot = TRUE, sims = 100)
+  
+  # Return summary and significant results only
+  return(summary(med_out))
+}
+
+as.formula(glue("{Y} ~ {paste(ceca, collapse = '+')} * ResponseRated.Att.Style"))
+
+formula <- as.formula(glue("Continuous.Score ~ ({paste(ceca[1:2], collapse = '+')}) * Fearful * Sex"))
+print(formula)
+summary(lm(formula, data=df_mdd))
+```
+
+```{r eval=FALSE, include=TRUE}
+xvar <- ceca
+meds <- attachment
+mods <- c('Sex')
+yvar <- outcomes
+
+sig_results <- list()
+
+for (Y in yvar) {
+  cat('OUTCOME: ', Y, '\n')
+  for (M in meds) {
+    cat('MEDIATOR: ', M, '\n')
+    for (X in xvar) {
+
+      f1 <- as.formula(glue("{M} ~ {X} + {mods}"))
+      f2 <- as.formula(glue("{Y} ~ {X}*{M} + {mods}"))
+
+      m1 <- glm(f1, data=df_mdd, family=gaussian)
+      m2 <- glm(f2, data=df_mdd, family=gaussian)
+      
+      fitMedBoot <- mediate(m1, m2, boot=TRUE, sims=100, treat=X, mediator=M)
+
+      if (summary(fitMedBoot)$d0.p <=0.05) {
+        cat('POSSIBLE SIGNIFICANCE ', Y, '~', M, '~', X)
+        sig_results[[paste(X, M, Y, sep="|")]] <- summary(fitMedBoot)
+        print(summary(fitMedBoot))
+        plot(fitMedBoot)
+      }
+    }
+  }
+}
+
+
+```
+
+
+
+```{r eval=FALSE, include=FALSE}
+# exporting to text file since df formatting requires manual mapping of summary variables
+sink("mediation_results_ppm_imputation.txt")
+print(sig_results)
+sink()
+
+```
+
+
+

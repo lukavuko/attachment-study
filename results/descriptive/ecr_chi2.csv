@@ -1,0 +1,15 @@
+var,n,prop,chi,p,p_adj,sig
+ecr_implied,204,"               ALL   MDD   BP1   BP2
+ecr_implied                         
+fearful      36.27  14.7   8.8  12.7
+dismissing   27.45   8.8  10.8   7.8
+secure       19.12   6.4   9.3   3.4
+preoccupied  17.16   4.4   7.4   5.4",9.443,0.15017,0.36264,
+rq_ecr_consistent,204,"                     ALL   MDD   BP1   BP2
+rq_ecr_consistent                         
+False              53.43  18.6  19.6  15.2
+True               46.57  15.7  16.7  14.2",0.107,0.94783,0.94783,
+ecr_insecure,204,"                ALL   MDD   BP1   BP2
+ecr_insecure                         
+True          80.88  27.9  27.0  26.0
+False         19.12   6.4   9.3   3.4",4.226,0.12088,0.36264,

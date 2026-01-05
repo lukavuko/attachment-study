@@ -1,0 +1,311 @@
+x,y,mod,n,message,p,fvalue,params,pvalues,aic,bic,cov_type,summary,model,padj
+rolerev,hosp,fearful,53,,0.00053479129343202,3.8480548499864513,"Intercept                                   10.149131
+C(fearful)[T.0.1666666666666666]            -8.877808
+C(fearful)[T.0.3333333333333333]           -10.434845
+C(fearful)[T.0.5]                           -8.238072
+C(fearful)[T.0.6666666666666666]            -8.850020
+C(fearful)[T.0.8333333333333334]           -10.289126
+C(fearful)[T.1.0]                           -8.615530
+rolerev                                    -23.765782
+rolerev:C(fearful)[T.0.1666666666666666]    22.079243
+rolerev:C(fearful)[T.0.3333333333333333]    28.181367
+rolerev:C(fearful)[T.0.5]                   22.592972
+rolerev:C(fearful)[T.0.6666666666666666]    21.550742
+rolerev:C(fearful)[T.0.8333333333333334]    24.819291
+rolerev:C(fearful)[T.1.0]                   21.926434
+dtype: float64","Intercept                                   2.206226e-08
+C(fearful)[T.0.1666666666666666]            8.638537e-06
+C(fearful)[T.0.3333333333333333]            1.159886e-06
+C(fearful)[T.0.5]                           2.978856e-04
+C(fearful)[T.0.6666666666666666]            1.063616e-05
+C(fearful)[T.0.8333333333333334]            2.171746e-07
+C(fearful)[T.1.0]                           1.091574e-05
+rolerev                                     1.505683e-06
+rolerev:C(fearful)[T.0.1666666666666666]    2.307631e-05
+rolerev:C(fearful)[T.0.3333333333333333]    1.089031e-05
+rolerev:C(fearful)[T.0.5]                   3.463512e-04
+rolerev:C(fearful)[T.0.6666666666666666]    8.868952e-05
+rolerev:C(fearful)[T.0.8333333333333334]    2.169420e-06
+rolerev:C(fearful)[T.1.0]                   3.743886e-05
+dtype: float64",189.11760868108425,216.70169547081395,nonrobust,"                              Results: Ordinary least squares
+===========================================================================================
+Model:                        OLS                      Adj. R-squared:             0.416   
+Dependent Variable:           hosp                     AIC:                        189.1176
+Date:                         2025-08-27 12:44         BIC:                        216.7017
+No. Observations:             53                       Log-Likelihood:             -80.559 
+Df Model:                     13                       F-statistic:                3.848   
+Df Residuals:                 39                       Prob (F-statistic):         0.000535
+R-squared:                    0.562                    Scale:                      1.6633  
+-------------------------------------------------------------------------------------------
+                                          Coef.   Std.Err.    t    P>|t|   [0.025   0.975] 
+-------------------------------------------------------------------------------------------
+Intercept                                 10.1491   1.4518  6.9908 0.0000   7.2126  13.0856
+C(fearful)[T.0.1666666666666666]          -8.8778   1.7348 -5.1175 0.0000 -12.3868  -5.3689
+C(fearful)[T.0.3333333333333333]         -10.4348   1.8154 -5.7479 0.0000 -14.1069  -6.7628
+C(fearful)[T.0.5]                         -8.2381   2.0741 -3.9718 0.0003 -12.4334  -4.0428
+C(fearful)[T.0.6666666666666666]          -8.8500   1.7519 -5.0517 0.0000 -12.3935  -5.3065
+C(fearful)[T.0.8333333333333334]         -10.2891   1.6405 -6.2718 0.0000 -13.6074  -6.9708
+C(fearful)[T.1.0]                         -8.6155   1.7082 -5.0435 0.0000 -12.0708  -5.1603
+rolerev                                  -23.7658   4.1943 -5.6663 0.0000 -32.2495 -15.2821
+rolerev:C(fearful)[T.0.1666666666666666]  22.0792   4.5944  4.8057 0.0000  12.7862  31.3722
+rolerev:C(fearful)[T.0.3333333333333333]  28.1814   5.5868  5.0443 0.0000  16.8810  39.4818
+rolerev:C(fearful)[T.0.5]                 22.5930   5.7617  3.9212 0.0003  10.9387  34.2472
+rolerev:C(fearful)[T.0.6666666666666666]  21.5507   4.9293  4.3719 0.0001  11.5803  31.5212
+rolerev:C(fearful)[T.0.8333333333333334]  24.8193   4.4704  5.5519 0.0000  15.7770  33.8615
+rolerev:C(fearful)[T.1.0]                 21.9264   4.7145  4.6508 0.0000  12.3904  31.4624
+-------------------------------------------------------------------------------------------
+Omnibus:                        7.030                Durbin-Watson:                   1.857
+Prob(Omnibus):                  0.030                Jarque-Bera (JB):                6.155
+Skew:                           0.670                Prob(JB):                        0.046
+Kurtosis:                       3.996                Condition No.:                   78   
+===========================================================================================
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.",<statsmodels.regression.linear_model.RegressionResultsWrapper object at 0x000002E7ABF2F2D0>,0.025669982084736958
+mat_antipathy,hosp,fearful,60,,0.0043187083075212065,2.8591686788238646,"Intercept                                          5.737575
+C(fearful)[T.0.1666666666666666]                  -5.048031
+C(fearful)[T.0.3333333333333333]                  -3.769833
+C(fearful)[T.0.5]                                 -5.168846
+C(fearful)[T.0.6666666666666666]                  -4.807465
+C(fearful)[T.0.8333333333333334]                  -5.716717
+C(fearful)[T.1.0]                                 -5.186439
+mat_antipathy                                    -12.151093
+mat_antipathy:C(fearful)[T.0.1666666666666666]    11.264161
+mat_antipathy:C(fearful)[T.0.3333333333333333]     0.796255
+mat_antipathy:C(fearful)[T.0.5]                   14.092775
+mat_antipathy:C(fearful)[T.0.6666666666666666]    11.050980
+mat_antipathy:C(fearful)[T.0.8333333333333334]    13.034573
+mat_antipathy:C(fearful)[T.1.0]                   12.767299
+dtype: float64","Intercept                                         5.802488e-08
+C(fearful)[T.0.1666666666666666]                  6.182311e-05
+C(fearful)[T.0.3333333333333333]                  2.616579e-02
+C(fearful)[T.0.5]                                 2.543866e-04
+C(fearful)[T.0.6666666666666666]                  2.763435e-04
+C(fearful)[T.0.8333333333333334]                  4.802429e-06
+C(fearful)[T.1.0]                                 2.946180e-05
+mat_antipathy                                     3.027648e-05
+mat_antipathy:C(fearful)[T.0.1666666666666666]    1.243488e-03
+mat_antipathy:C(fearful)[T.0.3333333333333333]    9.377353e-01
+mat_antipathy:C(fearful)[T.0.5]                   1.438887e-04
+mat_antipathy:C(fearful)[T.0.6666666666666666]    3.497516e-03
+mat_antipathy:C(fearful)[T.0.8333333333333334]    5.443630e-05
+mat_antipathy:C(fearful)[T.1.0]                   5.933696e-05
+dtype: float64",221.93722603141768,251.2580499025271,nonrobust,"                                Results: Ordinary least squares
+================================================================================================
+Model:                         OLS                        Adj. R-squared:               0.291   
+Dependent Variable:            hosp                       AIC:                          221.9372
+Date:                          2025-08-27 12:44           BIC:                          251.2580
+No. Observations:              60                         Log-Likelihood:               -96.969 
+Df Model:                      13                         F-statistic:                  2.859   
+Df Residuals:                  46                         Prob (F-statistic):           0.00432 
+R-squared:                     0.447                      Scale:                        1.9350  
+------------------------------------------------------------------------------------------------
+                                                Coef.   Std.Err.    t    P>|t|   [0.025   0.975]
+------------------------------------------------------------------------------------------------
+Intercept                                        5.7376   0.8875  6.4649 0.0000   3.9511  7.5240
+C(fearful)[T.0.1666666666666666]                -5.0480   1.1449 -4.4093 0.0001  -7.3525 -2.7436
+C(fearful)[T.0.3333333333333333]                -3.7698   1.6406 -2.2979 0.0262  -7.0721 -0.4675
+C(fearful)[T.0.5]                               -5.1688   1.3037 -3.9648 0.0003  -7.7930 -2.5447
+C(fearful)[T.0.6666666666666666]                -4.8075   1.2207 -3.9382 0.0003  -7.2647 -2.3503
+C(fearful)[T.0.8333333333333334]                -5.7167   1.1037 -5.1794 0.0000  -7.9384 -3.4950
+C(fearful)[T.1.0]                               -5.1864   1.1187 -4.6362 0.0000  -7.4382 -2.9347
+mat_antipathy                                  -12.1511   2.6256 -4.6279 0.0000 -17.4361 -6.8661
+mat_antipathy:C(fearful)[T.0.1666666666666666]  11.2642   3.2735  3.4410 0.0012   4.6750 17.8534
+mat_antipathy:C(fearful)[T.0.3333333333333333]   0.7963  10.1376  0.0785 0.9377 -19.6096 21.2021
+mat_antipathy:C(fearful)[T.0.5]                 14.0928   3.3992  4.1459 0.0001   7.2506 20.9350
+mat_antipathy:C(fearful)[T.0.6666666666666666]  11.0510   3.5892  3.0790 0.0035   3.8263 18.2756
+mat_antipathy:C(fearful)[T.0.8333333333333334]  13.0346   2.9301  4.4485 0.0001   7.1366 18.9325
+mat_antipathy:C(fearful)[T.1.0]                 12.7673   2.8872  4.4220 0.0001   6.9556 18.5790
+------------------------------------------------------------------------------------------------
+Omnibus:                         14.009                 Durbin-Watson:                    1.736 
+Prob(Omnibus):                   0.001                  Jarque-Bera (JB):                 22.992
+Skew:                            0.756                  Prob(JB):                         0.000 
+Kurtosis:                        5.629                  Condition No.:                    67    
+================================================================================================
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.",<statsmodels.regression.linear_model.RegressionResultsWrapper object at 0x000002E7AE8B75D0>,0.08598414133064096
+pat_neglect,hosp,fearful,59,,0.0070201213999530054,2.687289094858798,"Intercept                                        4.769090
+C(fearful)[T.0.1666666666666666]                -3.939335
+C(fearful)[T.0.3333333333333333]                -6.075026
+C(fearful)[T.0.5]                               -5.820814
+C(fearful)[T.0.6666666666666666]                -4.018261
+C(fearful)[T.0.8333333333333334]                -4.579747
+C(fearful)[T.1.0]                               -3.472683
+pat_neglect                                     -8.737935
+pat_neglect:C(fearful)[T.0.1666666666666666]     7.282652
+pat_neglect:C(fearful)[T.0.3333333333333333]    18.600949
+pat_neglect:C(fearful)[T.0.5]                   18.117246
+pat_neglect:C(fearful)[T.0.6666666666666666]     8.391569
+pat_neglect:C(fearful)[T.0.8333333333333334]     9.427278
+pat_neglect:C(fearful)[T.1.0]                    7.205001
+dtype: float64","Intercept                                       1.434605e-07
+C(fearful)[T.0.1666666666666666]                4.368350e-04
+C(fearful)[T.0.3333333333333333]                7.267383e-03
+C(fearful)[T.0.5]                               7.113219e-04
+C(fearful)[T.0.6666666666666666]                9.800513e-04
+C(fearful)[T.0.8333333333333334]                6.581684e-05
+C(fearful)[T.1.0]                               9.042646e-04
+pat_neglect                                     1.156985e-04
+pat_neglect:C(fearful)[T.0.1666666666666666]    1.530418e-02
+pat_neglect:C(fearful)[T.0.3333333333333333]    5.611696e-02
+pat_neglect:C(fearful)[T.0.5]                   5.624794e-03
+pat_neglect:C(fearful)[T.0.6666666666666666]    4.378823e-03
+pat_neglect:C(fearful)[T.0.8333333333333334]    3.376465e-03
+pat_neglect:C(fearful)[T.1.0]                   7.123151e-03
+dtype: float64",219.01846497466346,248.10398918934354,nonrobust,"                               Results: Ordinary least squares
+=============================================================================================
+Model:                        OLS                       Adj. R-squared:              0.274   
+Dependent Variable:           hosp                      AIC:                         219.0185
+Date:                         2025-08-27 12:44          BIC:                         248.1040
+No. Observations:             59                        Log-Likelihood:              -95.509 
+Df Model:                     13                        F-statistic:                 2.687   
+Df Residuals:                 45                        Prob (F-statistic):          0.00702 
+R-squared:                    0.437                     Scale:                       1.9554  
+---------------------------------------------------------------------------------------------
+                                              Coef.  Std.Err.    t    P>|t|   [0.025   0.975]
+---------------------------------------------------------------------------------------------
+Intercept                                     4.7691   0.7658  6.2273 0.0000   3.2266  6.3116
+C(fearful)[T.0.1666666666666666]             -3.9393   1.0377 -3.7963 0.0004  -6.0293 -1.8494
+C(fearful)[T.0.3333333333333333]             -6.0750   2.1603 -2.8121 0.0073 -10.4261 -1.7239
+C(fearful)[T.0.5]                            -5.8208   1.6014 -3.6349 0.0007  -9.0461 -2.5955
+C(fearful)[T.0.6666666666666666]             -4.0183   1.1393 -3.5271 0.0010  -6.3128 -1.7237
+C(fearful)[T.0.8333333333333334]             -4.5797   1.0409 -4.3996 0.0001  -6.6763 -2.4832
+C(fearful)[T.1.0]                            -3.4727   0.9770 -3.5543 0.0009  -5.4405 -1.5048
+pat_neglect                                  -8.7379   2.0691 -4.2231 0.0001 -12.9053 -4.5706
+pat_neglect:C(fearful)[T.0.1666666666666666]  7.2827   2.8885  2.5213 0.0153   1.4649 13.1004
+pat_neglect:C(fearful)[T.0.3333333333333333] 18.6009   9.4867  1.9607 0.0561  -0.5063 37.7082
+pat_neglect:C(fearful)[T.0.5]                18.1172   6.2293  2.9084 0.0056   5.5708 30.6637
+pat_neglect:C(fearful)[T.0.6666666666666666]  8.3916   2.7964  3.0009 0.0044   2.7594 14.0237
+pat_neglect:C(fearful)[T.0.8333333333333334]  9.4273   3.0456  3.0954 0.0034   3.2931 15.5614
+pat_neglect:C(fearful)[T.1.0]                 7.2050   2.5552  2.8197 0.0071   2.0585 12.3515
+---------------------------------------------------------------------------------------------
+Omnibus:                       38.886                Durbin-Watson:                   1.783  
+Prob(Omnibus):                 0.000                 Jarque-Bera (JB):                125.182
+Skew:                          1.876                 Prob(JB):                        0.000  
+Kurtosis:                      9.070                 Condition No.:                   60     
+=============================================================================================
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.",<statsmodels.regression.linear_model.RegressionResultsWrapper object at 0x000002E7A05F6110>,0.08598414133064096
+ceca_global,hosp,fearful,60,,0.007165345110886746,2.668510625666109,"Intercept                                        5.546553
+C(fearful)[T.0.1666666666666666]                -4.819968
+C(fearful)[T.0.3333333333333333]                -9.040998
+C(fearful)[T.0.5]                               -5.946509
+C(fearful)[T.0.6666666666666666]                -4.271764
+C(fearful)[T.0.8333333333333334]                -5.613173
+C(fearful)[T.1.0]                               -4.595030
+ceca_global                                    -17.396252
+ceca_global:C(fearful)[T.0.1666666666666666]    16.098975
+ceca_global:C(fearful)[T.0.3333333333333333]    40.777790
+ceca_global:C(fearful)[T.0.5]                   26.356256
+ceca_global:C(fearful)[T.0.6666666666666666]    14.318567
+ceca_global:C(fearful)[T.0.8333333333333334]    19.123034
+ceca_global:C(fearful)[T.1.0]                   17.020361
+dtype: float64","Intercept                                       1.395155e-07
+C(fearful)[T.0.1666666666666666]                2.779429e-04
+C(fearful)[T.0.3333333333333333]                8.444358e-02
+C(fearful)[T.0.5]                               7.064458e-04
+C(fearful)[T.0.6666666666666666]                5.824772e-03
+C(fearful)[T.0.8333333333333334]                1.125661e-05
+C(fearful)[T.1.0]                               7.130580e-04
+ceca_global                                     7.357974e-05
+ceca_global:C(fearful)[T.0.1666666666666666]    2.504324e-03
+ceca_global:C(fearful)[T.0.3333333333333333]    1.560500e-01
+ceca_global:C(fearful)[T.0.5]                   1.526044e-03
+ceca_global:C(fearful)[T.0.6666666666666666]    3.101962e-02
+ceca_global:C(fearful)[T.0.8333333333333334]    1.363218e-04
+ceca_global:C(fearful)[T.1.0]                   7.906217e-04
+dtype: float64",223.75249245653137,253.07331632764078,nonrobust,"                               Results: Ordinary least squares
+==============================================================================================
+Model:                         OLS                       Adj. R-squared:              0.269   
+Dependent Variable:            hosp                      AIC:                         223.7525
+Date:                          2025-08-27 12:44          BIC:                         253.0733
+No. Observations:              60                        Log-Likelihood:              -97.876 
+Df Model:                      13                        F-statistic:                 2.669   
+Df Residuals:                  46                        Prob (F-statistic):          0.00717 
+R-squared:                     0.430                     Scale:                       1.9944  
+----------------------------------------------------------------------------------------------
+                                              Coef.   Std.Err.    t    P>|t|   [0.025   0.975]
+----------------------------------------------------------------------------------------------
+Intercept                                      5.5466   0.8930  6.2113 0.0000   3.7491  7.3440
+C(fearful)[T.0.1666666666666666]              -4.8200   1.2245 -3.9363 0.0003  -7.2847 -2.3552
+C(fearful)[T.0.3333333333333333]              -9.0410   5.1265 -1.7636 0.0844 -19.3601  1.2781
+C(fearful)[T.0.5]                             -5.9465   1.6375 -3.6314 0.0007  -9.2427 -2.6504
+C(fearful)[T.0.6666666666666666]              -4.2718   1.4770 -2.8922 0.0058  -7.2448 -1.2988
+C(fearful)[T.0.8333333333333334]              -5.6132   1.1395 -4.9262 0.0000  -7.9068 -3.3196
+C(fearful)[T.1.0]                             -4.5950   1.2664 -3.6283 0.0007  -7.1442 -2.0458
+ceca_global                                  -17.3963   3.9941 -4.3555 0.0001 -25.4360 -9.3565
+ceca_global:C(fearful)[T.0.1666666666666666]  16.0990   5.0339  3.1981 0.0025   5.9663 26.2316
+ceca_global:C(fearful)[T.0.3333333333333333]  40.7778  28.2768  1.4421 0.1561 -16.1404 97.6960
+ceca_global:C(fearful)[T.0.5]                 26.3563   7.8188  3.3709 0.0015  10.6177 42.0948
+ceca_global:C(fearful)[T.0.6666666666666666]  14.3186   6.4351  2.2251 0.0310   1.3655 27.2717
+ceca_global:C(fearful)[T.0.8333333333333334]  19.1230   4.5936  4.1629 0.0001   9.8765 28.3696
+ceca_global:C(fearful)[T.1.0]                 17.0204   4.7359  3.5939 0.0008   7.4874 26.5533
+----------------------------------------------------------------------------------------------
+Omnibus:                       26.784                 Durbin-Watson:                    1.719 
+Prob(Omnibus):                 0.000                  Jarque-Bera (JB):                 55.705
+Skew:                          1.398                  Prob(JB):                         0.000 
+Kurtosis:                      6.803                  Condition No.:                    174   
+==============================================================================================
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.",<statsmodels.regression.linear_model.RegressionResultsWrapper object at 0x000002E7AE8BC9D0>,0.08598414133064096
+mat_neglect,hosp,fearful,60,,0.012511845512249046,2.459728639784045,"Intercept                                        4.705660
+C(fearful)[T.0.1666666666666666]                -4.011663
+C(fearful)[T.0.3333333333333333]                -3.397968
+C(fearful)[T.0.5]                               -4.049774
+C(fearful)[T.0.6666666666666666]                -4.294034
+C(fearful)[T.0.8333333333333334]                -4.746648
+C(fearful)[T.1.0]                               -3.519081
+mat_neglect                                    -15.456604
+mat_neglect:C(fearful)[T.0.1666666666666666]    14.254240
+mat_neglect:C(fearful)[T.0.3333333333333333]     3.148911
+mat_neglect:C(fearful)[T.0.5]                   19.034758
+mat_neglect:C(fearful)[T.0.6666666666666666]    16.414913
+mat_neglect:C(fearful)[T.0.8333333333333334]    18.046199
+mat_neglect:C(fearful)[T.1.0]                   14.164733
+dtype: float64","Intercept                                       2.148500e-07
+C(fearful)[T.0.1666666666666666]                1.902227e-04
+C(fearful)[T.0.3333333333333333]                1.882448e-02
+C(fearful)[T.0.5]                               1.981991e-03
+C(fearful)[T.0.6666666666666666]                5.768249e-04
+C(fearful)[T.0.8333333333333334]                1.187424e-05
+C(fearful)[T.1.0]                               1.701288e-03
+mat_neglect                                     1.478307e-04
+mat_neglect:C(fearful)[T.0.1666666666666666]    1.517785e-03
+mat_neglect:C(fearful)[T.0.3333333333333333]    8.453843e-01
+mat_neglect:C(fearful)[T.0.5]                   2.172827e-03
+mat_neglect:C(fearful)[T.0.6666666666666666]    1.580483e-03
+mat_neglect:C(fearful)[T.0.8333333333333334]    2.082447e-04
+mat_neglect:C(fearful)[T.1.0]                   1.943089e-03
+dtype: float64",225.8054174201597,255.1262412912691,nonrobust,"                               Results: Ordinary least squares
+==============================================================================================
+Model:                         OLS                       Adj. R-squared:              0.243   
+Dependent Variable:            hosp                      AIC:                         225.8054
+Date:                          2025-08-27 12:44          BIC:                         255.1262
+No. Observations:              60                        Log-Likelihood:              -98.903 
+Df Model:                      13                        F-statistic:                 2.460   
+Df Residuals:                  46                        Prob (F-statistic):          0.0125  
+R-squared:                     0.410                     Scale:                       2.0639  
+----------------------------------------------------------------------------------------------
+                                              Coef.   Std.Err.    t    P>|t|   [0.025   0.975]
+----------------------------------------------------------------------------------------------
+Intercept                                      4.7057   0.7731  6.0864 0.0000   3.1494  6.2619
+C(fearful)[T.0.1666666666666666]              -4.0117   0.9887 -4.0576 0.0002  -6.0018 -2.0215
+C(fearful)[T.0.3333333333333333]              -3.3980   1.3954 -2.4351 0.0188  -6.2068 -0.5891
+C(fearful)[T.0.5]                             -4.0498   1.2346 -3.2803 0.0020  -6.5349 -1.5647
+C(fearful)[T.0.6666666666666666]              -4.2940   1.1610 -3.6986 0.0006  -6.6310 -1.9571
+C(fearful)[T.0.8333333333333334]              -4.7466   0.9667 -4.9102 0.0000  -6.6925 -2.8008
+C(fearful)[T.1.0]                             -3.5191   1.0557 -3.3333 0.0017  -5.6441 -1.3940
+mat_neglect                                  -15.4566   3.7358 -4.1374 0.0001 -22.9764 -7.9368
+mat_neglect:C(fearful)[T.0.1666666666666666]  14.2542   4.2263  3.3727 0.0015   5.7471 22.7614
+mat_neglect:C(fearful)[T.0.3333333333333333]   3.1489  16.0565  0.1961 0.8454 -29.1711 35.4689
+mat_neglect:C(fearful)[T.0.5]                 19.0348   5.8603  3.2481 0.0022   7.2386 30.8309
+mat_neglect:C(fearful)[T.0.6666666666666666]  16.4149   4.8872  3.3588 0.0016   6.5776 26.2523
+mat_neglect:C(fearful)[T.0.8333333333333334]  18.0462   4.4793  4.0288 0.0002   9.0297 27.0627
+mat_neglect:C(fearful)[T.1.0]                 14.1647   4.3091  3.2872 0.0019   5.4910 22.8385
+----------------------------------------------------------------------------------------------
+Omnibus:                       31.727                 Durbin-Watson:                    1.728 
+Prob(Omnibus):                 0.000                  Jarque-Bera (JB):                 77.969
+Skew:                          1.591                  Prob(JB):                         0.000 
+Kurtosis:                      7.589                  Condition No.:                    96    
+==============================================================================================
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.",<statsmodels.regression.linear_model.RegressionResultsWrapper object at 0x000002E7ABEF7FD0>,0.12011371691759083
